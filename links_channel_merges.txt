@@ -1650,3 +1650,12 @@
     общие каналы: https://www.youtube.com/@ksojeweu
     поглощено: wml5572 (ksojeweu), аккаунты: {'wml': [5572]}
 
+===== 2026-12-09 08:20:53 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 8793 (Masked-man)
+    общие каналы: https://www.youtube.com/@TheCreature675
+    поглощено: pc73634 (TheCreature), аккаунты: {'pointercrate': [73634]}
+
+СКЛЕЕНО В 19148 (Lofkaaaa)
+    общие каналы: https://www.youtube.com/@Lofkaaaa
+    поглощено: pc73646 (Lofkaaaa), аккаунты: {'pointercrate': [73646]}
+
