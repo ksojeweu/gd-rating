@@ -22,7 +22,7 @@
     "Zodiac": {"place": 20, "name": "Zodiac", "T": 56.0, "t": 99.0, "wml": 20, "wml_name": "Zodiac", "gd_id": 52374843},
     "Axinie": {"place": 21, "name": "Axinie", "T": 51.0, "t": 96.0, "wml": 21, "wml_name": "Axinie", "gd_id": 107299600},
     "Starlight Summit": {"place": 22, "name": "Starlight Summit", "T": 54.0, "t": 84.0, "wml": 22, "wml_name": "Starlight Summit", "gd_id": 114530859},
-    "Time Lapse": {"place": 23, "name": "Time Lapse", "T": 58.0, "t": 97.0, "wml": null, "wml_name": null, "gd_id": null},
+    "Time Lapse": {"place": 23, "name": "Time Lapse", "T": 58.0, "t": 97.0, "wml": 23, "wml_name": "Time Lapse", "gd_id": 97705490},
     "Thinking Space": {"place": 24, "name": "Thinking Space", "T": 76.0, "t": 98.0, "wml": 24, "wml_name": "Thinking Space", "gd_id": 54953085},
     "Lotus Flower": {"place": 25, "name": "Lotus Flower", "T": 63.0, "t": 98.0, "wml": 25, "wml_name": "Lotus Flower", "gd_id": 75813671},
     "limbo but uwu ig idk": {"place": 26, "name": "limbo but uwu ig idk", "T": 67.0, "t": 88.0, "wml": 26, "wml_name": "limbo but uwu ig idk", "gd_id": 110705712},
