@@ -40,7 +40,7 @@
       "Mateex",
       ["Judgement Knights", 100, "https://www.youtube.com/watch?v=cf8wZYA3-lw"],
       ["Axinie", 100, "https://www.youtube.com/watch?v=qx3ZiQIIc6g"],
-      ["Time Lapse", 100, ""],
+      ["Time Lapse", 100, "https://www.youtube.com/watch?v=ns2RJoy4MpE"],
       ["Sky Shredder", 100, "https://www.youtube.com/watch?v=NDEeKaxcGuc"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=YeZoM3jJEqA"],
       ["IRIS", 99, ""]
@@ -1396,6 +1396,7 @@
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=Cp99HgdpOWI"],
       ["Digital Descent", 100, "https://www.youtube.com/watch?v=vFDbC65IfoQ"],
       ["Balengu Vortex", 100, "https://www.youtube.com/watch?v=HQ8Ab95tjzQ"],
+      ["Anoxysm", 100, "https://www.youtube.com/watch?v=PFTpsDnxu3A"],
       ["Auditory Breaker", 100, "https://www.youtube.com/watch?v=CiSr4_peMGU"],
       ["Blade of Justice", 100, "https://www.youtube.com/watch?v=8_I5h-bx0-4"]
     ],
@@ -1747,6 +1748,12 @@
     "248": [
       "ksojeweu",
       ["Lithium", 57, "https://www.youtube.com/watch?v=8vpm4uA8XcY"]
+    ],
+    "249": [
+      "NeonSR",
+      ["Time Lapse", 100, ""],
+      ["Black Blizzard", 100, "https://www.youtube.com/watch?v=FJ8jNsbhFag"],
+      ["Auditory Breaker", 100, "https://www.youtube.com/watch?v=J4Xsxu9TVNs"]
     ]
   }
 }
