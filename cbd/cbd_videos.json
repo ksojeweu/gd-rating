@@ -4712,11 +4712,11 @@
     "526": [
       "PaulaGPe",
       ["poocubed", 100, "https://www.youtube.com/watch?v=s5gGEp2DByQ"],
+      ["Saul Goodman", 100, ""],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=yW1s1Y0MhI4"],
       ["Mayhem", 100, "https://www.youtube.com/watch?v=0UsHidHIk2A"],
       ["The Yangire", 100, "https://www.youtube.com/watch?v=hlgB5oC-8jI"],
-      ["Midnight", 100, "https://www.youtube.com/watch?v=lAQCv_OEN8g"],
-      ["Trickshot", 100, "https://www.youtube.com/watch?v=vNvRDmOzhCY"]
+      ["Midnight", 100, "https://www.youtube.com/watch?v=lAQCv_OEN8g"]
     ],
     "527": [
       "CochoGD",
@@ -10271,10 +10271,10 @@
       "RayZ",
       ["Waterfall", 100, "https://www.youtube.com/watch?v=XsfcZgS_fgo"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=v0a1TJZH5cs"],
+      ["Slaughterhouse", 63, ""],
       ["Renevant", 100, "https://www.youtube.com/watch?v=QYxX7Qpt8bg"],
       ["Sky Shredder", 100, "https://www.youtube.com/watch?v=SKXsWAruNQo"],
-      ["ATOMIC CANNON Mk II", 100, "https://www.youtube.com/watch?v=WMoMSw10MPo"],
-      ["Cobwebs", 100, "https://www.youtube.com/watch?v=FTR1HCMYkUE"]
+      ["ATOMIC CANNON Mk II", 100, "https://www.youtube.com/watch?v=WMoMSw10MPo"]
     ],
     "1166": [
       "Gre4a",
@@ -11143,6 +11143,7 @@
     ],
     "1293": [
       "ilyas_karabas",
+      ["Solar Flare", 100, ""],
       ["l o v e", 100, "https://www.youtube.com/watch?v=QuKE_p_Wlrg"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=8uJBuBwrOXU"]
     ],
@@ -20998,7 +20999,7 @@
     ],
     "2779": [
       "latenightpiss",
-      ["NervHell", 100, ""],
+      ["NervHell", 100, "https://www.youtube.com/watch?v=hGGXikBDUNk"],
       ["LIMBO", 100, "https://www.youtube.com/watch?v=gv6zbKPVsc8"]
     ],
     "2802": [
@@ -21564,7 +21565,7 @@
     ],
     "2920": [
       "soncoregd",
-      ["Tartarus", 100, ""],
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=eAiprnFYNpc"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=uDgChM-tyjs"],
       ["Rigel", 100, "https://www.youtube.com/watch?v=k16VZwV8hQU"]
     ],
@@ -22229,6 +22230,7 @@
       ["Kenos", 100, "https://www.youtube.com/watch?v=08EpRT30KL4"],
       ["Promethean", 100, "https://www.youtube.com/watch?v=SgYBa0xjcOI"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=qOq5GvlCzBo"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=bbNnxusrr9g"],
       ["Crimson Planet", 100, "https://www.youtube.com/watch?v=ihK8yOYY6fE"],
       ["Cognition", 100, "https://www.youtube.com/watch?v=7SGzAjhxihY"]
     ],
@@ -22349,6 +22351,13 @@
     "3083": [
       "suntizy",
       ["Slaughterhouse", 82, "https://www.youtube.com/watch?v=Kj3cSOgEGYU"]
+    ],
+    "3084": [
+      "ztlucky",
+      ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=a3Wq_ae1gBk"],
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=he3wQfi7NMc"],
+      ["RUST", 100, "https://www.youtube.com/watch?v=NlJBhdJ3m28"],
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=kdm-h6mXHE0"]
     ]
   }
 }
