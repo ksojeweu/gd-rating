@@ -299,24 +299,6 @@
     "multi arm": {"place": 297, "name": "multi arm", "T": 50.0, "t": 99.0, "wml": 297, "wml_name": "multi arm", "gd_id": 110690127},
     "Freedom19": {"place": 298, "name": "Freedom19", "T": 50.0, "t": 99.0, "wml": 298, "wml_name": "Freedom19", "gd_id": 75718490},
     "Vortex of Time": {"place": 299, "name": "Vortex of Time", "T": 50.0, "t": 99.0, "wml": 299, "wml_name": "Vortex of Time", "gd_id": 41739176},
-    "devoid": {"place": 300, "name": "devoid", "T": 50.0, "t": 99.0, "wml": 300, "wml_name": "devoid", "gd_id": 81161308},
-    "xFragile": {"name": "Fragile", "like": "Time Lapse", "place": 23, "T": 47.0, "t": 98.0},
-    "xPromethean": {"name": "Promethean", "like": "Lotus Flower", "place": 25, "T": 73.0, "t": 98.0},
-    "xSUPERHATEMEWORLD": {"name": "SUPERHATEMEWORLD", "like": "Renevant", "place": 28, "T": 59.0, "t": 97.0},
-    "xORDINARY": {"name": "ORDINARY", "like": "Oblivion", "place": 9, "T": 59.0, "t": 93.0},
-    "xCosmic Cyclone": {"name": "Cosmic Cyclone", "like": "ATOMIC CANNON Mk II", "place": 46, "T": 66.0, "t": 93.0},
-    "xRagnarok": {"name": "Ragnarok", "like": "Cobwebs", "place": 48, "T": 51.0, "t": 99.0},
-    "xTartarus": {"name": "Tartarus", "like": "Sonic Wave Infinity", "place": 6, "T": 47.0, "t": 98.0},
-    "xJigsaw": {"name": "Jigsaw", "like": "Waterfall", "place": 11, "T": 46.0, "t": 91.0},
-    "xSakupen Circles": {"name": "Sakupen Circles", "like": "Firework", "place": 1, "T": 66.0, "t": 98.0},
-    "xUNKNOWN": {"name": "UNKNOWN", "like": "Sonic Wave Infinity", "place": 6, "T": 61.0, "t": 97.0},
-    "xETERNALtheory": {"name": "ETERNALtheory", "like": "LIMBO", "place": 2, "T": 49.0, "t": 98.0},
-    "xSolar Flare": {"name": "Solar Flare", "like": "LIMBO", "place": 2, "T": 48.0, "t": 96.0},
-    "xAvernus": {"name": "Avernus", "like": "Firework", "place": 1, "T": 48.0, "t": 98.0},
-    "xClimax": {"name": "Climax", "like": "Sonic Wave Infinity", "place": 6, "T": 48.0, "t": 96.0},
-    "xTrickshot": {"name": "Trickshot", "like": "Viprin UFO", "place": 15, "T": 57.0, "t": 98.0},
-    "xSlaughterhouse": {"name": "Slaughterhouse", "like": "Firework", "place": 1, "T": 58.0, "t": 95.0},
-    "xKOCMOC": {"name": "KOCMOC", "like": "Firework", "place": 1, "T": 64.0, "t": 93.0},
-    "xIRIS": {"name": "IRIS", "like": "Axinie", "place": 21, "T": 63.0, "t": 99.0}
+    "devoid": {"place": 300, "name": "devoid", "T": 50.0, "t": 99.0, "wml": 300, "wml_name": "devoid", "gd_id": 81161308}
   }
 }

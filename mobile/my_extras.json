@@ -1,8 +1,5 @@
 {
   "users": {
-    "14": [
-      ["xRagnarok", 55, ""]
-    ],
     "23": [
       ["Judgement Knights", 83, ""]
     ],
@@ -12,9 +9,6 @@
     "54": [
       ["Oblivion", 65, ""],
       ["Sonic Wave", 95, ""]
-    ],
-    "65": [
-      ["xClimax", 78, ""]
     ],
     "93": [
       ["ZAPHKIEL", 100, ""]
@@ -26,17 +20,11 @@
     "106": [
       ["The Golden", 78, ""]
     ],
-    "108": [
-      ["xIRIS", 99, ""]
-    ],
     "109": [
       ["Judgement Knights", 79, ""]
     ],
     "118": [
-      ["xETERNALtheory", 92, ""],
-      ["Sonic Wave Infinity", 58, ""],
-      ["xSUPERHATEMEWORLD", 94, ""],
-      ["xUNKNOWN", 92, ""]
+      ["Sonic Wave Infinity", 58, ""]
     ],
     "142": [
       ["Lotus Flower", 70, ""]
@@ -65,15 +53,11 @@
       ["ATOMIC CANNON Mk II", 55, ""],
       ["shimmer", 56, ""]
     ],
-    "205": [
-      ["xTartarus", 87, ""]
-    ],
     "224": [
       ["Sonic Wave", 89, ""],
       ["Ziroikapi", 100, ""]
     ],
     "233": [
-      ["xFragile", 61, ""],
       ["Shukketsu", 95, ""]
     ],
     "234": [
@@ -105,7 +89,6 @@
       ["Lucid Nightmares", 55, ""]
     ],
     "256": [
-      ["xClimax", 69, ""],
       ["The Wonder of You", 58, ""]
     ],
     "257": [
@@ -113,9 +96,6 @@
     ],
     "268": [
       ["Zodiac", 77, ""]
-    ],
-    "284": [
-      ["xCosmic Cyclone", 93, ""]
     ],
     "288": [
       ["Time Lapse", 71, ""]
@@ -126,6 +106,9 @@
     ],
     "292": [
       ["RUST", 98, ""]
+    ],
+    "294": [
+      ["Oblivion", 100, ""]
     ],
     "299": [
       ["Knights of Thunder", 74, ""]
@@ -142,14 +125,8 @@
     "347": [
       ["Oblivion", 74, ""]
     ],
-    "348": [
-      ["xORDINARY", 86, ""]
-    ],
     "358": [
       ["Fog", 84, ""]
-    ],
-    "396": [
-      ["xFragile", 61, ""]
     ],
     "399": [
       ["Aerial Gleam", 56, ""]
@@ -174,21 +151,11 @@
     "533": [
       ["Fever Dream", 61, ""]
     ],
-    "534": [
-      ["xSakupen Circles", 70, ""]
-    ],
     "536": [
       ["NEUTRA", 89, ""],
       ["Viprin UFO", 87, ""]
     ],
-    "553": [
-      ["xFragile", 93, ""]
-    ],
-    "554": [
-      ["xFragile", 97, ""]
-    ],
     "663": [
-      ["xORDINARY", 61, ""],
       ["Plasma Pulse Finale", 87, ""]
     ],
     "721": [
@@ -197,16 +164,8 @@
     "731": [
       ["Renevant", 57, ""]
     ],
-    "735": [
-      ["xSakupen Circles", 70, ""]
-    ],
     "736": [
-      ["Arctic Lights", 70, ""],
-      ["xSolar Flare", 79, ""]
-    ],
-    "737": [
-      ["xCosmic Cyclone", 84, ""],
-      ["xKOCMOC", 70, ""]
+      ["Arctic Lights", 70, ""]
     ],
     "738": [
       ["Delta Interface", 100, ""],
@@ -239,8 +198,7 @@
       ["Renevant", 92, ""]
     ],
     "996": [
-      ["Cobwebs", 91, ""],
-      ["xSlaughterhouse", 82, ""]
+      ["Cobwebs", 91, ""]
     ],
     "1004": [
       ["Zodiac", 58, ""]
@@ -252,9 +210,6 @@
     ],
     "1112": [
       ["Renevant", 65, ""]
-    ],
-    "1145": [
-      ["Astral Divinity", 100, ""]
     ],
     "1188": [
       ["Sky Shredder", 60, ""]
@@ -288,8 +243,7 @@
     ],
     "2510": [
       ["Arctic Lights", 77, ""],
-      ["RUST", 63, ""],
-      ["xTartarus", 77, ""]
+      ["RUST", 63, ""]
     ],
     "2611": [
       ["Goober Rage Stage", 65, ""]
@@ -307,7 +261,7 @@
       ["The Golden", 89, ""]
     ],
     "3075": [
-      ["Zodiac", 62, ""]
+      ["Zodiac", 92, ""]
     ],
     "3126": [
       ["Cobwebs", 78, ""],
