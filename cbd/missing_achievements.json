@@ -1,8 +1,16 @@
 {
   "users": {
+    "339": [
+      "bob_vi",
+      ["KOCMOC", 90, "https://www.youtube.com/watch?v=JcFgWzSdIlM"]
+    ],
     "379": [
       "Oblivionus",
       ["poocubed", 100, "https://www.youtube.com/watch?v=qOc9dKW49nM"]
+    ],
+    "1361": [
+      "Maciejeczka",
+      ["Gaggatrondra", 74, "https://www.youtube.com/watch?v=kr1aL2GbHq4"]
     ]
   }
 }
