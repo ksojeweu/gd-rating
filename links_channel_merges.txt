@@ -1659,3 +1659,8 @@
     общие каналы: https://www.youtube.com/@Lofkaaaa
     поглощено: pc73646 (Lofkaaaa), аккаунты: {'pointercrate': [73646]}
 
+===== 2026-12-10 02:10:27 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В pc67901 (CZOPIKS)
+    общие каналы: https://www.youtube.com/@CZOPIKS
+    поглощено: pc73672 (czopi), аккаунты: {'pointercrate': [73672]}
+
