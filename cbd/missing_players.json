@@ -1,23 +1,4 @@
 {
   "users": {
-    "3085": [
-      "exakic",
-      "CA",
-      ["Voltage", 100, "https://www.youtube.com/watch?v=VNj_DKTn3s8"],
-      ["Sky Shredder", 100, "https://www.youtube.com/watch?v=w5QxFTpC8kg"]
-    ],
-    "3086": [
-      "clandd",
-      "BY",
-      ["poocubed", 99, "https://www.youtube.com/watch?v=wdwpQaRUA8w"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=QsXdR12rWlU"]
-    ],
-    "3087": [
-      "fwello",
-      "LA",
-      ["Delta", 100, "https://www.youtube.com/watch?v=jFswSyMydOg"],
-      ["Widestep", 100, "https://www.youtube.com/watch?v=t3INuis8_d8"],
-      ["Neon Skyline", 100, "https://www.youtube.com/watch?v=ghzghoe5vXQ"]
-    ]
   }
 }
