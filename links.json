@@ -133053,7 +133053,12 @@
         73316
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3086,
+          "nick": "clandd"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -327043,7 +327048,12 @@
         58984
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3085,
+          "nick": "exakic"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -357503,7 +357513,12 @@
         64271
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3087,
+          "nick": "fwello"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -434985,6 +435000,39 @@
     "other_lists": {
       "pointercrate": [
         73734
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "68206": {
+    "_name": "fufu!",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@fufu.nation"
+      ]
+    }
+  },
+  "pc73735": {
+    "_name": "CHOOONK",
+    "other_lists": {
+      "pointercrate": [
+        73735
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73736": {
+    "_name": "JackAndTheSlackAndTheGeometryDash",
+    "other_lists": {
+      "pointercrate": [
+        73736
       ],
       "coreboard": {},
       "wml": []
