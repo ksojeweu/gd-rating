@@ -1,6 +1,7 @@
 {
   "users": {
     "14": [
+      ["distraught", 100, ""],
       ["Vortex of Time", 100, ""]
     ],
     "23": [
@@ -110,9 +111,6 @@
     "292": [
       ["RUST", 98, ""]
     ],
-    "294": [
-      ["Oblivion", 100, ""]
-    ],
     "299": [
       ["Knights of Thunder", 74, ""]
     ],
@@ -122,11 +120,17 @@
     "334": [
       ["Terminal Rampancy", 63, ""]
     ],
+    "344": [
+      ["Infernal Abyss", 100, ""]
+    ],
     "345": [
       ["Cold Sweat", 61, ""]
     ],
     "347": [
       ["Oblivion", 74, ""]
+    ],
+    "350": [
+      ["MISFIRE", 100, ""]
     ],
     "358": [
       ["Fog", 84, ""]
@@ -152,14 +156,22 @@
       ["Wasureta", 95, ""]
     ],
     "533": [
-      ["Fever Dream", 61, ""]
+      ["Fever Dream", 61, ""],
+      ["Infernal Abyss", 100, ""]
     ],
     "536": [
       ["NEUTRA", 89, ""],
       ["Viprin UFO", 87, ""]
     ],
+    "541": [
+      ["distraught", 100, ""]
+    ],
     "542": [
-      ["SPEEDRUN", 100, ""]
+      ["SPEEDRUN", 100, ""],
+      ["Void Wave", 100, ""]
+    ],
+    "613": [
+      ["Night Rider", 100, ""]
     ],
     "663": [
       ["Plasma Pulse Finale", 87, ""]
@@ -191,7 +203,8 @@
       ["Bloodlust", 80, ""]
     ],
     "883": [
-      ["Freedom19", 100, ""]
+      ["Freedom19", 100, ""],
+      ["Night Rider", 100, ""]
     ],
     "921": [
       ["Bloodlust", 63, ""]
@@ -220,7 +233,14 @@
       ["Sonic Wave", 100, ""],
       ["Sonic Wave Rebirth", 100, ""]
     ],
+    "1078": [
+      ["distraught", 100, ""]
+    ],
+    "1111": [
+      ["Night Rider", 100, ""]
+    ],
     "1112": [
+      ["echxvoid", 100, ""],
       ["Renevant", 65, ""]
     ],
     "1188": [
@@ -277,6 +297,9 @@
     ],
     "3075": [
       ["Zodiac", 92, ""]
+    ],
+    "3094": [
+      ["MISFIRE", 100, ""]
     ],
     "3126": [
       ["Cobwebs", 78, ""],
