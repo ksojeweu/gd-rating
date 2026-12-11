@@ -1669,3 +1669,8 @@
     общие каналы: https://www.youtube.com/@vengefol
     поглощено: pc73695 (vengefol), аккаунты: {'pointercrate': [73695]}
 
+===== 2026-12-11 08:19:34 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 26762 (RayZ)
+    общие каналы: https://www.youtube.com/@gmdrayz
+    поглощено: pc73607 (Rayz[GD]), аккаунты: {'pointercrate': [73607]}
+
