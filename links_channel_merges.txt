@@ -1664,3 +1664,8 @@
     общие каналы: https://www.youtube.com/@CZOPIKS
     поглощено: pc73672 (czopi), аккаунты: {'pointercrate': [73672]}
 
+===== 2026-12-11 02:27:00 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 63041 (vengefol)
+    общие каналы: https://www.youtube.com/@vengefol
+    поглощено: pc73695 (vengefol), аккаунты: {'pointercrate': [73695]}
+
