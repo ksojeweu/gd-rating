@@ -1674,3 +1674,16 @@
     общие каналы: https://www.youtube.com/@gmdrayz
     поглощено: pc73607 (Rayz[GD]), аккаунты: {'pointercrate': [73607]}
 
+===== 2026-12-11 19:59:57 UTC: склеено групп 3, поглощено записей 3 =====
+СКЛЕЕНО В 19474 (White)
+    общие каналы: https://www.youtube.com/@white-vrb
+    поглощено: pc73681 (white), аккаунты: {'pointercrate': [73681]}
+
+СКЛЕЕНО В 19875 (V1zeth)
+    общие каналы: https://www.youtube.com/@VizethGMD
+    поглощено: pc73351 (V1zeth [RSG]), аккаунты: {'pointercrate': [73351]}
+
+СКЛЕЕНО В 21188 (Ryan80s)
+    общие каналы: https://www.youtube.com/@ryan80s30
+    поглощено: pc73683 (scopesthecaverat), аккаунты: {'pointercrate': [73683]}
+
