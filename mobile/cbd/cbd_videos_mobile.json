@@ -465,7 +465,8 @@
       ["shimmer", 100, "https://www.youtube.com/watch?v=7Pb3YAfGEbc"],
       ["ATOMIC CANNON Mk II", 100, "https://www.youtube.com/watch?v=cHDQuudd2FU"],
       ["Cognition", 100, "https://www.youtube.com/watch?v=rhAuzaplUMU"],
-      ["ATOMIC CANNON", 100, "https://www.youtube.com/watch?v=_NHCF1mkV5I"]
+      ["ATOMIC CANNON", 100, "https://www.youtube.com/watch?v=_NHCF1mkV5I"],
+      ["Pulsar", 100, "https://www.youtube.com/watch?v=vnLIS0mBQZw"]
     ],
     "54": [
       "MAXed out",
@@ -956,7 +957,8 @@
       ["Shardscapes", 100, "https://www.youtube.com/watch?v=u19lJmFP_ys"],
       ["Death", 100, "https://www.youtube.com/watch?v=CZSHuor-2cs"],
       ["Omicron", 100, "https://www.youtube.com/watch?v=UA9iM5-mCdY"],
-      ["Factory Realm X", 100, "https://www.youtube.com/watch?v=djpL_rWBj3A"]
+      ["Factory Realm X", 100, "https://www.youtube.com/watch?v=djpL_rWBj3A"],
+      ["Revolution 1993", 100, "https://www.youtube.com/watch?v=f6pt9Gnmh_8"]
     ],
     "114": [
       "RustedNavy15",
@@ -1266,6 +1268,7 @@
       "meyv",
       ["Shmarley Ville", 100, "https://www.youtube.com/watch?v=O_t-y6Yk3YU"],
       ["Chromatic Haze", 100, "https://www.youtube.com/watch?v=UXvhNiWifxg"],
+      ["Classwork", 100, "https://www.youtube.com/watch?v=59m7fyhyZQE"],
       ["Quantum Processing", 100, "https://www.youtube.com/watch?v=F8hzxArZ-Cs"],
       ["Auditory Breaker", 100, "https://www.youtube.com/watch?v=1WlK6Dg7TVo"],
       ["Blade of Justice", 100, "https://www.youtube.com/watch?v=kuwKDC5b6ao"]
@@ -1301,12 +1304,12 @@
     ],
     "164": [
       "BleskGD",
+      ["FALLING", 100, "https://www.youtube.com/watch?v=LmWErWhstIA"],
       ["Quantum Processing", 100, "https://www.youtube.com/watch?v=vMFJcHcH9ys"],
       ["Black Blizzard", 100, "https://www.youtube.com/watch?v=jYDtkpwvznw"],
       ["Edelweiss", 100, "https://www.youtube.com/watch?v=uM7S0hLbIAA"],
       ["DMG CTRL", 100, "https://www.youtube.com/watch?v=-VbpFLUwwC8"],
-      ["CHROMA II", 100, "https://www.youtube.com/watch?v=nqapUqkCAmc"],
-      ["Tenth Circle", 100, "https://www.youtube.com/watch?v=hNk-DOPQ1ss"]
+      ["CHROMA II", 100, "https://www.youtube.com/watch?v=nqapUqkCAmc"]
     ],
     "165": [
       "HyperYtiuk",
@@ -1328,7 +1331,7 @@
     "171": [
       "SuperNoob",
       ["Goober Rage Stage", 100, "https://www.youtube.com/watch?v=gxbKwve6DrI"],
-      ["Ari Om", 100, ""],
+      ["Ari Om", 100, "https://www.youtube.com/watch?v=BCDTg3m1AFQ"],
       ["Adelucid", 100, "https://www.youtube.com/watch?v=eQUaUem8HGg"]
     ],
     "172": [
@@ -1385,12 +1388,12 @@
     ],
     "179": [
       "ItsRIELL",
+      ["Molten Gear", 100, "https://www.youtube.com/watch?v=1SVW6vAW2Oo"],
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=Cp99HgdpOWI"],
       ["Digital Descent", 100, "https://www.youtube.com/watch?v=vFDbC65IfoQ"],
       ["Balengu Vortex", 100, "https://www.youtube.com/watch?v=HQ8Ab95tjzQ"],
       ["Anoxysm", 100, "https://www.youtube.com/watch?v=PFTpsDnxu3A"],
-      ["Auditory Breaker", 100, "https://www.youtube.com/watch?v=CiSr4_peMGU"],
-      ["Blade of Justice", 100, "https://www.youtube.com/watch?v=8_I5h-bx0-4"]
+      ["Auditory Breaker", 100, "https://www.youtube.com/watch?v=CiSr4_peMGU"]
     ],
     "180": [
       "cring",
@@ -1697,7 +1700,8 @@
       ["Auditory Breaker", 100, "https://www.youtube.com/watch?v=J4Xsxu9TVNs"]
     ],
     "250": [
-      "Esc4pe"
+      "Esc4pe",
+      ["On Sight", 100, "https://www.youtube.com/watch?v=YlwiQM_2DD0"]
     ]
   }
 }
