@@ -1687,3 +1687,12 @@
     общие каналы: https://www.youtube.com/@ryan80s30
     поглощено: pc73683 (scopesthecaverat), аккаунты: {'pointercrate': [73683]}
 
+===== 2026-12-12 19:41:50 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 18880 (zWadrott)
+    общие каналы: https://www.youtube.com/@zWadrott
+    поглощено: wml5433 (zWadrott), аккаунты: {'wml': [5433]}
+
+СКЛЕЕНО В 26345 (z0n1x)
+    общие каналы: https://www.youtube.com/@z0n1x2
+    поглощено: pc73722 (z0n1x), аккаунты: {'pointercrate': [73722]}
+
