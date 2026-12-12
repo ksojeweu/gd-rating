@@ -191,6 +191,19 @@ def convert_records(src, dst, mapping):
               + (" ..." if len(kept) > 5 else ""))
 
 
+def add_nicks(plain_path, nicks_path):
+    """Формат как в основной cbd/: "ID": ["ник", [уровень, %, ссылка], ...]. Ники берём из ключей 'ID — ник'."""
+    nick_of = {}
+    for key in read_json(nicks_path, {}).get("users", {}):
+        pid, _, nick = key.partition(" — ")
+        nick_of[pid] = nick
+    users = read_json(plain_path, {}).get("users", {})
+    for pid, records in users.items():
+        if nick_of.get(pid):
+            users[pid] = [nick_of[pid], *records]
+    write_users(plain_path, users)
+
+
 def publish(out):
     CBD_DIR.mkdir(exist_ok=True)
     mapping = read_json(out / "gdr_to_cb_ids.json", {}) or {}
@@ -204,6 +217,8 @@ def publish(out):
         else:
             shutil.copyfile(src, dst)
         rels.append(dst)
+    # после цикла: оба файла уже лежат в mobile/cbd/ и ID в них уже переведены на CoreBoard
+    add_nicks(CBD_DIR / "missing_achievements.json", CBD_DIR / "missing_achievements_with_nicks.json")
     return rels
 
 
