@@ -1,11 +1,6 @@
 {
   "full_in_global": {
-    "over_month": {"users": {
-      "321": [
-        "lovemycorpse",
-        ["Acheron", 100, "https://www.youtube.com/watch?v=x0t7CNA-TlM", "2026-11-09 (31 дн.)", "дата видео"]
-      ]
-    }},
+    "over_month": {"users": {}},
     "under_month": {"users": {
       "2916": [
         "Nocturnis",
@@ -65,7 +60,7 @@
       ],
       "133": [
         "lua",
-        ["Quanteuse processing", 100, "https://youtu.be/3GvuohNOc9A", "2026-12-06 (4 дн.)", "дата видео"]
+        ["Quanteuse processing", 100, "https://youtu.be/3GvuohNOc9A", "2026-12-06 (5 дн.)", "дата видео"]
       ],
       "1046": [
         "Lowersake",
@@ -89,7 +84,7 @@
       ],
       "451": [
         "pohgii",
-        ["Avernus", 57, "https://www.youtube.com/watch?v=6eEPFRl6M2k", "2025-02-19 (659 дн.)", "дата видео"]
+        ["Avernus", 57, "https://www.youtube.com/watch?v=6eEPFRl6M2k", "2025-02-19 (660 дн.)", "дата видео"]
       ],
       "225": [
         "Adri420",
@@ -119,7 +114,7 @@
       ],
       "481": [
         "sunix.",
-        ["Acheron", 76, "https://www.youtube.com/watch?v=2fqglOGANIk", "2025-05-31 (559 дн.)", "дата видео"]
+        ["Acheron", 76, "https://www.youtube.com/watch?v=2fqglOGANIk", "2025-05-31 (560 дн.)", "дата видео"]
       ],
       "57": [
         "Whizkid05",
@@ -150,8 +145,8 @@
       "98": [
         "dewbbs",
         ["Silent clubstep", 72, "https://www.youtube.com/watch?v=ZgXFWc4E35c", "2025-10-19 (418 дн.)", "дата видео"],
-        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=tSdyc2OeKzo", "2026-02-22 (292 дн.)", "дата уровня"],
-        ["Ashley Wave Trials", 77, "https://www.youtube.com/watch?v=wYLs1iGyLYI&t=2s", "2026-06-02 (192 дн.)", "дата уровня"]
+        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=tSdyc2OeKzo", "2026-02-22 (293 дн.)", "дата уровня"],
+        ["Ashley Wave Trials", 77, "https://www.youtube.com/watch?v=wYLs1iGyLYI&t=2s", "2026-06-02 (193 дн.)", "дата уровня"]
       ],
       "675": [
         "dmsens",
@@ -163,7 +158,7 @@
       ],
       "306": [
         "seels",
-        ["Subsuming Vortex", 80, "https://www.youtube.com/watch?v=879SGPBhSNI", "2025-12-14 (361 дн.)", "дата уровня"]
+        ["Subsuming Vortex", 80, "https://www.youtube.com/watch?v=879SGPBhSNI", "2025-12-14 (362 дн.)", "дата уровня"]
       ],
       "1196": [
         "R",
@@ -183,7 +178,7 @@
       ],
       "728": [
         "fiumba",
-        ["Defeated Circles", 45, "https://www.youtube.com/watch?v=oC1T_FITNIA", "2026-02-17 (297 дн.)", "дата видео"]
+        ["Defeated Circles", 45, "https://www.youtube.com/watch?v=oC1T_FITNIA", "2026-02-17 (298 дн.)", "дата видео"]
       ],
       "1078": [
         "vatkad",
@@ -192,16 +187,16 @@
       ],
       "1003": [
         "cardy",
-        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=zI6ZZrubenQ", "2026-02-22 (292 дн.)", "дата уровня"]
+        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=zI6ZZrubenQ", "2026-02-22 (293 дн.)", "дата уровня"]
       ],
       "172": [
         "Tihra",
-        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=jINEjpIEC8o", "2026-02-26 (287 дн.)", "дата видео"],
+        ["Sakupen circles (Nick24)", 66, "https://www.youtube.com/watch?v=jINEjpIEC8o", "2026-02-26 (288 дн.)", "дата видео"],
         ["Silent clubstep", 76, "https://www.youtube.com/watch?v=igl_t8-2jiU", "2026-09-12 (90 дн.)", "дата видео"]
       ],
       "1085": [
         "enthu",
-        ["Acheron", 62, "https://youtu.be/sd4MTa9eONs", "2026-02-28 (286 дн.)", "дата видео"]
+        ["Acheron", 62, "https://youtu.be/sd4MTa9eONs", "2026-02-28 (287 дн.)", "дата видео"]
       ],
       "385": [
         "Deez",
@@ -221,7 +216,7 @@
       ],
       "308": [
         "АБУБУБАБУДЖАК",
-        ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=6svI0H-jP98", "2026-05-03 (221 дн.)", "дата видео"]
+        ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=6svI0H-jP98", "2026-05-03 (222 дн.)", "дата видео"]
       ],
       "219": [
         "LOL123",
@@ -238,7 +233,7 @@
       ],
       "674": [
         "zontex",
-        ["Sevvend Clubstep", 89, "https://www.youtube.com/watch?v=ZyFoisX2n-Y", "2026-06-05 (188 дн.)", "дата видео"]
+        ["Sevvend Clubstep", 89, "https://www.youtube.com/watch?v=ZyFoisX2n-Y", "2026-06-05 (189 дн.)", "дата видео"]
       ],
       "869": [
         "mrekk",
@@ -266,7 +261,7 @@
       ],
       "182": [
         "Sm1leX",
-        ["Silent clubstep", 62, "https://www.youtube.com/watch?v=TnB7o1g2mIs", "2026-07-04 (159 дн.)", "дата видео"]
+        ["Silent clubstep", 62, "https://www.youtube.com/watch?v=TnB7o1g2mIs", "2026-07-04 (160 дн.)", "дата видео"]
       ],
       "540": [
         "lsdlsdlsdlsd",
@@ -274,7 +269,7 @@
       ],
       "102": [
         "Slaylarius",
-        ["Nullscapes", 63, "https://www.youtube.com/watch?v=nQxTYmhUAHI", "2026-07-25 (138 дн.)", "дата видео"]
+        ["Nullscapes", 63, "https://www.youtube.com/watch?v=nQxTYmhUAHI", "2026-07-25 (139 дн.)", "дата видео"]
       ],
       "262": [
         "Rodmentor",
@@ -294,7 +289,7 @@
       ],
       "31": [
         "Cursed",
-        ["Thinking Space II", 71, "https://www.youtube.com/watch?v=H83uOfkd2RQ", "2026-08-03 (129 дн.)", "дата видео"]
+        ["Thinking Space II", 71, "https://www.youtube.com/watch?v=H83uOfkd2RQ", "2026-08-03 (130 дн.)", "дата видео"]
       ],
       "423": [
         "WozertWW",
@@ -302,23 +297,23 @@
       ],
       "811": [
         "strderrr",
-        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=ItYf3OT-19Q", "2026-08-16 (117 дн.)", "дата видео"]
+        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=ItYf3OT-19Q", "2026-08-16 (118 дн.)", "дата видео"]
       ],
       "591": [
         "FinnyP515",
-        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=GLlAkftd33k", "2026-08-16 (116 дн.)", "дата видео"]
+        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=GLlAkftd33k", "2026-08-16 (117 дн.)", "дата видео"]
       ],
       "586": [
         "Syzygy",
-        ["Snowbound", 82, "https://www.youtube.com/watch?v=fmqZ1yh4kz8", "2026-08-19 (113 дн.)", "дата видео"]
+        ["Snowbound", 82, "https://www.youtube.com/watch?v=fmqZ1yh4kz8", "2026-08-19 (114 дн.)", "дата видео"]
       ],
       "270": [
         "TrollFaceGaming",
-        ["Silent clubstep", 76, "https://www.youtube.com/watch?v=2nusDqCeQms", "2026-08-20 (113 дн.)", "дата видео"]
+        ["Silent clubstep", 76, "https://www.youtube.com/watch?v=2nusDqCeQms", "2026-08-20 (114 дн.)", "дата видео"]
       ],
       "479": [
         "Anro",
-        ["Nullscapes", 57, "https://www.youtube.com/watch?v=hc55r9jCaRs", "2026-08-21 (111 дн.)", "дата видео"]
+        ["Nullscapes", 57, "https://www.youtube.com/watch?v=hc55r9jCaRs", "2026-08-21 (112 дн.)", "дата видео"]
       ],
       "951": [
         "WhiteCaten",
@@ -335,8 +330,8 @@
       ],
       "422": [
         "nikabri",
-        ["Acheron", 83, "https://www.youtube.com/watch?v=I00QOxUu8DU", "2026-09-09 (92 дн.)", "дата видео"],
-        ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=YfmSlzAkTJo", "2026-11-04 (36 дн.)", "дата видео"]
+        ["Acheron", 83, "https://www.youtube.com/watch?v=I00QOxUu8DU", "2026-09-09 (93 дн.)", "дата видео"],
+        ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=YfmSlzAkTJo", "2026-11-04 (37 дн.)", "дата видео"]
       ],
       "334": [
         "stylez",
@@ -348,7 +343,7 @@
       ],
       "902": [
         "metis",
-        ["Abyss of Darkness", 89, "https://www.youtube.com/watch?v=hUgu_UT6TNY", "2026-09-15 (86 дн.)", "дата видео"]
+        ["Abyss of Darkness", 89, "https://www.youtube.com/watch?v=hUgu_UT6TNY", "2026-09-15 (87 дн.)", "дата видео"]
       ],
       "577": [
         "Maihem",
@@ -356,11 +351,11 @@
       ],
       "436": [
         "unwill",
-        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=ZVwpe-a5lhc", "2026-09-23 (79 дн.)", "дата видео"]
+        ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=ZVwpe-a5lhc", "2026-09-23 (80 дн.)", "дата видео"]
       ],
       "44": [
         "DeividG",
-        ["Thinking Space II", 77, "https://www.youtube.com/watch?v=_YUBSubzGOU", "2026-09-23 (78 дн.)", "дата видео"]
+        ["Thinking Space II", 77, "https://www.youtube.com/watch?v=_YUBSubzGOU", "2026-09-23 (79 дн.)", "дата видео"]
       ],
       "1715": [
         "chaseqwe",
@@ -372,7 +367,7 @@
       ],
       "569": [
         "untise",
-        ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=s2N2XwFEtY0", "2026-09-24 (77 дн.)", "дата видео"]
+        ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=s2N2XwFEtY0", "2026-09-24 (78 дн.)", "дата видео"]
       ],
       "1262": [
         "Noobikgd",
@@ -388,16 +383,16 @@
       ],
       "520": [
         "Hellcat",
-        ["poocubed", 92, "https://www.youtube.com/watch?v=MU7-Ma9rxh4", "2026-10-05 (66 дн.)", "дата видео"]
+        ["poocubed", 92, "https://www.youtube.com/watch?v=MU7-Ma9rxh4", "2026-10-05 (67 дн.)", "дата видео"]
       ],
       "7": [
         "SerVax",
-        ["Green Bullet", 91, "https://www.youtube.com/live/srZeJx2DYBE?si=uQ98_yKWUMaJcHm0&t=6199", "2026-10-08 (63 дн.)", "дата видео"],
+        ["Green Bullet", 91, "https://www.youtube.com/live/srZeJx2DYBE?si=uQ98_yKWUMaJcHm0&t=6199", "2026-10-08 (64 дн.)", "дата видео"],
         ["Amethyst", 69, "https://www.youtube.com/watch?v=AyrGJ-VGoeY", "2026-11-02 (39 дн.)", "дата видео"]
       ],
       "403": [
         "Mystery",
-        ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=SNkM15qnlDI", "2026-10-10 (62 дн.)", "дата видео"]
+        ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=SNkM15qnlDI", "2026-10-10 (63 дн.)", "дата видео"]
       ],
       "709": [
         "Zaro7",
@@ -405,11 +400,11 @@
       ],
       "663": [
         "Crispynuggs",
-        ["Slaughterhouse", 60, "https://www.youtube.com/watch?v=lcAR2_7tS9g", "2026-10-16 (56 дн.)", "дата видео"]
+        ["Slaughterhouse", 60, "https://www.youtube.com/watch?v=lcAR2_7tS9g", "2026-10-16 (57 дн.)", "дата видео"]
       ],
       "544": [
         "garbag",
-        ["Nullscapes", 59, "https://www.youtube.com/watch?v=hDRiCta4hLA", "2026-10-16 (55 дн.)", "дата видео"]
+        ["Nullscapes", 59, "https://www.youtube.com/watch?v=hDRiCta4hLA", "2026-10-16 (56 дн.)", "дата видео"]
       ],
       "774": [
         "Insert Cringe",
@@ -433,7 +428,7 @@
       ],
       "240": [
         "RainGMD",
-        ["andromeda", 73, "https://www.youtube.com/watch?v=IWZ-inACXwE", "2026-10-29 (43 дн.)", "дата видео"]
+        ["andromeda", 73, "https://www.youtube.com/watch?v=IWZ-inACXwE", "2026-10-29 (44 дн.)", "дата видео"]
       ],
       "1121": [
         "Weiwot",
@@ -441,7 +436,7 @@
       ],
       "1286": [
         "angelictouch",
-        ["poocubed", 71, "https://youtu.be/H0QA9M0IOeo", "2026-10-31 (40 дн.)", "дата видео"]
+        ["poocubed", 71, "https://youtu.be/H0QA9M0IOeo", "2026-10-31 (41 дн.)", "дата видео"]
       ],
       "399": [
         "playlino",
@@ -457,11 +452,11 @@
       ],
       "286": [
         "RicoLP",
-        ["Spectre", 85, "https://www.youtube.com/watch?v=ODg0DD-WkSY&t=7s", "2026-11-04 (36 дн.)", "дата видео"]
+        ["Spectre", 85, "https://www.youtube.com/watch?v=ODg0DD-WkSY&t=7s", "2026-11-04 (37 дн.)", "дата видео"]
       ],
       "916": [
         "Carlos",
-        ["Firework", 65, "https://www.youtube.com/watch?v=K9GeT7bZfnI", "2026-11-04 (36 дн.)", "дата видео"]
+        ["Firework", 65, "https://www.youtube.com/watch?v=K9GeT7bZfnI", "2026-11-04 (37 дн.)", "дата видео"]
       ],
       "1295": [
         "rgaix6fm",
@@ -481,11 +476,11 @@
       ],
       "83": [
         "monodynamics",
-        ["Antarctic Lights", 67, "https://www.youtube.com/watch?v=IhfUuiasAdo", "2026-11-06 (34 дн.)", "дата видео"]
+        ["Antarctic Lights", 67, "https://www.youtube.com/watch?v=IhfUuiasAdo", "2026-11-06 (35 дн.)", "дата видео"]
       ],
       "1020": [
         "Lingherr",
-        ["Tunnel of Despair", 71, "https://www.youtube.com/watch?v=2pRWxHPiEWU", "2026-11-07 (33 дн.)", "дата видео"]
+        ["Tunnel of Despair", 71, "https://www.youtube.com/watch?v=2pRWxHPiEWU", "2026-11-07 (34 дн.)", "дата видео"]
       ],
       "1143": [
         "mido",
@@ -511,11 +506,11 @@
       ],
       "662": [
         "TRSouLess",
-        ["Deimos", 87, "https://www.youtube.com/watch?v=CqlouDIuqP4", "2026-11-13 (27 дн.)", "дата видео"]
+        ["Deimos", 87, "https://www.youtube.com/watch?v=CqlouDIuqP4", "2026-11-13 (28 дн.)", "дата видео"]
       ],
       "366": [
         "Wavyy",
-        ["Thinking Space II", 82, "https://youtu.be/JrIDa0KlvBU", "2026-11-15 (25 дн.)", "дата видео"]
+        ["Thinking Space II", 82, "https://youtu.be/JrIDa0KlvBU", "2026-11-15 (26 дн.)", "дата видео"]
       ],
       "368": [
         "PixelGqmer",
@@ -531,7 +526,7 @@
       ],
       "174": [
         "Tazik",
-        ["Old Orochi", 55, "https://www.youtube.com/watch?v=vajn_ncnkSs", "2026-11-19 (21 дн.)", "дата видео"]
+        ["Old Orochi", 55, "https://www.youtube.com/watch?v=vajn_ncnkSs", "2026-11-19 (22 дн.)", "дата видео"]
       ],
       "124": [
         "steelik",
@@ -539,7 +534,7 @@
       ],
       "982": [
         "Striker",
-        ["Penumbral", 71, "https://www.youtube.com/watch?v=hKZoETRc0i8", "2026-11-23 (17 дн.)", "дата видео"]
+        ["Penumbral", 71, "https://www.youtube.com/watch?v=hKZoETRc0i8", "2026-11-23 (18 дн.)", "дата видео"]
       ],
       "883": [
         "Tami",
@@ -551,7 +546,7 @@
       ],
       "1142": [
         "Kr1ziz",
-        ["Edge of Destiny", 79, "https://youtu.be/Udu-cZ15XGU", "2026-12-02 (8 дн.)", "дата видео"]
+        ["Edge of Destiny", 79, "https://youtu.be/Udu-cZ15XGU", "2026-12-02 (9 дн.)", "дата видео"]
       ],
       "1111": [
         "cl1ck",
@@ -563,7 +558,7 @@
       ],
       "399": [
         "playlino",
-        ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=qv2STUSi5Uw", "2026-12-05 (5 дн.)", "дата видео"]
+        ["Abyss of Darkness", 77, "https://www.youtube.com/watch?v=qv2STUSi5Uw", "2026-12-05 (6 дн.)", "дата видео"]
       ],
       "1165": [
         "RayZ",
@@ -574,137 +569,137 @@
   "unknown_date": {"users": {
     "81": [
       "UzuDen",
-      ["Silent clubstep", 100, "", "2020-01-01 (2536 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Silent clubstep", 100, "", "2020-01-01 (2537 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "378": [
       "delver",
-      ["Acheron", 94, "https://t.me/rcgdrating/4086", "2020-01-01 (2536 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Acheron", 94, "https://t.me/rcgdrating/4086", "2020-01-01 (2537 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "388": [
       "Flik",
-      ["Slaughterhouse", 81, "https://t.me/flikgmd/1302", "2020-01-01 (2536 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Slaughterhouse", 81, "https://t.me/flikgmd/1302", "2020-01-01 (2537 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "396": [
       "Bladed",
-      ["Acheron", 96, "https://discord.com/channels/395654171422097420/396433111245914112/1551649994476495004", "2020-01-01 (2536 дн.)", "видео не с YouTube (известна дата уровня)"],
-      ["Silent clubstep", 66, "https://discord.com/channels/395654171422097420/396433111245914112/1573573753638621226", "2020-01-01 (2536 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Acheron", 96, "https://discord.com/channels/395654171422097420/396433111245914112/1551649994476495004", "2020-01-01 (2537 дн.)", "видео не с YouTube (известна дата уровня)"],
+      ["Silent clubstep", 66, "https://discord.com/channels/395654171422097420/396433111245914112/1573573753638621226", "2020-01-01 (2537 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "454": [
       "spokeagny04",
-      ["Slaughterhouse", 75, "https://t.me/spokken1337/4923", "2020-01-01 (2536 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Slaughterhouse", 75, "https://t.me/spokken1337/4923", "2020-01-01 (2537 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "464": [
       "Nizelix",
-      ["Firework", 100, "", "2020-01-01 (2536 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Firework", 100, "", "2020-01-01 (2537 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "552": [
       "Cleyck",
-      ["Acheron", 89, "https://t.me/rcgdrating/4390", "2020-01-01 (2536 дн.)", "видео не с YouTube (известна дата уровня)"],
-      ["Slaughterhouse", 100, "", "2020-01-01 (2536 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Acheron", 89, "https://t.me/rcgdrating/4390", "2020-01-01 (2537 дн.)", "видео не с YouTube (известна дата уровня)"],
+      ["Slaughterhouse", 100, "", "2020-01-01 (2537 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "961": [
       "Faneria",
-      ["Acheron", 92, "https://t.me/faneria_tg/1826", "2020-01-01 (2536 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Acheron", 92, "https://t.me/faneria_tg/1826", "2020-01-01 (2537 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "1053": [
       "blessedandro",
-      ["Firework", 100, "", "2020-01-01 (2536 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Firework", 100, "", "2020-01-01 (2537 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1065": [
       "Luminovsky",
-      ["Firework", 94, "https://t.me/rcgdrating/2623", "2020-01-01 (2536 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Firework", 94, "https://t.me/rcgdrating/2623", "2020-01-01 (2537 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "1086": [
       "avudn",
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=NqPpCKpKN28", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=NqPpCKpKN28", "2020-01-01 (2537 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "2860": [
       "qzerdd",
-      ["Cognition", 100, "https://youtu.be/Ogfk0eIrNWs", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Cognition", 100, "https://youtu.be/Ogfk0eIrNWs", "2020-01-01 (2537 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "3088": [
       "ATaMAn",
-      ["The Golden", 100, "https://youtu.be/A0GUuQFZHOo?si=HhG6sOzyvJgxSs_R", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["The Golden", 100, "https://youtu.be/A0GUuQFZHOo?si=HhG6sOzyvJgxSs_R", "2020-01-01 (2537 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "3092": [
       "vowtz",
-      ["Slaughterhouse", 82, "https://youtu.be/oDglqRbxpPc", "2020-01-01 (2536 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["Slaughterhouse", 82, "https://youtu.be/oDglqRbxpPc", "2020-01-01 (2537 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "883": [
       "Tami",
-      ["poocubed", 88, "https://t.me/tgktami/3001", "2022-11-01 (1501 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["poocubed", 88, "https://t.me/tgktami/3001", "2022-11-01 (1502 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "1120": [
       "wetwer",
-      ["poocubed", 98, "https://t.me/wetwerrealm/2247", "2022-11-01 (1501 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["poocubed", 98, "https://t.me/wetwerrealm/2247", "2022-11-01 (1502 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "2859": [
       "V1zeth",
-      ["poocubed", 66, "", "2022-11-01 (1501 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["poocubed", 66, "", "2022-11-01 (1502 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "126": [
       "abb2k",
-      ["Kyouki", 98, "https://x.com/abb2k1/status/2117471498206073186?a=ULCs_hpZmBqUPM9Mr-k&s=20", "2022-11-24 (1478 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Kyouki", 98, "https://x.com/abb2k1/status/2117471498206073186?a=ULCs_hpZmBqUPM9Mr-k&s=20", "2022-11-24 (1479 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "205": [
       "Gokill",
-      ["Kyouki", 100, "", "2022-11-24 (1478 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Kyouki", 100, "", "2022-11-24 (1479 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1109": [
       "Grief",
-      ["Sinister Silence", 91, "", "2022-12-01 (1471 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Sinister Silence", 91, "", "2022-12-01 (1472 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1172": [
       "Imbeemed",
-      ["Avernus", 77, "https://t.me/rcgdrating/5060?comment=13457", "2023-03-30 (1352 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Avernus", 77, "https://t.me/rcgdrating/5060?comment=13457", "2023-03-30 (1353 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "597": [
       "MrMauster",
-      ["Saul Goodman", 100, "", "2023-05-30 (1291 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Saul Goodman", 100, "", "2023-05-30 (1292 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "737": [
       "Azura",
-      ["Saul Goodman", 73, "", "2023-05-30 (1291 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Saul Goodman", 73, "", "2023-05-30 (1292 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1078": [
       "vatkad",
-      ["Saul Goodman", 68, "https://t.me/rcgdrating/4627?single", "2023-05-30 (1291 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Saul Goodman", 68, "https://t.me/rcgdrating/4627?single", "2023-05-30 (1292 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "277": [
       "The_Bat0",
-      ["KOCMOC", 85, "https://t.me/rcsleerstvo/5559", "2023-06-01 (1289 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["KOCMOC", 85, "https://t.me/rcsleerstvo/5559", "2023-06-01 (1290 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "739": [
       "terraaiguess",
-      ["KOCMOC", 100, "https://www.youtube.com/watch?v=63kZfCHPRGs", "2023-06-01 (1289 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
+      ["KOCMOC", 100, "https://www.youtube.com/watch?v=63kZfCHPRGs", "2023-06-01 (1290 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Sign in to confirm you’re not a bot; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: YouTube просит подтвердить, что вы не бот (известна дата уровня)"]
     ],
     "1093": [
       "Abibus",
-      ["KOCMOC", 82, "https://t.me/rcgdrating/5118?single", "2023-06-01 (1289 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["KOCMOC", 82, "https://t.me/rcgdrating/5118?single", "2023-06-01 (1290 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "1293": [
       "ilyas_karabas",
-      ["Solar Flare", 100, "", "2023-06-01 (1289 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Solar Flare", 100, "", "2023-06-01 (1290 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "873": [
       "forewad",
-      ["Deimos", 72, "", "2023-08-08 (1221 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Deimos", 72, "", "2023-08-08 (1222 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "1064": [
       "Pulsarishko",
-      ["Deimos", 60, "https://t.me/rcgdrating/3992", "2023-08-08 (1221 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Deimos", 60, "https://t.me/rcgdrating/3992", "2023-08-08 (1222 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "134": [
       "XBelugaX",
-      ["Tidal Wave", 87, "https://x.com/XBelugaX1/status/2097418018506539287?a=Ucrv0r8Od3c11KcVIyw&s=20", "2023-09-11 (1187 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Tidal Wave", 87, "https://x.com/XBelugaX1/status/2097418018506539287?a=Ucrv0r8Od3c11KcVIyw&s=20", "2023-09-11 (1188 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "547": [
       "t0xx",
-      ["The Wonder of You", 100, "", "2023-11-03 (1134 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["The Wonder of You", 100, "", "2023-11-03 (1135 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "751": [
       "ArtCZzz",
-      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=7ACqcvt3QSY", "2023-11-04 (1133 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
+      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=7ACqcvt3QSY", "2023-11-04 (1134 дн.)", "YouTube не отдал дату видео: WEB: LOGIN_REQUIRED: Private video; ANDROID: HTTPError HTTP Error 400: Bad Request; страница: на странице видео нет даты (видео удалено или закрыто) (известна дата уровня)"]
     ],
     "1695": [
       "Borde",
@@ -724,27 +719,27 @@
     ],
     "25": [
       "xalval",
-      ["Thinking Space II", 82, "", "2025-05-25 (564 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Thinking Space II", 82, "", "2025-05-25 (565 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "911": [
       "Hallow",
-      ["BRITNEY NO SCLEARS", 100, "", "2026-01-21 (323 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["BRITNEY NO SCLEARS", 100, "", "2026-01-21 (324 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "79": [
       "Komet01",
-      ["Penumbral", 92, "https://www.youtube.com/post/Ugkxr3HysXkAyhJmbbd8VGjSkndrR8OWfdKj", "2026-03-30 (255 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Penumbral", 92, "https://www.youtube.com/post/Ugkxr3HysXkAyhJmbbd8VGjSkndrR8OWfdKj", "2026-03-30 (256 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "15": [
       "zLevii",
-      ["Ashley Wave Trials", 100, "", "2026-06-02 (192 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Ashley Wave Trials", 100, "", "2026-06-02 (193 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "110": [
       "itzhealer",
-      ["Ashley Wave Trials", 93, "https://t.me/itzhealer/318", "2026-06-02 (192 дн.)", "видео не с YouTube (известна дата уровня)"]
+      ["Ashley Wave Trials", 93, "https://t.me/itzhealer/318", "2026-06-02 (193 дн.)", "видео не с YouTube (известна дата уровня)"]
     ],
     "127": [
       "privarskii",
-      ["Ashley Wave Trials", 89, "", "2026-06-02 (192 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
+      ["Ashley Wave Trials", 89, "", "2026-06-02 (193 дн.)", "на CoreBoard нет ссылки на видео (известна дата уровня)"]
     ],
     "14": [
       "weyolll3",
