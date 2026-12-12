@@ -381,11 +381,11 @@
     "43": [
       "SpaceRS",
       ["Nullscapes", 100, "https://www.youtube.com/watch?v=zELY21ZZE-M"],
+      ["Thinking Space II", 70, ""],
       ["Avernus", 100, "https://www.youtube.com/watch?v=GUusHlzDbyY"],
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=Swg6v3z_Tfo"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=8022pYjUcuk"],
-      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=6pjcHLfZPp4"],
-      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=z8aRQzJFIWM"]
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=6pjcHLfZPp4"]
     ],
     "44": [
       "DeividG",
@@ -2725,7 +2725,7 @@
     ],
     "304": [
       "Hels",
-      ["Fiberglass", 100, ""],
+      ["Fiberglass", 100, "https://www.youtube.com/watch?v=fFazE3axL2o"],
       ["ace", 100, "https://www.youtube.com/watch?v=l1SAabXIKVk"],
       ["Snowbound", 100, "https://www.youtube.com/watch?v=uHADbMuVaOM"],
       ["The Hallucination", 100, "https://www.youtube.com/watch?v=NL5VY8eFvAA"],
@@ -8175,7 +8175,8 @@
       "Eplesmak",
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=dw7rEBI5NR4"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=ZKTT7q3sb4w"],
-      ["Solar Flare", 100, "https://www.youtube.com/watch?v=eCtgeEhKfwA"]
+      ["Solar Flare", 100, "https://www.youtube.com/watch?v=eCtgeEhKfwA"],
+      ["Trickshot", 100, "https://www.youtube.com/watch?v=IAiJbE-cz4Y"]
     ],
     "918": [
       "Billzer",
@@ -9470,6 +9471,7 @@
       "naiut",
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=ar7JHaIz3A0"],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=jwUa0vtsXyU"],
+      ["Slaughterhouse", 79, ""],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=X05ESwxsAtY"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=lpRzyrHmdKk"],
       ["Cobwebs", 100, "https://www.youtube.com/watch?v=RkVXXe6CXUU"]
@@ -10853,6 +10855,7 @@
       "Pitbull",
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=wVJ0afSPS7Q"],
       ["ROCKBOTTOM", 100, "https://www.youtube.com/watch?v=ZukBcmUsY-I"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=pl8yCPZGbeU"],
       ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=g6Mg95oYlZg"],
       ["poocubed", 50, "https://www.youtube.com/watch?v=YTbXBo2TTew"],
       ["Tartarus", 95, "https://youtu.be/Od1s6eiOrL8"]
@@ -17429,7 +17432,7 @@
     ],
     "2125": [
       "Katsu",
-      ["Silent clubstep", 78, "https://www.youtube.com/watch?v=Dd2CfvA77RA"]
+      ["Silent clubstep", 100, "https://www.youtube.com/watch?v=g9WIOIhLE78"]
     ],
     "2126": [
       "Popsi",
@@ -19406,6 +19409,7 @@
     ],
     "2446": [
       "zlayse",
+      ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=A00ujfPDBzo"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=izIiHPCCEQw"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=GdWiqCxLx7A"],
       ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=-ag8hom1W2s"],
@@ -19556,6 +19560,7 @@
     "2467": [
       "kolip",
       ["TrakineS", 100, "https://www.youtube.com/watch?v=WT9XyC9mFgc"],
+      ["poocubed", 78, "https://www.youtube.com/watch?v=0gGAyNbZ330"],
       ["Time Lapse", 100, "https://www.youtube.com/watch?v=kbnFqluESTA"],
       ["Neon Skyline", 100, "https://www.youtube.com/watch?v=oEqAZaCNaUw"]
     ],
@@ -21540,10 +21545,6 @@
       ["Twilight", 100, "https://www.youtube.com/watch?v=MbPGH_Pc718"],
       ["Amalgam", 100, "https://www.youtube.com/watch?v=uVGRgfjSpPs"]
     ],
-    "2916": [
-      "Nocturnis",
-      ["Solar Flare", 100, "https://www.youtube.com/watch?v=tiHoXAXYyfM"]
-    ],
     "2917": [
       "Ermasnat",
       ["Slaughterhouse", 83, "https://www.youtube.com/watch?v=trdrQ_YEdrQ"],
@@ -22318,6 +22319,12 @@
     "3092": [
       "vowtz",
       ["Slaughterhouse", 82, ""]
+    ],
+    "3093": [
+      "lPissaa",
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=cKDjMMpM5CU"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=c0w0wnL0Txw"],
+      ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=RJsZ06HSGCE"]
     ]
   }
 }
