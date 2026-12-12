@@ -171486,7 +171486,12 @@
       "wml": [
         5498
       ],
-      "coreboard": {}
+      "coreboard": {
+        "mobile": {
+          "id": 251,
+          "nick": "ethernall60hz"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -188011,7 +188016,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@qssleepy"
+        "https://www.youtube.com/@qssleepy",
+        "https://www.youtube.com/@sleepyaces"
       ]
     }
   },
@@ -435380,6 +435386,108 @@
     "other_lists": {
       "pointercrate": [
         73756
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "44949": {
+    "_name": "flatfish",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@folkvalleytr"
+      ]
+    }
+  },
+  "63582": {
+    "_name": "reaperpalach",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@reaperpalach"
+      ]
+    }
+  },
+  "65138": {
+    "_name": "Aumal",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Aumal123"
+      ]
+    }
+  },
+  "65203": {
+    "_name": "thomhax",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@jabasr-c2w"
+      ]
+    }
+  },
+  "pc73757": {
+    "_name": "Oveeer",
+    "other_lists": {
+      "pointercrate": [
+        73757
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73758": {
+    "_name": "chainazoid",
+    "other_lists": {
+      "pointercrate": [
+        73758
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73759": {
+    "_name": "Ager178",
+    "other_lists": {
+      "pointercrate": [
+        73759
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73763": {
+    "_name": "inerstelar",
+    "other_lists": {
+      "pointercrate": [
+        73763
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73766": {
+    "_name": "Excelleren",
+    "other_lists": {
+      "pointercrate": [
+        73766
       ],
       "coreboard": {},
       "wml": []
