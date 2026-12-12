@@ -407704,6 +407704,11 @@
       ],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@GEEG_GD"
+      ]
     }
   },
   "pc73140": {
@@ -435724,6 +435729,107 @@
     "other_lists": {
       "pointercrate": [
         73770
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "22266": {
+    "_name": "pixteto",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@notreallywoff"
+      ]
+    }
+  },
+  "24408": {
+    "_name": "Onaymus23",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@nonsens-cm9zv"
+      ]
+    }
+  },
+  "43306": {
+    "_name": "Sn3LLt",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@SNELTofficial"
+      ]
+    }
+  },
+  "61741": {
+    "_name": "kotakbass0",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@KOTAKBASS0"
+      ]
+    }
+  },
+  "65194": {
+    "_name": "VireqonGD",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@VireqonYT"
+      ]
+    }
+  },
+  "65200": {
+    "_name": "FanndasS",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@fanndassgd"
+      ]
+    }
+  },
+  "65205": {
+    "_name": "RandomGd",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@RandomGD12"
+      ]
+    }
+  },
+  "pc73771": {
+    "_name": "@marcocampisiofficial",
+    "other_lists": {
+      "pointercrate": [
+        73771
       ],
       "coreboard": {},
       "wml": []
