@@ -1,7 +1,7 @@
 {
   "levels": {
     "3442": {"place": 1, "name": "GRIEF", "T": 99.0, "t": 66.0},
-    "3436": {"place": 2, "name": "Artemis 13", "T": 99.0, "t": 52.0},
+    "3436": {"place": 2, "name": "Artemis 13", "T": 90.0, "t": 52.0},
     "3393": {"place": 3, "name": "Society", "T": 99.0, "t": 66.0},
     "3226": {"place": 4, "name": "Thinking Space II", "T": 95.0, "t": 65.0},
     "2976": {"place": 5, "name": "Amethyst", "T": 82.0, "t": 40.0},
