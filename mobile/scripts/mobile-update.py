@@ -156,18 +156,17 @@ def attach_videos_and_commands(out):
     (out / "commands.txt").write_text("\n\n".join(blocks) + ("\n" if blocks else ""), "utf-8")
     (out / "missing_video_links.txt").write_text("\n".join(no_video) + ("\n" if no_video else ""), "utf-8")
 
-    # новые игроки: видео в missing_players.json нет совсем, записи [ID уровня, процент]
+    # новые игроки: переводим в общий формат cbd/: "ID": ["ник", "PL" или null, [уровень, %, ссылка], ...]
     players = read_json(out / "missing_players.json", {"users": {}}).get("users", {})
-    for info in players.values():
+    result = {}
+    for pid, info in players.items():
+        rows = [info["nick"], info.get("country_code")]        # ник, потом страна (None станет null)
         for rec in info.get("records", []):
-            rec[:] = rec[:2]
-    with open(out / "missing_players.json", "w", encoding="utf-8") as f:
-        f.write('{\n  "users": {\n')
-        items = list(players.items())
-        for i, (pid, info) in enumerate(items):
-            f.write("    " + json.dumps(pid, ensure_ascii=False) + ": " + json.dumps(info, ensure_ascii=False))
-            f.write(",\n" if i < len(items) - 1 else "\n")
-        f.write("  }\n}\n")
+            lid, pct = str(rec[0]), rec[1]
+            name = (levels.get(lid) or {}).get("name") or lid  # название вместо ID уровня
+            rows.append([name, pct, video_of(info.get("gdr_id"), lid, pct)])
+        result[pid] = rows
+    write_users(out / "missing_players.json", result)
     n = sum(len(v) for v in nicks.values())
     print(f"Видео из WML: записей {n}, без видео {len(no_video)}")
 
