@@ -121,7 +121,7 @@
       "weyolll3",
       ["Tidal Wave", 100, "https://www.youtube.com/watch?v=V4RiH7Jwgf8"],
       ["Antarctic Lights", 100, "https://www.youtube.com/watch?v=Z1snChQCzX4"],
-      ["The Bloop", 100, ""],
+      ["The Bloop", 100, "https://www.youtube.com/watch?v=yTPwPS6lEpc"],
       ["Subsuming Vortex", 100, "https://www.youtube.com/watch?v=oso6-DfDdN0"],
       ["Ultra Paracosm", 100, "https://www.youtube.com/watch?v=a8dMZWL8FVg"],
       ["Avernus", 100, "https://www.youtube.com/watch?v=e4D9jIV68HU"]
@@ -4369,12 +4369,12 @@
     ],
     "490": [
       "Wooshify",
+      ["Voltage", 100, ""],
       ["Firework", 100, "https://www.youtube.com/watch?v=f0QWrhU8X5E"],
       ["NOMAD", 100, "https://www.youtube.com/watch?v=hu_bdYb37cA"],
       ["Acheron", 72, "https://www.youtube.com/watch?v=ybshRKgel_I"],
       ["The Plunge", 100, "https://www.youtube.com/watch?v=0cTty5F2tTA"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=5HpHfoZy3Uo"],
-      ["BPATA MPAKA", 100, "https://www.youtube.com/watch?v=y2m_89L2iJk"]
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=5HpHfoZy3Uo"]
     ],
     "491": [
       "Electrical",
@@ -8372,12 +8372,12 @@
     ],
     "942": [
       "kovosrutek",
+      ["LIMBO", 100, "https://www.youtube.com/watch?v=AmCIv4bm6Us"],
       ["Climax", 100, "https://www.youtube.com/watch?v=Lj6X7TOexXE"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=4NuCfN2UUgc"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=e-NZjAlSP-I"],
       ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=baPKO8Xk5f8"],
-      ["Starlit Stroll", 100, "https://www.youtube.com/watch?v=0N6oJscGfGg"],
-      ["Shukketsu", 100, "https://www.youtube.com/watch?v=j9TjHgg4bU4"]
+      ["Starlit Stroll", 100, "https://www.youtube.com/watch?v=0N6oJscGfGg"]
     ],
     "943": [
       "realiosteelio",
@@ -8647,12 +8647,12 @@
     ],
     "974": [
       "BooYaN4iK",
+      ["The Hallucination", 100, "https://www.youtube.com/watch?v=-cL-1Yh3MgA"],
       ["The Plunge", 100, "https://www.youtube.com/watch?v=ntxMMrsw0lI"],
       ["The Wonder of You", 100, "https://www.youtube.com/watch?v=a8qhEe1cbfM"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=SMyCWudatOY"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=qf6oczeiMdU"],
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=o40mUgv9gLU"],
-      ["Judgement Knights", 100, "https://www.youtube.com/watch?v=8qLuaDcLllg"]
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=o40mUgv9gLU"]
     ],
     "975": [
       "klaps",
@@ -10110,6 +10110,7 @@
       "1nsani1ty",
       ["poocubed", 100, "https://www.youtube.com/watch?v=6mFyt_iNABs"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=J4BDsKDV3g4"],
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=szg-KT3Vu0w"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=thucqHxFPr8"],
       ["Cognition", 100, "https://www.youtube.com/watch?v=Zg17Oty1E80"],
       ["Cobwebs", 100, "https://www.youtube.com/watch?v=P_Svmo28onk"]
@@ -10910,6 +10911,7 @@
       "MoonLight",
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=2Vl3OM5_TJo"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=yJvJm38_-2g"],
+      ["ROCKBOTTOM", 100, "https://www.youtube.com/watch?v=EC-t1PbcMW8"],
       ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=g9IOMXh1iCU"]
     ],
     "1262": [
@@ -11863,10 +11865,10 @@
     "1389": [
       "Cclixgd",
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=4zTv_mrf4R0"],
+      ["poocubed", 100, "https://www.youtube.com/watch?v=oTOW7Y150EY"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=eRFiaiCwnUk"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=I_SVfAM3DfI"],
       ["Sanctity", 100, "https://www.youtube.com/watch?v=gPUvFreJu-w"],
-      ["poocubed", 91, "https://www.youtube.com/watch?v=6Fh5CfdhfIc"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=TwQGFavAf3Y"]
     ],
     "1390": [
@@ -12713,6 +12715,7 @@
     ],
     "1492": [
       "Nelubra",
+      ["Acheron", 100, ""],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=c0_N1E7ZQOk"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=RDJ4oLIW8y0"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=0v2rPzznsIs"],
@@ -19714,6 +19717,7 @@
     ],
     "2493": [
       "Blinkkous",
+      ["Trickshot", 100, ""],
       ["Terminal Rampancy", 100, "https://www.youtube.com/watch?v=Q8VO6AOvzBQ"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=QdnxiYjkHl4"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=-Hpldb-LAkg"],
@@ -20283,6 +20287,7 @@
     ],
     "2579": [
       "nootmax",
+      ["Gaggatrondra", 100, "https://www.youtube.com/watch?v=5T2399I03AA"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=zmdqQFx8aXo"],
       ["Critical Heat", 100, "https://www.youtube.com/watch?v=v2b0pOfZZAU"]
     ],
@@ -21275,11 +21280,11 @@
     ],
     "2860": [
       "qzerdd",
-      ["The Golden", 100, ""],
+      ["The Golden", 100, "https://www.youtube.com/watch?v=Pq6s80F5J3Y"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=_IhafFSvLLY"],
       ["Crimson Planet", 100, "https://www.youtube.com/watch?v=E3Vws7HVruA"],
       ["qoUEO", 100, "https://www.youtube.com/watch?v=qxMXtIfMChY"],
-      ["Cognition", 100, ""],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=Ogfk0eIrNWs"],
       ["RUST", 100, "https://www.youtube.com/watch?v=_PiWi0rlGvY"]
     ],
     "2861": [
@@ -22325,6 +22330,11 @@
     "3095": [
       "CrimsonRedVermillion",
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=0j32NPJk30E"]
+    ],
+    "3096": [
+      "skibaqara",
+      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=J1vQbfzVZ60"],
+      ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=_Skhk-HXf14"]
     ]
   }
 }
