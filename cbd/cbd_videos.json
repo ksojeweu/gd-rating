@@ -159,8 +159,8 @@
       ["Ashley Wave Trials", 100, "https://www.youtube.com/watch?v=boVfbpfrBNY"],
       ["Ultra Paracosm", 100, "https://www.youtube.com/watch?v=KI-OaWpAthQ"],
       ["andromeda", 100, "https://www.youtube.com/watch?v=2d7SF57ph_A"],
-      ["Acheron", 100, "https://www.youtube.com/watch?v=LgGRfBKtP7s"],
-      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=WIdUk5yYH-k"]
+      ["Spectre", 100, ""],
+      ["Acheron", 100, "https://www.youtube.com/watch?v=LgGRfBKtP7s"]
     ],
     "19": [
       "Hover",
@@ -662,8 +662,8 @@
       ["Subsuming Vortex", 100, "https://www.youtube.com/watch?v=A9A1DqJ8GF0"],
       ["Avernus", 100, "https://www.youtube.com/watch?v=lbgWSlKX9iY"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=4zaCGrG_qHQ"],
+      ["Silent Jumper", 53, ""],
       ["Tidal Wave", 59, "https://www.youtube.com/watch?v=1nThWFvsRMw"],
-      ["Silent Jumper", 46, ""],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=aR84lx3kka8"]
     ],
     "75": [
@@ -16258,12 +16258,12 @@
     ],
     "1952": [
       "Xem",
+      ["Ultra Paracosm", 100, ""],
       ["Fiberglass", 100, ""],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=w97xUHtRBLk"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=L75PVQ65ybM"],
       ["NervHell", 100, "https://www.youtube.com/watch?v=4ELX8wqXmrs"],
-      ["poocubed", 100, "https://www.youtube.com/watch?v=vMZcWBMYigY"],
-      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=4IaDAFtm3qg"]
+      ["poocubed", 100, "https://www.youtube.com/watch?v=vMZcWBMYigY"]
     ],
     "1953": [
       "tenkeyless",
