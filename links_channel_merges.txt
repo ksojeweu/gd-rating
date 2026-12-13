@@ -1706,3 +1706,8 @@
     общие каналы: https://www.youtube.com/@Limestone727
     поглощено: pc73725 (Limestone), аккаунты: {'pointercrate': [73725]}
 
+===== 2026-12-13 19:41:41 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 38584 (Goydaslav)
+    общие каналы: https://www.youtube.com/@GMDaun
+    поглощено: wml5131 (AchkihZhirliy), аккаунты: {'wml': [5131]}
+
