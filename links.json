@@ -266327,21 +266327,6 @@
       ]
     }
   },
-  "pc40153": {
-    "_name": "xSpeedPhreek",
-    "other_lists": {
-      "pointercrate": [
-        40153
-      ],
-      "wml": [],
-      "coreboard": {}
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@xspeedphreek9952"
-      ]
-    }
-  },
   "pc40157": {
     "_name": "Fer4Play",
     "other_lists": {
@@ -358598,26 +358583,6 @@
       ]
     }
   },
-  "pc64424": {
-    "_name": "sorrow",
-    "other_lists": {
-      "pointercrate": [
-        64424
-      ],
-      "wml": [],
-      "coreboard": {
-        "main": {
-          "id": 594,
-          "nick": "sorrow"
-        }
-      }
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@sorrowgd"
-      ]
-    }
-  },
   "pc64425": {
     "_name": "zFloss",
     "other_lists": {
@@ -375843,26 +375808,6 @@
       ],
       "wml": [],
       "coreboard": {}
-    }
-  },
-  "pc67313": {
-    "_name": "DeimCGD",
-    "other_lists": {
-      "pointercrate": [
-        67313
-      ],
-      "wml": [],
-      "coreboard": {
-        "main": {
-          "id": 1902,
-          "nick": "DeimCGD"
-        }
-      }
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@DeimCGD"
-      ]
     }
   },
   "pc67314": {
@@ -424442,21 +424387,6 @@
       "coreboard": {}
     }
   },
-  "wml5306": {
-    "_name": "Fatseniy86",
-    "other_lists": {
-      "pointercrate": [],
-      "wml": [
-        5306
-      ],
-      "coreboard": {}
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@Noob_graveyard"
-      ]
-    }
-  },
   "wml5420": {
     "_name": "Anchovy",
     "other_lists": {
@@ -436934,6 +436864,376 @@
     "other_lists": {
       "pointercrate": [
         73814
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "42168": {
+    "_name": "sorrowgd",
+    "other_lists": {
+      "pointercrate": [
+        64424
+      ],
+      "coreboard": {
+        "main": {
+          "id": 594,
+          "nick": "sorrow"
+        }
+      },
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@sorrowgd"
+      ]
+    }
+  },
+  "68423": {
+    "_name": "xSpeedPhreek",
+    "other_lists": {
+      "pointercrate": [
+        40153
+      ],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@xspeedphreek9952"
+      ]
+    }
+  },
+  "19424": {
+    "_name": "Blizzz",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Bliz3z"
+      ]
+    }
+  },
+  "27939": {
+    "_name": "fajiX",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@klywrexgmd"
+      ]
+    }
+  },
+  "33460": {
+    "_name": "Ratchik",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Ratchik"
+      ]
+    }
+  },
+  "47876": {
+    "_name": "DeimCGD",
+    "other_lists": {
+      "pointercrate": [
+        67313
+      ],
+      "coreboard": {
+        "main": {
+          "id": 1902,
+          "nick": "DeimCGD"
+        }
+      },
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@DeimCGD"
+      ]
+    }
+  },
+  "55947": {
+    "_name": "sodu",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Soduugmd"
+      ]
+    }
+  },
+  "56932": {
+    "_name": "Csobi",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@robogo809"
+      ]
+    }
+  },
+  "57236": {
+    "_name": "Danto",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@DantoGDM"
+      ]
+    }
+  },
+  "58225": {
+    "_name": "Wazzaaap",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@What-j1t"
+      ]
+    }
+  },
+  "61685": {
+    "_name": "kwizygd",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@kwizy0205"
+      ]
+    }
+  },
+  "63887": {
+    "_name": "unkknown",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@unkknowngd"
+      ]
+    }
+  },
+  "65216": {
+    "_name": "roguey11",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@igotdripp"
+      ]
+    }
+  },
+  "65330": {
+    "_name": "kyron",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@kyronqw"
+      ]
+    }
+  },
+  "65417": {
+    "_name": "Fatseniy86",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": [
+        5306
+      ]
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Noob_graveyard"
+      ]
+    }
+  },
+  "65503": {
+    "_name": "gotuss",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@gototuss"
+      ]
+    }
+  },
+  "65511": {
+    "_name": "Kampot2211",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Mount_ainsGD"
+      ]
+    }
+  },
+  "65515": {
+    "_name": "goofoutthesunroof",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@goofoutthesunroof"
+      ]
+    }
+  },
+  "65527": {
+    "_name": "TranquilityGD",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@TranquilityGMD"
+      ]
+    }
+  },
+  "65550": {
+    "_name": "gumometry",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@gumometry"
+      ]
+    }
+  },
+  "65573": {
+    "_name": "Brouki171",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@brouki1714"
+      ]
+    }
+  },
+  "65877": {
+    "_name": "Voxesing",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Voxesing"
+      ]
+    }
+  },
+  "66903": {
+    "_name": "Averyyy",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Averyvery67"
+      ]
+    }
+  },
+  "68555": {
+    "_name": "ItsCypherGD",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@ItsCypherGD"
+      ]
+    }
+  },
+  "pc73815": {
+    "_name": "Ionutplays99",
+    "other_lists": {
+      "pointercrate": [
+        73815
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73816": {
+    "_name": "Mutedlol",
+    "other_lists": {
+      "pointercrate": [
+        73816
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73817": {
+    "_name": "TheGuyCyn",
+    "other_lists": {
+      "pointercrate": [
+        73817
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73818": {
+    "_name": "patatillas",
+    "other_lists": {
+      "pointercrate": [
+        73818
       ],
       "coreboard": {},
       "wml": []

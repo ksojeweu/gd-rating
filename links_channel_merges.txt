@@ -1725,3 +1725,12 @@
     общие каналы: https://www.youtube.com/@reytrvp
     поглощено: pc73812 (Rey Trvp), аккаунты: {'pointercrate': [73812]}
 
+===== 2026-12-14 19:52:00 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 47876 (DeimCGD)
+    общие каналы: https://www.youtube.com/@DeimCGD
+    поглощено: pc67313 (DeimCGD), аккаунты: {'pointercrate': [67313], 'coreboard': ['main:1902']}
+
+СКЛЕЕНО В 65417 (Fatseniy86)
+    общие каналы: https://www.youtube.com/@Noob_graveyard
+    поглощено: wml5306 (Fatseniy86), аккаунты: {'wml': [5306]}
+
