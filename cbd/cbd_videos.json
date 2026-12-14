@@ -1569,9 +1569,9 @@
       ["Kyouki", 100, "https://www.youtube.com/watch?v=hIGMM2nAAHQ"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=HG4US4ltFnk"],
       ["Deimos", 100, "https://www.youtube.com/watch?v=XEI4giMTcOM"],
+      ["CHIL", 100, "https://www.youtube.com/watch?v=33FE9vtLcSM"],
       ["BRITNEY NO SCLEARS", 100, "https://www.youtube.com/watch?v=EKVwLwAY6ao"],
-      ["poocubed", 100, "https://www.youtube.com/watch?v=ZVaZzXjtD4w"],
-      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=77klAat41Ns"]
+      ["poocubed", 100, "https://www.youtube.com/watch?v=ZVaZzXjtD4w"]
     ],
     "178": [
       "miguel6456",
@@ -1917,12 +1917,12 @@
     ],
     "216": [
       "geodom",
+      ["Acheron", 100, "https://www.youtube.com/watch?v=5usKyqfWj2s"],
       ["Fiberglass", 100, "https://www.youtube.com/watch?v=qq1asTLNgqo"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=mC1kIZVPS9M"],
       ["CHIL", 100, "https://www.youtube.com/watch?v=IojkLlLJdH8"],
       ["Snowbound", 100, "https://www.youtube.com/watch?v=nFRtSGp6Wro"],
-      ["Firework", 100, "https://www.youtube.com/watch?v=9ls5XeDNj8A"],
-      ["poocubed", 100, "https://www.youtube.com/watch?v=BMAFGe3AXJQ"]
+      ["Firework", 100, "https://www.youtube.com/watch?v=9ls5XeDNj8A"]
     ],
     "217": [
       "fusion425",
@@ -2272,7 +2272,7 @@
       ["KOSETSU", 100, "https://www.youtube.com/watch?v=GCdhBw9H76E"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=DGTZaJnpw_0"],
       ["Calibrate", 100, "https://www.youtube.com/watch?v=nqSLDgRFcWQ"],
-      ["The Catacombs", 100, "https://www.youtube.com/watch?v=hAzOJPJ9Jy8"]
+      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=QJpc6IPHH40"]
     ],
     "256": [
       "SagerR",
@@ -2684,8 +2684,8 @@
       ["Deimos", 100, "https://www.youtube.com/watch?v=56NDQwP7GhA"],
       ["NervHell", 100, "https://www.youtube.com/watch?v=0NH_AunAF7E"],
       ["NOMAD", 100, "https://www.youtube.com/watch?v=_JyJ_QId6AQ"],
-      ["LIMBO", 100, "https://www.youtube.com/watch?v=ffx46AmL0Mg"],
-      ["Decks Dark", 100, "https://www.youtube.com/watch?v=zKeNXk6IC_c"]
+      ["poocubed", 100, "https://www.youtube.com/watch?v=PVMvdsNoD0I"],
+      ["LIMBO", 100, "https://www.youtube.com/watch?v=ffx46AmL0Mg"]
     ],
     "302": [
       "fungus",
@@ -3338,7 +3338,7 @@
       ["Calibrate", 100, "https://www.youtube.com/watch?v=cxuk8yHN7S8"],
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=NSYwGLyLn7s"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=zOvgSjZTQZE"],
-      ["Midnight", 100, "https://www.youtube.com/watch?v=spv5Qrz_Fgo"]
+      ["ORDINARY", 100, "https://www.youtube.com/watch?v=e9Hiatptugk"]
     ],
     "375": [
       "SheeeshGD",
@@ -3585,11 +3585,11 @@
     "402": [
       "piesy",
       ["Thinking Space II (Legacy)", 100, "https://www.twitch.tv/videos/2923725852"],
+      ["Calibrate", 100, "https://www.twitch.tv/videos/2952553923"],
       ["The Hallucination", 100, "https://www.youtube.com/watch?v=j_QZvBAqMBI"],
       ["Blooming Blossoms", 100, "https://www.youtube.com/watch?v=GU-qfLRoDMo"],
       ["Solar Flare", 100, "https://www.twitch.tv/videos/2937976369"],
-      ["Collapse", 100, "https://www.youtube.com/watch?v=TlKxJYDOws4"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=n1_3JED1Jh8"]
+      ["Collapse", 100, "https://www.youtube.com/watch?v=TlKxJYDOws4"]
     ],
     "403": [
       "Mystery",
@@ -4534,9 +4534,9 @@
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=0tvTTumrexg"],
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=gWqMC9csZ9s"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=BJ1Dl2JJQgA"],
+      ["Collapse", 100, "https://www.youtube.com/watch?v=ulhLsAZKAxw"],
       ["LIMBO", 100, "https://www.youtube.com/watch?v=wcZ_6GDE7uw"],
-      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=CLbqa_K6zQQ"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=o6iYSnamqeA"]
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=CLbqa_K6zQQ"]
     ],
     "509": [
       "luisf",
@@ -5198,11 +5198,11 @@
     "583": [
       "ImCax",
       ["Snowbound", 100, "https://www.youtube.com/watch?v=Vvi-JLEvTLg"],
+      ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=lZGH_dpbVDo"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=OPWT6bQODkg"],
       ["ORDINARY", 100, "https://www.youtube.com/watch?v=yM7FGsN4AlI"],
       ["Midnight", 100, "https://www.youtube.com/watch?v=TIMC_WayTW4"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=m9Zqt8_qxKk"],
-      ["Judgement Knights", 100, "https://www.youtube.com/watch?v=tN91LF4Rfnc"]
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=m9Zqt8_qxKk"]
     ],
     "584": [
       "Jonah",
@@ -5246,8 +5246,8 @@
       ["Deimos", 100, "https://www.youtube.com/watch?v=1e-43yWQoD8"],
       ["LIMBO", 100, "https://www.youtube.com/watch?v=FKatCUdugnc"],
       ["Sinister Silence", 100, "https://www.youtube.com/watch?v=rQcHsfILxqE"],
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=AvLRa7oS4Eo"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=R3UAJ2QdaTE"]
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=3sladcqtYGs"],
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=AvLRa7oS4Eo"]
     ],
     "589": [
       "JustBloody",
@@ -8374,11 +8374,11 @@
     "942": [
       "kovosrutek",
       ["LIMBO", 100, "https://www.youtube.com/watch?v=AmCIv4bm6Us"],
+      ["The Plunge", 100, "https://www.youtube.com/watch?v=oWQ3MPlZjvs"],
       ["Climax", 100, "https://www.youtube.com/watch?v=Lj6X7TOexXE"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=4NuCfN2UUgc"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=e-NZjAlSP-I"],
-      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=baPKO8Xk5f8"],
-      ["Starlit Stroll", 100, "https://www.youtube.com/watch?v=0N6oJscGfGg"]
+      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=baPKO8Xk5f8"]
     ],
     "943": [
       "realiosteelio",
@@ -15546,6 +15546,7 @@
       "Leidro",
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=Mb9miz_88nA"],
       ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=fYHElCpzDYQ"],
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=mqz3YWf0xT0"],
       ["Kenos", 100, "https://www.youtube.com/watch?v=QMxWjzAylhM"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=n2ml6qwPtok"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=F09tR4BBudw"]
@@ -15929,12 +15930,12 @@
     ],
     "1908": [
       "Xaldz",
+      ["Jigsaw", 100, "https://www.youtube.com/watch?v=kSQk6nk1LeE"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=FtO84Wv-qFw"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=HFf8gTK9wJY"],
       ["Lithium", 100, "https://www.youtube.com/watch?v=3DB1qo-o3gk"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=9N0JAF1zV7g"],
-      ["Cognition", 100, "https://www.youtube.com/watch?v=l7FFUADf-tw"],
-      ["ATOMIC CANNON Mk II", 100, "https://www.youtube.com/watch?v=J77cA6_Iw0U"]
+      ["Cognition", 100, "https://www.youtube.com/watch?v=l7FFUADf-tw"]
     ],
     "1909": [
       "ant",
@@ -17170,6 +17171,7 @@
     "2086": [
       "Pallo76",
       ["Acheron", 72, "https://www.youtube.com/watch?v=1i9lz3D0Wsc"],
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=uxzzvA5Efp4"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=irhcGQVKK2Q"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=6AAjVXHUJuE"]
     ],
@@ -18390,6 +18392,7 @@
     "2275": [
       "hammy",
       ["Slaughterhouse", 84, "https://www.youtube.com/watch?v=qqgoQiptiak"],
+      ["paranoia", 100, "https://www.youtube.com/watch?v=wRAAp1WTVkc"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=GZBuTAes_GQ"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=KhqvVkz8pFk"]
     ],
@@ -20678,6 +20681,7 @@
     ],
     "2648": [
       "Smoothx",
+      ["Subterminal Point", 74, "https://www.youtube.com/watch?v=HMDkqdw5k2Y"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=iqF2OUA08k8"],
       ["Judgement Knights", 100, "https://www.youtube.com/watch?v=7XUwKSyMCiE"]
     ],
@@ -21801,7 +21805,7 @@
     ],
     "2977": [
       "Chxssy",
-      ["Slaughterhouse", 90, "https://www.youtube.com/watch?v=nGoU8HqDGKY"]
+      ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=k87uUgkL2yA"]
     ],
     "2978": [
       "Oxuss",
@@ -22355,6 +22359,28 @@
       "Mabb",
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=o3s9SKiwCHM"],
       ["Goober Rage Stage", 100, "https://www.youtube.com/watch?v=RlwFcx6UzL8"]
+    ],
+    "3100": [
+      "Ramble21",
+      ["Slaughterhouse", 81, "https://www.youtube.com/watch?v=gHR9uiqNjkA"],
+      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=DS8i2lID3go"],
+      ["Call Me Maybe", 100, "https://www.youtube.com/watch?v=Yu5MNwCTq3g"]
+    ],
+    "3101": [
+      "CelestialDivine",
+      ["Sanctity", 100, "https://www.youtube.com/watch?v=Obpj4ED0w40"],
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=dIKyDstHgXs"]
+    ],
+    "3102": [
+      "Keeps21",
+      ["Delta", 100, "https://www.youtube.com/watch?v=0Q9DDh0_W3k"],
+      ["Zodiac", 100, "https://www.youtube.com/watch?v=KFZdG_sVmCc"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=eOytLrZ-19w"]
+    ],
+    "3103": [
+      "silly safford",
+      ["Sanctity", 100, "https://www.youtube.com/watch?v=7SFAL29LZao"],
+      ["paranoia", 100, "https://www.youtube.com/watch?v=O6bUgq7TlYI"]
     ]
   }
 }
