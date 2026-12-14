@@ -1711,3 +1711,12 @@
     общие каналы: https://www.youtube.com/@GMDaun
     поглощено: wml5131 (AchkihZhirliy), аккаунты: {'wml': [5131]}
 
+===== 2026-12-14 02:10:26 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 28956 (fofaNN)
+    общие каналы: https://www.youtube.com/@fofaNNNNN
+    поглощено: pc72449 (fofaNN), аккаунты: {'pointercrate': [72449]}
+
+СКЛЕЕНО В 48015 (vFai)
+    общие каналы: https://www.youtube.com/@divineFaid
+    поглощено: pc73738 (vFai), аккаунты: {'pointercrate': [73738]}
+

@@ -57198,7 +57198,7 @@
       "coreboard": {
         "main": {
           "id": 1883,
-          "nick": "edyn111"
+          "nick": "edynn"
         }
       }
     },
@@ -130920,7 +130920,9 @@
   "28956": {
     "_name": "fofaNN",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        72449
+      ],
       "wml": [],
       "coreboard": {
         "main": {
@@ -177887,7 +177889,9 @@
   "48015": {
     "_name": "vFai",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73738
+      ],
       "wml": [
         5313
       ],
@@ -404070,16 +404074,6 @@
       "coreboard": {}
     }
   },
-  "pc72449": {
-    "_name": "fofaNN",
-    "other_lists": {
-      "pointercrate": [
-        72449
-      ],
-      "wml": [],
-      "coreboard": {}
-    }
-  },
   "pc72450": {
     "_name": "TrisDash",
     "other_lists": {
@@ -405269,6 +405263,11 @@
       ],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Duckman3242"
+      ]
     }
   },
   "pc72725": {
@@ -408124,6 +408123,11 @@
       ],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@codygmd"
+      ]
     }
   },
   "pc73204": {
@@ -434222,6 +434226,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@LimitlessYTB"
+      ]
     }
   },
   "pc73702": {
@@ -434232,6 +434241,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@timka2009timroblox"
+      ]
     }
   },
   "pc73707": {
@@ -435052,6 +435066,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@JackFisher-v3s5w"
+      ]
     }
   },
   "pc73737": {
@@ -435059,16 +435078,6 @@
     "other_lists": {
       "pointercrate": [
         73737
-      ],
-      "coreboard": {},
-      "wml": []
-    }
-  },
-  "pc73738": {
-    "_name": "vFai",
-    "other_lists": {
-      "pointercrate": [
-        73738
       ],
       "coreboard": {},
       "wml": []
@@ -436413,6 +436422,11 @@
       "pointercrate": [],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Hjalt-Salt"
+      ]
     }
   },
   "62265": {
@@ -436690,6 +436704,114 @@
     "other_lists": {
       "pointercrate": [
         73802
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "26538": {
+    "_name": "Cannonier",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@LoraphGD"
+      ]
+    }
+  },
+  "45481": {
+    "_name": "noahloves",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@noahlovesya"
+      ]
+    }
+  },
+  "48048": {
+    "_name": "DeluXeFW",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@%D0%BA%D0%B0%D1%80%D0%B0%D0%BA%D0%B0%D1%82%D0%B8%D1%86%D0%B0"
+      ]
+    }
+  },
+  "65413": {
+    "_name": "Lens0nikk",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Lens0nikk"
+      ]
+    }
+  },
+  "65460": {
+    "_name": "phaser",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@itsphaser4249"
+      ]
+    }
+  },
+  "65481": {
+    "_name": "HitoriTohru7",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@JorgeNitales-n8z"
+      ]
+    }
+  },
+  "pc73805": {
+    "_name": "hvnd",
+    "other_lists": {
+      "pointercrate": [
+        73805
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73808": {
+    "_name": "Lopera",
+    "other_lists": {
+      "pointercrate": [
+        73808
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73809": {
+    "_name": "Meta",
+    "other_lists": {
+      "pointercrate": [
+        73809
       ],
       "coreboard": {},
       "wml": []
