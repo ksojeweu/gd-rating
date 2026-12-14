@@ -1720,3 +1720,8 @@
     общие каналы: https://www.youtube.com/@divineFaid
     поглощено: pc73738 (vFai), аккаунты: {'pointercrate': [73738]}
 
+===== 2026-12-14 08:58:37 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 29783 (ReyX24)
+    общие каналы: https://www.youtube.com/@reytrvp
+    поглощено: pc73812 (Rey Trvp), аккаунты: {'pointercrate': [73812]}
+
