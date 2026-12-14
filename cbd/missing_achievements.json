@@ -4,6 +4,14 @@
       "geodom",
       ["Acheron", 100, "https://www.youtube.com/watch?v=5usKyqfWj2s"]
     ],
+    "177": [
+      "LuckyL4",
+      ["CHIL", 100, "https://www.youtube.com/watch?v=33FE9vtLcSM"]
+    ],
+    "255": [
+      "mancersito",
+      ["Saul Goodman", 100, "https://www.youtube.com/watch?v=QJpc6IPHH40"]
+    ],
     "301": [
       "TheFireInside",
       ["poocubed", 100, "https://www.youtube.com/watch?v=PVMvdsNoD0I"]
@@ -16,6 +24,10 @@
       "navethes",
       ["ORDINARY", 100, "https://www.youtube.com/watch?v=e9Hiatptugk"]
     ],
+    "508": [
+      "Jonete2",
+      ["Collapse", 100, "https://www.youtube.com/watch?v=ulhLsAZKAxw"]
+    ],
     "588": [
       "Phantomm",
       ["Tartarus", 100, "https://www.youtube.com/watch?v=3sladcqtYGs"]
@@ -24,13 +36,29 @@
       "ImCax",
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=lZGH_dpbVDo"]
     ],
+    "1856": [
+      "Leidro",
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=mqz3YWf0xT0"]
+    ],
     "2086": [
       "Pallo76",
       ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=uxzzvA5Efp4"]
     ],
+    "1908": [
+      "Xaldz",
+      ["Jigsaw", 100, "https://www.youtube.com/watch?v=kSQk6nk1LeE"]
+    ],
     "2275": [
       "hammy",
       ["paranoia", 100, "https://www.youtube.com/watch?v=wRAAp1WTVkc"]
+    ],
+    "2648": [
+      "Smoothx",
+      ["Subterminal Point", 74, "https://www.youtube.com/watch?v=HMDkqdw5k2Y"]
+    ],
+    "2977": [
+      "Chxssy",
+      ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=k87uUgkL2yA"]
     ]
   }
 }

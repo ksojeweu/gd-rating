@@ -1,4 +1,30 @@
 {
   "users": {
+    "3100": [
+      "Ramble21",
+      "NG",
+      ["Slaughterhouse", 81, "https://www.youtube.com/watch?v=gHR9uiqNjkA"],
+      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=DS8i2lID3go"],
+      ["Call Me Maybe", 100, "https://www.youtube.com/watch?v=Yu5MNwCTq3g"]
+    ],
+    "3101": [
+      "CelestialDivine",
+      "TH",
+      ["Sanctity", 100, "https://www.youtube.com/watch?v=Obpj4ED0w40"],
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=dIKyDstHgXs"]
+    ],
+    "3102": [
+      "Keeps21",
+      null,
+      ["Delta", 100, "https://www.youtube.com/watch?v=0Q9DDh0_W3k"],
+      ["Zodiac", 100, "https://www.youtube.com/watch?v=KFZdG_sVmCc"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=eOytLrZ-19w"]
+    ],
+    "3103": [
+      "silly safford",
+      "US",
+      ["Sanctity", 100, "https://www.youtube.com/watch?v=7SFAL29LZao"],
+      ["paranoia", 100, "https://www.youtube.com/watch?v=O6bUgq7TlYI"]
+    ]
   }
 }
