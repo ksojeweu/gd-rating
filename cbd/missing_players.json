@@ -1,28 +1,4 @@
 {
   "users": {
-    "3104": [
-      "Moldonia",
-      "GB",
-      ["Every End", 99, "https://www.youtube.com/watch?v=uqSYh-2-u80"],
-      ["Oblivion", 100, "https://www.youtube.com/watch?v=Kmo3r2N7ZgA"],
-      ["Renevant", 100, "https://www.youtube.com/watch?v=uKyZaXS_6Rs"]
-    ],
-    "3105": [
-      "SSKild",
-      null,
-      ["poocubed", 100, "https://www.youtube.com/watch?v=dmUrLhQgKlE"]
-    ],
-    "3106": [
-      "jeroGMD",
-      "MX",
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=twxHXY0kpCg"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=1x5yPkyfOLI"]
-    ],
-    "3107": [
-      "FossilGD",
-      null,
-      ["Slaughterhouse", 80, "https://www.youtube.com/watch?v=wAnpWZNihg8"],
-      ["Shardscapes", 100, "https://www.youtube.com/watch?v=mlm5c6_pWCU"]
-    ]
   }
 }
