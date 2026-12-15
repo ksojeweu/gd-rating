@@ -1734,3 +1734,12 @@
     общие каналы: https://www.youtube.com/@Noob_graveyard
     поглощено: wml5306 (Fatseniy86), аккаунты: {'wml': [5306]}
 
+===== 2026-12-15 02:10:46 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 37713 (Morska)
+    общие каналы: https://www.youtube.com/@MorskaGMD
+    поглощено: pc73719 (Mörskä), аккаунты: {'pointercrate': [73719]}
+
+СКЛЕЕНО В 45279 (chazzzgd)
+    общие каналы: https://www.youtube.com/@gmdkiwi
+    поглощено: pc72130 (gmdkiwi), аккаунты: {'pointercrate': [72130]}
+
