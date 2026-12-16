@@ -200,10 +200,10 @@
     ],
     "23": [
       "Serpentical",
+      ["Tunnel of Serpent", 78, ""],
       ["Penumbral", 100, "https://www.youtube.com/watch?v=LnTvr2XGrGY"],
       ["andromeda", 100, "https://www.youtube.com/watch?v=K-nmqBvqboY"],
       ["Anathema", 100, "https://www.youtube.com/watch?v=y3g6xhYwkmg"],
-      ["Tunnel of Serpent", 60, "https://www.youtube.com/watch?v=s3ozJ1OcK24"],
       ["Avernus", 100, "https://www.youtube.com/watch?v=vefvpRl0Kd4"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=_ec1UztPW6g"]
     ],
@@ -380,8 +380,8 @@
     ],
     "43": [
       "SpaceRS",
+      ["Thinking Space II", 88, ""],
       ["Nullscapes", 100, "https://www.youtube.com/watch?v=zELY21ZZE-M"],
-      ["Thinking Space II", 83, ""],
       ["Avernus", 100, "https://www.youtube.com/watch?v=GUusHlzDbyY"],
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=Swg6v3z_Tfo"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=8022pYjUcuk"],
@@ -5659,11 +5659,11 @@
     "636": [
       "SaturMan",
       ["Spectre", 100, "https://www.youtube.com/watch?v=FJz8mgF9jWM"],
+      ["MAX NRG", 100, ""],
       ["Coalescence", 100, "https://www.youtube.com/watch?v=QQyh1X_a8Is"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=CNU3HRvdsXU"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=6pFRIByW2Mg"],
-      ["Shukketsu", 100, "https://www.youtube.com/watch?v=nWgrw0rTme4"],
-      ["paranoia", 100, "https://www.youtube.com/watch?v=dPP9UYA1DL8"]
+      ["Shukketsu", 100, "https://www.youtube.com/watch?v=nWgrw0rTme4"]
     ],
     "637": [
       "bungo bung bung",
@@ -10743,6 +10743,7 @@
     ],
     "1234": [
       "Nessid",
+      ["BRITNEY NO SCLEARS", 100, ""],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=bByTk1uYX7w"],
       ["Sky Shredder", 100, "https://www.youtube.com/watch?v=OyS6ZOcRCms"],
       ["Crimson Planet", 100, "https://www.youtube.com/watch?v=SkumOz0wWAI"],
