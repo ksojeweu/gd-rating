@@ -1,3 +1,7 @@
 Видео: WML
+/fulladd bearybubs, Kuzureta, https://www.youtube.com/watch?v=VtzV8Peltt4
+/try bearybubs, Kuzureta
+
+Видео: WML
 /fulladd Ceri, Kuzureta, https://www.youtube.com/watch?v=5XrmHTNe68M
 /try Ceri, Kuzureta
