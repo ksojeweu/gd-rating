@@ -1,4 +1,18 @@
 {
   "users": {
+    "404": [
+      "Bennu",
+      ["FOREST OF SPIKES", 100, "https://youtu.be/vq1qwa5P6fM?si=0KcZSvtn7E5d0nd9"]
+    ],
+    "321": [
+      "lovemycorpse",
+      ["Acheron", 100, "https://youtu.be/x0t7CNA-TlM?si=XYzTLutXQyEnpKZV"],
+      ["poocubed", 100, "https://youtu.be/Jw5WB72_yn4?si=h7vqhZPUrwJUENB7"],
+      ["Saul Goodman", 100, "https://youtu.be/AtrFzmZjoE4?si=-1OtAmBMY73ggoLj"]
+    ],
+    "1317": [
+      "Redad",
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=I0KjyguDjv8"]
+    ]
   }
 }
