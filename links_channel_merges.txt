@@ -1748,3 +1748,8 @@
     общие каналы: https://www.youtube.com/@GmdZern0-e9c
     поглощено: pc73793 (GMD_Zern0), аккаунты: {'pointercrate': [73793]}
 
+===== 2026-12-17 19:11:45 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 864 (MicroPeople)
+    общие каналы: https://www.youtube.com/@chaynik_umniy
+    поглощено: wml5147 (MicroPeople), аккаунты: {'wml': [5147]}
+
