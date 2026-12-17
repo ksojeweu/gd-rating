@@ -1743,3 +1743,8 @@
     общие каналы: https://www.youtube.com/@gmdkiwi
     поглощено: pc72130 (gmdkiwi), аккаунты: {'pointercrate': [72130]}
 
+===== 2026-12-17 01:30:15 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 6942 (GMD_Zern0)
+    общие каналы: https://www.youtube.com/@GmdZern0-e9c
+    поглощено: pc73793 (GMD_Zern0), аккаунты: {'pointercrate': [73793]}
+
