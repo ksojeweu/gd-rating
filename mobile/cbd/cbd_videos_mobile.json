@@ -1323,11 +1323,11 @@
     "170": [
       "bearybubs",
       ["Fog", 100, "https://www.youtube.com/watch?v=tEpRpMbcqGs"],
+      ["Kuzureta", 100, "https://www.youtube.com/watch?v=VtzV8Peltt4"],
       ["Chromatic Haze", 100, "https://www.youtube.com/watch?v=WWXRXeg2N2k"],
       ["Crystal", 100, "https://www.youtube.com/watch?v=woaHW9caFDQ"],
       ["TheCinnyBun", 100, "https://www.youtube.com/watch?v=EQW0rucnyvs"],
-      ["Hyper Paradox", 100, "https://www.youtube.com/watch?v=68kIoky_5m8"],
-      ["Black Blizzard", 100, "https://www.youtube.com/watch?v=bJPNTFVDd3E"]
+      ["Hyper Paradox", 100, "https://www.youtube.com/watch?v=68kIoky_5m8"]
     ],
     "171": [
       "SuperNoob",
@@ -1453,6 +1453,7 @@
       "Ceri",
       ["kowareta", 100, "https://www.youtube.com/watch?v=AKQCvjVvvqk"],
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=DL3WQMWNFrw"],
+      ["Kuzureta", 100, "https://www.youtube.com/watch?v=5XrmHTNe68M"],
       ["CHROMA II", 100, "https://www.youtube.com/watch?v=QjcmQXaseOg"]
     ],
     "189": [
@@ -1693,7 +1694,7 @@
     ],
     "248": [
       "ksojeweu",
-      ["Lithium", 63, ""]
+      ["Lithium", 74, ""]
     ],
     "249": [
       "NeonSR",
@@ -1710,6 +1711,24 @@
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=-ohEbX5c7aE"],
       ["Bloodlust", 69, "https://www.youtube.com/watch?v=hPave5k4bH4"],
       ["Athanatos", 100, "https://www.youtube.com/watch?v=0LuHwk0sokg"]
+    ],
+    "253": [
+      "Leducbang",
+      ["Nhelv", 100, "https://www.youtube.com/watch?v=cdUCSZqlHas"],
+      ["Freedom08", 100, "https://www.youtube.com/watch?v=zVmgWvuO3YA"],
+      ["Black Blizzard", 100, "https://www.youtube.com/watch?v=j7NJe93MC-c"],
+      ["Fractured Dreams", 100, "https://www.youtube.com/watch?v=wropClZxga0"],
+      ["Tenth Circle", 100, "https://www.youtube.com/watch?v=ZVznK1DQeho"]
+    ],
+    "254": [
+      "Zirox",
+      ["Trotil", 100, "https://www.youtube.com/watch?v=v3n2ukacpFc"]
+    ],
+    "255": [
+      "FelipeLealBr",
+      ["Wasureta", 100, "https://www.youtube.com/watch?v=Gsj_i2ZFjAc"],
+      ["Kuzureta", 100, "https://www.youtube.com/watch?v=6mU_FV8crFU"],
+      ["Killbot", 100, "https://www.youtube.com/watch?v=3dx2jsyHqRg"]
     ]
   }
 }
