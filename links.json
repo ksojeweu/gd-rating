@@ -180030,7 +180030,8 @@
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@No.Real.zZoink"
+        "https://www.youtube.com/@No.Real.zZoink",
+        "https://www.youtube.com/@NotBaconGMD"
       ]
     }
   },
@@ -376051,7 +376052,12 @@
         67337
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3119,
+          "nick": "Kerwai"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -438879,6 +438885,73 @@
     "other_lists": {
       "pointercrate": [
         73907
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "65236": {
+    "_name": "LEHA GAMES LOL",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Alekseikhen"
+      ]
+    }
+  },
+  "65849": {
+    "_name": "Tux1",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Tux1Tux"
+      ]
+    }
+  },
+  "68799": {
+    "_name": "Conix_",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@ConixGMD"
+      ]
+    }
+  },
+  "68800": {
+    "_name": "soumpeixe",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73908": {
+    "_name": "hitler",
+    "other_lists": {
+      "pointercrate": [
+        73908
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73909": {
+    "_name": "Fasty",
+    "other_lists": {
+      "pointercrate": [
+        73909
       ],
       "coreboard": {},
       "wml": []
