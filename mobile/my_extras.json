@@ -143,6 +143,9 @@
     "438": [
       ["Hyper Paracosm", 85, ""]
     ],
+    "451": [
+      ["Biohazard", 100, ""]
+    ],
     "452": [
       ["Frozen Cave", 61, ""],
       ["Omega Interface", 90, ""]
@@ -222,6 +225,7 @@
       ["Viprin UFO", 90, ""]
     ],
     "1926": [
+      ["Biohazard", 100, ""],
       ["Cognition", 64, ""]
     ],
     "1953": [
@@ -229,6 +233,9 @@
     ],
     "2066": [
       ["Zodiac", 78, ""]
+    ],
+    "2163": [
+      ["Ouroboros Startpos 2", 100, ""]
     ],
     "2168": [
       ["ConClusion", 72, ""]
@@ -251,6 +258,9 @@
     ],
     "2611": [
       ["Goober Rage Stage", 65, ""]
+    ],
+    "2612": [
+      ["Ouroboros Startpos 2", 100, ""]
     ],
     "2751": [
       ["Make Paul Dance", 100, ""],
