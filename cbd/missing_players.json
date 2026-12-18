@@ -17,9 +17,29 @@
       ["paranoia", 100, "https://www.youtube.com/watch?v=vfEZZlK1ybk"]
     ],
     "3121": [
+      "FarBn",
+      "HR",
+      ["Midnight", 100, "https://www.youtube.com/watch?v=rUbcELrXOEI"],
+      ["IRIS", 100, "https://www.youtube.com/watch?v=XvQaHRV9VcQ"],
+      ["Cold Sweat", 100, "https://www.youtube.com/watch?v=fM73W0WU9No"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=c0S8zSRHa0w"]
+    ],
+    "3122": [
       "Qatar",
       "RU",
       ["poocubed", 100, "https://www.youtube.com/watch?v=z57U8QzXgcg"]
+    ],
+    "3123": [
+      "superduck",
+      null,
+      ["The Wonder of You", 100, "https://www.youtube.com/watch?v=jSBMOOD05PM"],
+      ["Shukketsu", 100, "https://www.youtube.com/watch?v=grO5HgN5EOg"]
+    ],
+    "3124": [
+      "Aslake",
+      "CA",
+      ["The Golden", 100, "https://www.youtube.com/watch?v=tZu1shreyT0"],
+      ["Oblivion", 100, "https://www.youtube.com/watch?v=W9pX5lmH5Lw"]
     ]
   }
 }
