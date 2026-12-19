@@ -4871,9 +4871,9 @@
       ["poocubed", 100, "https://www.youtube.com/watch?v=dvwU_VGvSJw"],
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=lkkdjwEVbb8"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=ZjiQZCWRssc"],
+      ["Acheron", 56, ""],
       ["The Wonder of You", 100, ""],
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=IVEC8apgBXw"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=JcnwkKG-Q64"]
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=IVEC8apgBXw"]
     ],
     "548": [
       "paroe",
@@ -9573,9 +9573,9 @@
       ["Fracture", 100, "https://www.youtube.com/watch?v=XPt8f5BWHlY"],
       ["ORDINARY", 100, "https://www.youtube.com/watch?v=QkM7ZQ5AneU"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=lQEO3Uqadnk"],
+      ["Waterfall", 100, "https://www.youtube.com/watch?v=xiCZc3jNYLo"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=eNZRcPpq3AE"],
-      ["Kenos", 100, "https://www.youtube.com/watch?v=qoLl11QGVmg"],
-      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=7lX27o6lh7A"]
+      ["Kenos", 100, "https://www.youtube.com/watch?v=qoLl11QGVmg"]
     ],
     "1084": [
       "M0Ro",
@@ -11059,14 +11059,6 @@
       ["Dry Out Copyable 2", 100, "https://www.youtube.com/watch?v=Og4AAO7vK9I"],
       ["Pandemonium", 100, "https://www.youtube.com/watch?v=nlkU0c11vxU"],
       ["Omega Interface", 100, "https://www.youtube.com/watch?v=6nlAXu71sNc"]
-    ],
-    "1285": [
-      "Woold",
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=tNYU2RUu5rw"],
-      ["Renevant", 100, "https://www.youtube.com/watch?v=8z1dCT6874E"],
-      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=vss-n-dK6mc"],
-      ["Cosmic Cyclone", 100, "https://www.youtube.com/watch?v=0k9wlh8dTsY"],
-      ["Amalgam", 100, "https://www.youtube.com/watch?v=jZvXmO3lJB8"]
     ],
     "1286": [
       "angelictouch",
@@ -12596,7 +12588,7 @@
     "1479": [
       "seregiusz",
       ["Quanteuse processing", 100, "https://www.youtube.com/watch?v=XfDr6m2hLWo"],
-      ["WarCora", 63, "https://www.youtube.com/watch?v=m9Lchqhwnis"]
+      ["WarCora", 80, ""]
     ],
     "1480": [
       "Surpl3x",
@@ -12941,6 +12933,7 @@
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=LgMIKzgAJng"],
       ["Between Duality", 100, "https://www.youtube.com/watch?v=659Y5XXeDqs"],
       ["Starlight Summit", 100, "https://www.youtube.com/watch?v=OI0kOjbN5Gg"],
+      ["Blood Echo", 100, "https://www.twitch.tv/videos/2958243830"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=xOcqFQkRnU0"],
       ["Cosmic Cyclone", 100, "https://www.youtube.com/watch?v=IkRnvOHgS0I"]
     ],
@@ -20276,15 +20269,6 @@
       ["shimmer", 100, "https://www.youtube.com/watch?v=n5MpWUiCvpM"],
       ["Mayhem", 58, "https://www.youtube.com/watch?v=JH2WluOTgf8"]
     ],
-    "2578": [
-      "MateleQ",
-      ["Critical Heat", 100, "https://www.youtube.com/watch?v=FrbLYZQjVSY"],
-      ["ConClusion", 100, "https://www.youtube.com/watch?v=83BKj8gHSJw"],
-      ["Lucid Nightmares", 100, "https://www.youtube.com/watch?v=SpZd4iRo_Mg"],
-      ["Call Me Maybe", 100, "https://www.youtube.com/watch?v=J014l8_8kZQ"],
-      ["Shardscapes", 100, "https://www.youtube.com/watch?v=Qd1l8vZLRQI"],
-      ["Omega Interface", 100, "https://www.youtube.com/watch?v=ZD9PtT3a59s"]
-    ],
     "2579": [
       "nootmax",
       ["Gaggatrondra", 100, "https://www.youtube.com/watch?v=5T2399I03AA"],
@@ -21499,13 +21483,6 @@
       ["LIMBO", 100, "https://www.youtube.com/watch?v=xx2xcIlEx3M"],
       ["Trueffet", 100, "https://www.youtube.com/watch?v=xiG9PSmXJcc"]
     ],
-    "2910": [
-      "L1kees",
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=RmvvexK7dng"],
-      ["Trotil", 100, "https://www.youtube.com/watch?v=8C3VCHhuUh4"],
-      ["shimmer", 100, "https://www.youtube.com/watch?v=-1dWvZjgemk"],
-      ["ta1LSD0ll", 100, "https://www.youtube.com/watch?v=pcBfvQoDnxQ"]
-    ],
     "2911": [
       "bingus",
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=aw0XS5441ks"],
@@ -21892,12 +21869,6 @@
       ["Waterfall", 100, "https://www.youtube.com/watch?v=i5_7S-ZfJzU"],
       ["Widestep", 100, "https://www.youtube.com/watch?v=31WaQ1C4lvM"]
     ],
-    "3004": [
-      "ninetix",
-      ["Waterfall", 100, "https://www.youtube.com/watch?v=kd1_eJMEZSQ"],
-      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=Q52Dy-GGfZE"],
-      ["Lucid Nightmares", 100, "https://www.youtube.com/watch?v=aqbUh_x-FoI"]
-    ],
     "3005": [
       "flipster09",
       ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=vJ_JmCaTWwU"],
@@ -21914,12 +21885,6 @@
       ["Slaughterhouse", 81, "https://www.youtube.com/watch?v=u95SD3nPj6M"],
       ["Cobwebs", 100, "https://www.youtube.com/watch?v=H23VW2g_iuI"]
     ],
-    "3008": [
-      "lilWC",
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=LVyPeEJur9A"],
-      ["Thinking Space", 100, "https://www.youtube.com/watch?v=vqVVmcav1TE"],
-      ["Omega Interface", 100, "https://www.youtube.com/watch?v=94KlJcCjrFI"]
-    ],
     "3009": [
       "guisantewaveplayer",
       ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=I4Priclryn4"],
@@ -21929,11 +21894,6 @@
       "Pawian",
       ["Natural Disaster", 100, "https://www.youtube.com/watch?v=9Bq9tcPgVS4"],
       ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=AGMHxp6rg28"]
-    ],
-    "3012": [
-      "Adri ketchup",
-      ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=Y70ezIvkDx4"],
-      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=iNACWcXDBOc"]
     ],
     "3013": [
       "Orgen",
