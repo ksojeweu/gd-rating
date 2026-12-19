@@ -85747,7 +85747,9 @@
   "14487": {
     "_name": "WaterBottle317",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        51488
+      ],
       "wml": [],
       "coreboard": {
         "main": {
@@ -105897,7 +105899,12 @@
         70185
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3123,
+          "nick": "Qatar"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -364253,7 +364260,12 @@
         65308
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3122,
+          "nick": "FarBn"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -396929,7 +396941,12 @@
         71114
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3121,
+          "nick": "Overflowingpool⁩"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -397691,7 +397708,12 @@
         71239
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3125,
+          "nick": "Aslake"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -405309,7 +405331,12 @@
         72723
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3124,
+          "nick": "superduck"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -437368,6 +437395,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@patatillas-l6h"
+      ]
     }
   },
   "53405": {
@@ -437490,6 +437522,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@sinitiainen_69"
+      ]
     }
   },
   "pc73820": {
@@ -438327,6 +438364,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@eeelllooo_l"
+      ]
     }
   },
   "pc73878": {
@@ -439134,6 +439176,111 @@
     "other_lists": {
       "pointercrate": [
         73916
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "61617": {
+    "_name": "DumPud",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@DumPudGMD"
+      ]
+    }
+  },
+  "63630": {
+    "_name": "Carmine",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Begula_06436"
+      ]
+    }
+  },
+  "65271": {
+    "_name": "dwintie",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@dwintie"
+      ]
+    }
+  },
+  "65895": {
+    "_name": "3awi",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@3awi-gmd"
+      ]
+    }
+  },
+  "65898": {
+    "_name": "Dranken",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Dranken164"
+      ]
+    }
+  },
+  "pc73917": {
+    "_name": "MonWalz",
+    "other_lists": {
+      "pointercrate": [
+        73917
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73918": {
+    "_name": "your mom",
+    "other_lists": {
+      "pointercrate": [
+        73918
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73919": {
+    "_name": "flan",
+    "other_lists": {
+      "pointercrate": [
+        73919
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73920": {
+    "_name": "Slapfaces",
+    "other_lists": {
+      "pointercrate": [
+        73920
       ],
       "coreboard": {},
       "wml": []
