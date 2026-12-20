@@ -712,11 +712,11 @@
     "83": [
       "TeoZin",
       ["Fragile", 97, ""],
+      ["Arctic Lights", 100, ""],
       ["kowareta", 100, "https://www.youtube.com/watch?v=QGWPy6_0H1c"],
       ["Wasureta", 100, "https://www.youtube.com/watch?v=-HwpZSt89tU"],
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=Ace7rnlST1w"],
-      ["Killbot", 100, "https://www.youtube.com/watch?v=YohJADGx8aM"],
-      ["Athanatos", 100, "https://www.youtube.com/watch?v=EHNvn5Nymkw"]
+      ["Killbot", 100, "https://www.youtube.com/watch?v=YohJADGx8aM"]
     ],
     "84": [
       "Aguzz",
@@ -1728,6 +1728,11 @@
     "256": [
       "hazel_gmd",
       ["Wasureta", 100, "https://www.youtube.com/watch?v=hkkv9tZPWNo"]
+    ],
+    "257": [
+      "Legacy374",
+      ["Arctic Lights", 100, "https://www.youtube.com/watch?v=8DZ8wXJHzMM"],
+      ["The Reaper", 100, "https://www.youtube.com/watch?v=YsvCadrnll0"]
     ]
   }
 }
