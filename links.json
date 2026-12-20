@@ -145297,7 +145297,12 @@
       "wml": [
         2067
       ],
-      "coreboard": {}
+      "coreboard": {
+        "mobile": {
+          "id": 258,
+          "nick": "FaNg132"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -348377,7 +348382,12 @@
         62793
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3133,
+          "nick": "MMB9595"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -361849,7 +361859,12 @@
         64889
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3134,
+          "nick": "SomeRandomPrsn"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -369731,7 +369746,12 @@
         66119
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3131,
+          "nick": "Fabrado"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -394320,7 +394340,12 @@
         70703
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3132,
+          "nick": "agar33"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -408114,7 +408139,12 @@
         73191
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3130,
+          "nick": "Laki"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -439861,6 +439891,36 @@
     "other_lists": {
       "pointercrate": [
         73931
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73932": {
+    "_name": "zachgd_54",
+    "other_lists": {
+      "pointercrate": [
+        73932
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73933": {
+    "_name": "[GMD] Morph",
+    "other_lists": {
+      "pointercrate": [
+        73933
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73934": {
+    "_name": "elmasas",
+    "other_lists": {
+      "pointercrate": [
+        73934
       ],
       "coreboard": {},
       "wml": []
