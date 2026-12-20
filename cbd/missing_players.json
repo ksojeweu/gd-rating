@@ -9,6 +9,37 @@
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=eZN4oOPcIOA"],
       ["Heavenly Sakupen", 100, "https://www.youtube.com/watch?v=yfE_3JO1oNU"],
       ["paranoia", 100, "https://www.youtube.com/watch?v=-4uZeeMhAzI"]
+    ],
+    "3129": [
+      "Laki",
+      null,
+      ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=dmtSqkUl2Lo"],
+      ["ATOMIC CANNON Mk III", 100, "https://www.youtube.com/watch?v=BXz0JnYTWys"]
+    ],
+    "3130": [
+      "Fabrado",
+      null,
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=s9LWpEjywsY"],
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=yCVV3iDCrwo"]
+    ],
+    "3131": [
+      "agar33",
+      "AR",
+      ["Slaughterhouse", 95, "https://www.youtube.com/watch?v=TF5Fg-Vr23w"]
+    ],
+    "3132": [
+      "MMB9595",
+      "DK",
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=5FhaHN7851g"],
+      ["Henken", 100, "https://www.youtube.com/watch?v=1wmcNwpcVzo"],
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=DRcidpxecOE"]
+    ],
+    "3133": [
+      "SomeRandomPrsn",
+      null,
+      ["Heavenly Sakupen", 100, "https://www.youtube.com/watch?v=NMdu7iNb200"],
+      ["Hard Machine", 100, "https://www.youtube.com/watch?v=ctNLU6JEIyQ"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=uo3UCee-vTI"]
     ]
   }
 }
