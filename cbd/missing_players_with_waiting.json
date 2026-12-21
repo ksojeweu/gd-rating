@@ -1,13 +1,26 @@
 {
   "users": {
-    "3143": [
-      "L1kees2",
+    "3149": [
+      "Начинающий ГДшер",
+      "KZ",
+      ["ORDINARY", 100, "https://www.youtube.com/watch?v=oKVrLe1r2Nc"],
+      ["Abyss of Darkness", 62, "https://youtu.be/ENRz7xJo8U0"]
+    ],
+    "3150": [
+      "MartiRex",
+      "BG",
+      ["Sinister Silence", 100, "https://youtu.be/_79z0Uf-XW4?si=jVGI_WriaEuBcLyr"],
+      ["IRIS", 100, "https://www.youtube.com/watch?v=JiteJbWBzW4"],
+      ["Cold Sweat", 100, "https://www.youtube.com/watch?v=0Eonwh1qih0"],
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=K01--0FOvaA"]
+    ],
+    "3151": [
+      "kocheryzhka",
       "RU",
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=RmvvexK7dng"],
-      ["Trotil", 100, "https://www.youtube.com/watch?v=8C3VCHhuUh4"],
-      ["shimmer", 100, "https://www.youtube.com/watch?v=-1dWvZjgemk"],
-      ["ta1LSD0ll", 100, "https://www.youtube.com/watch?v=pcBfvQoDnxQ"],
-      ["Cognition", 100, "https://www.youtube.com/watch?v=hr6Dp2FWBAc"]
+      ["The Wonder of You", 100, "https://youtu.be/dDEAJNj5oxk"],
+      ["Renevant", 100, "https://youtu.be/jTqoHtRsTSY?si=B7v5n-y0Y3F39NVH"],
+      ["shimmer", 100, "https://youtu.be/SqYPXiedRyA?si=kOGFS7OkPy973RCK"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=gge9sO8OPmI"]
     ]
   }
 }
