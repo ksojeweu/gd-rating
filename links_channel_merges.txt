@@ -1784,3 +1784,12 @@
     общие каналы: https://www.youtube.com/@UnknownGMDdd
     поглощено: pc73749 (knioZtY), аккаунты: {'pointercrate': [73749]}
 
+===== 2026-12-21 15:45:26 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 66057 (lordelover64058)
+    общие каналы: https://www.youtube.com/@hbububyyzhxgxrhzhwzh
+    поглощено: wml4911 (lordelover64058), аккаунты: {'wml': [4911]}
+
+СКЛЕЕНО В 66974 (janchuks)
+    общие каналы: https://www.youtube.com/@jancispekstins
+    поглощено: pc73885 (janchuks), аккаунты: {'pointercrate': [73885]}
+
