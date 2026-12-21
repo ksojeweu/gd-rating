@@ -1771,3 +1771,16 @@
     общие каналы: https://www.youtube.com/@metisgd
     поглощено: pc54728 ([ARMED] metis86), аккаунты: {'pointercrate': [54728], 'coreboard': ['main:902']}
 
+===== 2026-12-21 05:58:29 UTC: склеено групп 3, поглощено записей 3 =====
+СКЛЕЕНО В 27438 (тумбочка)
+    общие каналы: https://www.youtube.com/@tumbochka-72b
+    поглощено: pc73854 (tumbochka112), аккаунты: {'pointercrate': [73854]}
+
+СКЛЕЕНО В 31845 (duckigmd)
+    общие каналы: https://www.youtube.com/@duckigd
+    поглощено: pc73851 (ducki), аккаунты: {'pointercrate': [73851]}
+
+СКЛЕЕНО В 47651 (knioZtY)
+    общие каналы: https://www.youtube.com/@UnknownGMDdd
+    поглощено: pc73749 (knioZtY), аккаунты: {'pointercrate': [73749]}
+
