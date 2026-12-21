@@ -1,9 +1,41 @@
 {
   "users": {
     "3137": [
+      "knioZtY",
+      "RU",
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=QZ9N0S3fpCQ"]
+    ],
+    "3138": [
+      "DerExtravagante",
+      "DE",
+      ["LIMBO", 100, "https://www.youtube.com/watch?v=Rd9hqaSEjWk"],
+      ["Judgement Knights", 100, "https://www.youtube.com/watch?v=RVVEvEXDejY"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=g80HWjJor5g"]
+    ],
+    "3139": [
+      "Jagger",
+      "US",
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=NokY5pE9Smk"],
+      ["paranoia", 100, "https://www.youtube.com/watch?v=roTZBa9Dtcw"],
+      ["Thinking Space", 100, "https://www.youtube.com/watch?v=8P9GxWWvsjA"]
+    ],
+    "3140": [
+      "AsymmetricDual",
+      "CA",
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=QC6khotCkMk"],
+      ["Zodiac", 100, "https://www.youtube.com/watch?v=QsQR8-hQ41Q"]
+    ],
+    "3141": [
       "EditorBails",
       "GB",
       ["Slaughterhouse", 86, "https://www.youtube.com/watch?v=gRvHNzsKc7o"]
+    ],
+    "3142": [
+      "C1V1LRain2448",
+      "US",
+      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=kagnuz_tX-Y"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=YaBAIfLvxZ4"],
+      ["RUST", 100, "https://www.youtube.com/watch?v=8HRB81zh5Bk"]
     ]
   }
 }
