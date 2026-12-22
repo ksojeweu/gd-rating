@@ -1335,9 +1335,9 @@
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=E_xqy5GjjzI"],
       ["Every End", 82, "https://www.youtube.com/watch?v=expT8Dw5W_s"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=tylHq46gGNQ"],
+      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=dwmy_zzr0Ys"],
       ["Apocalyptic Trilogy", 100, "https://www.youtube.com/watch?v=7dwcPrwYdIY"],
-      ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=y_er_CiKvfA"],
-      ["Solar Flare", 100, "https://www.youtube.com/watch?v=tw-9JBAypR8"]
+      ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=y_er_CiKvfA"]
     ],
     "152": [
       "It keeps your hands clean",
@@ -2849,12 +2849,12 @@
     ],
     "320": [
       "itorio",
+      ["Subterminal Point", 100, ""],
       ["KOSETSU", 100, "https://www.youtube.com/watch?v=0XcTSHahLoQ"],
       ["NOMAD", 100, "https://www.youtube.com/watch?v=C5_rRYiVAp4"],
       ["Loops of Fury", 100, "https://www.youtube.com/watch?v=75RjcDOitJ4"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=vQC_yLaeKb4"],
-      ["COMBUSTION", 100, "https://www.youtube.com/watch?v=JQPiRoQz8W8"],
-      ["Belladonna", 100, "https://www.youtube.com/watch?v=V60T8F4eDAo"]
+      ["COMBUSTION", 100, "https://www.youtube.com/watch?v=JQPiRoQz8W8"]
     ],
     "321": [
       "lovemycorpse",
@@ -5039,9 +5039,9 @@
       ["Acheron", 100, "https://www.youtube.com/watch?v=Y45vf6d79C4"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=PE9dDDLtjNs"],
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=M9PUqHUJIV8"],
+      ["ORDINARY", 100, "https://www.youtube.com/watch?v=Tav3Jf368X4"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=QEVsF-qHEoo"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=u4KZGfsUMt4"],
-      ["Oblivion", 100, "https://www.youtube.com/watch?v=JmskwfNAPgU"]
+      ["The Golden", 100, "https://www.youtube.com/watch?v=u4KZGfsUMt4"]
     ],
     "567": [
       "TrueInverse",
@@ -6575,7 +6575,7 @@
     ],
     "739": [
       "terraaiguess",
-      ["KOCMOC", 100, ""],
+      ["KOCMOC", 100, "https://www.youtube.com/watch?v=63kZfCHPRGs"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=B86soaTyG0s"],
       ["SARYYX NEVER CLEAR", 100, "https://www.youtube.com/watch?v=ljGo4CcRkN8"],
       ["The Wonder of You", 100, "https://www.youtube.com/watch?v=sZcDq2nUg9s"],
@@ -9880,7 +9880,7 @@
       ["Cognition", 100, "https://www.youtube.com/watch?v=u_Duuy6ZCGU"]
     ],
     "1121": [
-      "jeanettebloom",
+      "KyokoSLQ",
       ["Through The Gates", 100, "https://www.youtube.com/watch?v=_0_of9fBMcQ"],
       ["Firework", 88, "https://youtu.be/mEWUroT32Ys"],
       ["Thinking Space", 100, "https://www.youtube.com/watch?v=KWzU2qv2-Gg"],
@@ -10144,10 +10144,10 @@
       "Exectorr",
       ["Waterfall", 100, "https://www.youtube.com/watch?v=hVz0MI2p-Oc"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=SmFyIOfrnt4"],
+      ["Trueffet", 100, ""],
       ["Renevant", 100, "https://www.youtube.com/watch?v=9V4poetx0KU"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=tdyiT7hzZF0"],
-      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=1pfJ_covoqk"],
-      ["Cognition", 100, "https://www.youtube.com/watch?v=byt5oLdU1HQ"]
+      ["Crimson Planet", 100, "https://www.youtube.com/watch?v=1pfJ_covoqk"]
     ],
     "1153": [
       "grusha",
@@ -11037,6 +11037,7 @@
     "1280": [
       "merccry",
       ["The Wonder of You", 100, "https://www.youtube.com/watch?v=LJpDpJNj1YY"],
+      ["BPATA MPAKA", 100, "https://www.youtube.com/watch?v=OIerPpJn2SU"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=bQPBPAsvGx0"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=7Vig-EtT3cg"]
     ],
@@ -15235,6 +15236,7 @@
     "1817": [
       "TastyLemonCake",
       ["walter white", 100, "https://www.youtube.com/watch?v=RRpige9SNRg"],
+      ["Slaughterhouse", 76, "https://www.youtube.com/watch?v=kJ3fmJkxjg0"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=kNpO66CTeyM"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=k1aBIpTS4EQ"]
     ],
@@ -22369,11 +22371,11 @@
     ],
     "3137": [
       "L1kees",
-      ["Trueffet", 100, ""],
-      ["Trotil", 100, ""],
-      ["shimmer", 100, ""],
-      ["ta1LSD0ll", 100, ""],
-      ["Cognition", 100, ""]
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=RmvvexK7dng"],
+      ["Trotil", 100, "https://www.youtube.com/watch?v=8C3VCHhuUh4"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=-1dWvZjgemk"],
+      ["ta1LSD0ll", 100, "https://www.youtube.com/watch?v=pcBfvQoDnxQ"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=hr6Dp2FWBAc"]
     ],
     "3138": [
       "UnknownGMD",
@@ -22406,6 +22408,51 @@
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=kagnuz_tX-Y"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=YaBAIfLvxZ4"],
       ["RUST", 100, "https://www.youtube.com/watch?v=8HRB81zh5Bk"]
+    ],
+    "3144": [
+      "Начинающий ГДшер",
+      ["ORDINARY", 100, "https://www.youtube.com/watch?v=oKVrLe1r2Nc"],
+      ["Abyss of Darkness", 62, "https://www.youtube.com/watch?v=ENRz7xJo8U0"]
+    ],
+    "3145": [
+      "MartiRex",
+      ["Sinister Silence", 100, "https://www.youtube.com/watch?v=_79z0Uf-XW4"],
+      ["IRIS", 100, "https://www.youtube.com/watch?v=JiteJbWBzW4"],
+      ["Cold Sweat", 100, "https://www.youtube.com/watch?v=0Eonwh1qih0"],
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=K01--0FOvaA"]
+    ],
+    "3146": [
+      "kocheryzhka",
+      ["The Wonder of You", 100, "https://www.youtube.com/watch?v=dDEAJNj5oxk"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=jTqoHtRsTSY"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=SqYPXiedRyA"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=gge9sO8OPmI"]
+    ],
+    "3147": [
+      "xdandroo",
+      ["Eternal Silence", 40, ""],
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=eVXIkL1kQLI"]
+    ],
+    "3148": [
+      "sudo",
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=e7OVJPpuLok"]
+    ],
+    "3149": [
+      "Domtacube",
+      ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=yHl57Vk1vnY"],
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=dQdscr81WkI"],
+      ["Sky Shredder", 100, "https://www.youtube.com/watch?v=hLmS32NDOQc"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=UzCYdiHxTm4"]
+    ],
+    "3150": [
+      "Shaooo",
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=J7Nb54lzY5g"],
+      ["Checked Steam", 100, "https://www.youtube.com/watch?v=Lb7_gam7K_Y"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=dvNH8FjA7pU"]
+    ],
+    "3151": [
+      "Noam",
+      ["The Plunge", 100, "https://www.youtube.com/watch?v=a7ojA37z0Oo"]
     ]
   }
 }
