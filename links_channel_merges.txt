@@ -1793,3 +1793,8 @@
     общие каналы: https://www.youtube.com/@jancispekstins
     поглощено: pc73885 (janchuks), аккаунты: {'pointercrate': [73885]}
 
+===== 2026-12-22 00:52:24 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В pc54950 ([SEREK] LordVascaino)
+    общие каналы: https://www.youtube.com/@lordvascaino2
+    поглощено: wml2636 (lordvascaino), аккаунты: {'wml': [2636]}
+

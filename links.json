@@ -48674,7 +48674,12 @@
         69719
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3137,
+          "nick": "L1kees"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -48837,7 +48842,12 @@
         59090
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3150,
+          "nick": "Shaooo"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -51435,7 +51445,12 @@
         66076
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3149,
+          "nick": "Domtacube"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -51901,7 +51916,12 @@
         63923
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3145,
+          "nick": "MartiRex"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -81705,7 +81725,12 @@
     "other_lists": {
       "pointercrate": [],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3146,
+          "nick": "kocheryzhka"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -85602,7 +85627,9 @@
   "14400": {
     "_name": "ZeykerGD",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        51879
+      ],
       "wml": [],
       "coreboard": {
         "main": {
@@ -138499,7 +138526,12 @@
         72914
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3144,
+          "nick": "Начинающий ГДшер"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -148555,6 +148587,11 @@
       "pointercrate": [],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@XXDemomdashXX"
+      ]
     }
   },
   "33820": {
@@ -238022,7 +238059,12 @@
         31566
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3151,
+          "nick": "Noam"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -291482,16 +291524,6 @@
       "coreboard": {}
     }
   },
-  "pc51879": {
-    "_name": "Zeyker",
-    "other_lists": {
-      "pointercrate": [
-        51879
-      ],
-      "wml": [],
-      "coreboard": {}
-    }
-  },
   "pc51880": {
     "_name": "zyphyr77",
     "other_lists": {
@@ -307426,12 +307458,15 @@
       "pointercrate": [
         54950
       ],
-      "wml": [],
+      "wml": [
+        2636
+      ],
       "coreboard": {}
     },
     "channels": {
       "youtube": [
-        "https://www.youtube.com/@lordvascaindo"
+        "https://www.youtube.com/@lordvascaindo",
+        "https://www.youtube.com/@lordvascaino2"
       ]
     }
   },
@@ -399636,7 +399671,12 @@
         71568
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3148,
+          "nick": "sudo"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -416504,21 +416544,6 @@
       ]
     }
   },
-  "wml2636": {
-    "_name": "lordvascaino",
-    "other_lists": {
-      "pointercrate": [],
-      "wml": [
-        2636
-      ],
-      "coreboard": {}
-    },
-    "channels": {
-      "youtube": [
-        "https://www.youtube.com/@lordvascaino2"
-      ]
-    }
-  },
   "wml2638": {
     "_name": "NewbieLuis",
     "other_lists": {
@@ -423097,7 +423122,12 @@
         73313
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3147,
+          "nick": "xdandroo"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -423944,6 +423974,11 @@
       ],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@gabygmd"
+      ]
     }
   },
   "pc73343": {
@@ -434448,6 +434483,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Smoudert"
+      ]
     }
   },
   "pc73712": {
@@ -438600,6 +438640,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@JayJi03"
+      ]
     }
   },
   "864": {
@@ -438948,6 +438993,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@silkyginger"
+      ]
     }
   },
   "pc73906": {
@@ -438958,6 +439008,11 @@
       ],
       "coreboard": {},
       "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Iris-gmd"
+      ]
     }
   },
   "pc73907": {
@@ -440591,6 +440646,76 @@
     "other_lists": {
       "pointercrate": [
         73958
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73959": {
+    "_name": "rthomp",
+    "other_lists": {
+      "pointercrate": [
+        73959
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73960": {
+    "_name": "cobwebskid",
+    "other_lists": {
+      "pointercrate": [
+        73960
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73961": {
+    "_name": "Mercc",
+    "other_lists": {
+      "pointercrate": [
+        73961
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73963": {
+    "_name": "mudc4ke",
+    "other_lists": {
+      "pointercrate": [
+        73963
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73964": {
+    "_name": "KillerOnTop",
+    "other_lists": {
+      "pointercrate": [
+        73964
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73965": {
+    "_name": "CataGD",
+    "other_lists": {
+      "pointercrate": [
+        73965
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc73967": {
+    "_name": "Zynxo15",
+    "other_lists": {
+      "pointercrate": [
+        73967
       ],
       "coreboard": {},
       "wml": []
