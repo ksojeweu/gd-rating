@@ -371,12 +371,12 @@
     ],
     "42": [
       "xmercurylamp",
+      ["Ultra Paracosm", 100, ""],
       ["andromeda", 100, "https://www.youtube.com/watch?v=rq_j104P8DQ"],
       ["Anathema", 100, "https://www.youtube.com/watch?v=v0fEW8ZHxNc"],
       ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=GdsvG-u3M_Y"],
       ["Defeated Circles", 100, "https://www.youtube.com/watch?v=mFch2qJtoNg"],
-      ["Acheron", 100, "https://www.youtube.com/watch?v=Pw7Ifr6o6_E"],
-      ["Kyouki", 100, "https://www.youtube.com/watch?v=LC0AwjW7wzs"]
+      ["Acheron", 100, "https://www.youtube.com/watch?v=Pw7Ifr6o6_E"]
     ],
     "43": [
       "SpaceRS",
@@ -443,7 +443,7 @@
     ],
     "50": [
       "clubflocked",
-      ["Thinking Space II", 82, ""],
+      ["Thinking Space II", 82, "https://www.youtube.com/watch?v=2DhpRKP9tQw"],
       ["Ultra Paracosm", 100, "https://www.youtube.com/watch?v=CpiNPLsZDE8"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=0U8dg_ogMwY"],
       ["Thinking Space II (Legacy)", 100, "https://www.youtube.com/watch?v=KQR-gD7bLXw"],
@@ -832,7 +832,7 @@
       "niwox",
       ["Thinking Space II", 82, "https://www.youtube.com/watch?v=7i0jP31DeD8"],
       ["Silent clubstep", 100, "https://www.youtube.com/watch?v=zS7ivyoF8ws"],
-      ["Ultra Paracosm", 100, ""],
+      ["Ultra Paracosm", 100, "https://www.youtube.com/watch?v=Zcn2XS9ViG0"],
       ["Acheron", 100, "https://www.youtube.com/watch?v=Qu5R-SI8TuM"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=6kwj7EzxFes"],
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=MGBoRQHB0_o"]
@@ -5235,10 +5235,10 @@
       "Phantomm",
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=9xQlPsb-Ehk"],
       ["Deimos", 100, "https://www.youtube.com/watch?v=1e-43yWQoD8"],
+      ["NervHell", 100, "https://www.youtube.com/watch?v=UfB0D5ZT8Zw"],
       ["LIMBO", 100, "https://www.youtube.com/watch?v=FKatCUdugnc"],
       ["Sinister Silence", 100, "https://www.youtube.com/watch?v=rQcHsfILxqE"],
-      ["Tartarus", 100, "https://www.youtube.com/watch?v=3sladcqtYGs"],
-      ["UNKNOWN", 100, "https://www.youtube.com/watch?v=AvLRa7oS4Eo"]
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=3sladcqtYGs"]
     ],
     "589": [
       "JustBloody",
@@ -9801,12 +9801,12 @@
     ],
     "1111": [
       "cl1ck",
-      ["Sakupen Circles", 100, "https://youtu.be/iDMKthoXPfo?si=mqarBUXqsE2ZAEM9"],
       ["Slaughterhouse", 78, ""],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=9RHnp8qt6bY"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=utKL_Fa0DFY"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=TjfJVoV6MHc"],
-      ["Void of Thought", 100, "https://www.youtube.com/watch?v=CUnoTdhJ2Gk"]
+      ["Void of Thought", 100, "https://www.youtube.com/watch?v=CUnoTdhJ2Gk"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=-4vXDa2T7XY"]
     ],
     "1112": [
       "DiZyyy",
@@ -11119,11 +11119,11 @@
     "1304": [
       "animaltrack",
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=AfNhXfb8jJs"],
+      ["Subsuming Vortex", 90, ""],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=C4e6f_dneho"],
       ["Gaggatrondra", 100, "https://www.youtube.com/watch?v=h8nWJlOyqIU"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=0GvFyprOYoY"],
-      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=N4Dgpe7UjgA"],
-      ["Rigel", 100, "https://www.youtube.com/watch?v=9cJjhK-UcHw"]
+      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=N4Dgpe7UjgA"]
     ],
     "1305": [
       "Vallufinland",
@@ -13744,8 +13744,8 @@
       ["Tartarus", 100, "https://www.youtube.com/watch?v=rQ-JC72XAvE"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=251u8Ta9YbY"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=azEPs6GMlS0"],
-      ["Renevant", 100, "https://www.youtube.com/watch?v=gmefQTMsaLw"],
-      ["ta1LSD0ll", 100, "https://www.youtube.com/watch?v=dVEAIM1LNEM"]
+      ["Saul Goodman", 71, "https://www.youtube.com/watch?v=N994fBLGoTs"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=gmefQTMsaLw"]
     ],
     "1621": [
       "Ahwiin",
@@ -14859,9 +14859,7 @@
     ],
     "1768": [
       "Korseee",
-      ["Solar Flare", 100, "https://www.youtube.com/watch?v=SSJ5RGVxTEQ"],
       ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=iUdswCLqH-M"],
-      ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=g3FAnuSs0TM"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=rKot6fM0-3Y"],
       ["Cosmic Cyclone", 100, "https://www.youtube.com/watch?v=ZQzXZ9hVHsM"]
     ],
@@ -16181,6 +16179,7 @@
     "1942": [
       "j2w0xngss",
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=GuRo_-F9MaM"],
+      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=Fq-rWBPjvgI"],
       ["azure blast", 100, "https://www.youtube.com/watch?v=ue3rApiQ930"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=gv_HcTbywlI"]
     ],
@@ -19589,6 +19588,7 @@
     ],
     "2472": [
       "ItzRomulad",
+      ["Trickshot", 100, "https://www.youtube.com/watch?v=PRuRs-rekfk"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=NSkfS2tT9TY"],
       ["The Paroxysm of Rage", 100, "https://www.youtube.com/watch?v=p8ICcJOL7fk"],
       ["Lucid Nightmares", 100, "https://www.youtube.com/watch?v=GPPggTy-Ag4"]
@@ -20479,6 +20479,7 @@
     "2610": [
       "altaspooneus",
       ["Terminal Rampancy", 100, "https://www.youtube.com/watch?v=yCf3ccnWlFk"],
+      ["Esfera", 100, "https://www.youtube.com/watch?v=rJjOucztKQ4"],
       ["Cold Sweat", 100, "https://www.youtube.com/watch?v=ql5RlyiToMo"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=q4oIH_WooSo"]
     ],
@@ -20490,6 +20491,7 @@
     "2613": [
       "Nugbit",
       ["Trickshot", 100, "https://www.youtube.com/watch?v=uyev_wJiMN4"],
+      ["azure blast", 100, "https://www.youtube.com/watch?v=kKkbF5HCHf8"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=Ocd3AYVdHd4"]
     ],
     "2614": [
@@ -21861,7 +21863,7 @@
     ],
     "2998": [
       "Zander",
-      ["Acheron", 67, "https://www.youtube.com/watch?v=EvWmfOVQqTw"]
+      ["Acheron", 100, ""]
     ],
     "2999": [
       "gxmd",
@@ -22505,6 +22507,18 @@
       "gmdtwixy",
       ["Slaughterhouse", 78, "https://www.youtube.com/watch?v=lPtO1kGlG2A"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=g2P-eqh-D8E"]
+    ],
+    "3161": [
+      "zLuos",
+      ["Climax", 100, "https://www.youtube.com/watch?v=G5N4VU8H2qE"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=TIriEDzaLkI"],
+      ["RUST", 100, "https://www.youtube.com/watch?v=7vYO2D0BBYQ"],
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=G7nFIOan9zo"]
+    ],
+    "3162": [
+      "Shween",
+      ["Tartarus", 100, ""],
+      ["ROCKBOTTOM", 100, ""]
     ]
   }
 }
