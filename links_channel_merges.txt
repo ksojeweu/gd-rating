@@ -1803,3 +1803,12 @@
     общие каналы: https://www.youtube.com/@%C3%90eloQ
     поглощено: wml5145 (DeloQ), аккаунты: {'wml': [5145]}
 
+===== 2026-12-23 23:14:16 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 25076 (ikkyseen)
+    общие каналы: https://www.youtube.com/@ikkyseen
+    поглощено: pc73378 (ikkyseen), аккаунты: {'pointercrate': [73378]}
+
+СКЛЕЕНО В pc72093 (1amP1ay3Rrttdfgdfge)
+    общие каналы: https://www.youtube.com/@Zzz_Doyle
+    поглощено: pc73370 (Doyle.), аккаунты: {'pointercrate': [73370], 'coreboard': ['main:2985']}
+
