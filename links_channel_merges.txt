@@ -1821,3 +1821,8 @@
     общие каналы: https://www.youtube.com/@zfranklingmd
     поглощено: pc73902 (zfranklin1), аккаунты: {'pointercrate': [73902]}
 
+===== 2026-12-24 14:16:31 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 40019 (vexumm)
+    общие каналы: https://www.youtube.com/@vexumm
+    поглощено: pc73927 (chloe), аккаунты: {'pointercrate': [73927]}
+

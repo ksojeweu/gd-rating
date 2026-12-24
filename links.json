@@ -92737,7 +92737,12 @@
         65134
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3165,
+          "nick": "ZephyrZX"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -97360,7 +97365,12 @@
         73953
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3169,
+          "nick": "potalo"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -345050,7 +345060,12 @@
         62105
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3170,
+          "nick": ".Violet"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -357407,7 +357422,12 @@
         73902
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3167,
+          "nick": "Z_Franklin"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -382522,7 +382542,12 @@
         68460
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3163,
+          "nick": "Remklix"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -400627,6 +400652,11 @@
       ],
       "wml": [],
       "coreboard": {}
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@geographysmasher"
+      ]
     }
   },
   "pc71770": {
@@ -403429,7 +403459,12 @@
         72315
       ],
       "wml": [],
-      "coreboard": {}
+      "coreboard": {
+        "main": {
+          "id": 3164,
+          "nick": "zKnotty_"
+        }
+      }
     },
     "channels": {
       "youtube": [
@@ -428058,7 +428093,9 @@
   "40019": {
     "_name": "vexumm",
     "other_lists": {
-      "pointercrate": [],
+      "pointercrate": [
+        73927
+      ],
       "coreboard": {},
       "wml": []
     },
@@ -435029,7 +435066,12 @@
       "pointercrate": [
         73732
       ],
-      "coreboard": {},
+      "coreboard": {
+        "main": {
+          "id": 3171,
+          "nick": "hshhx"
+        }
+      },
       "wml": []
     },
     "channels": {
@@ -437646,7 +437688,12 @@
       "pointercrate": [
         73819
       ],
-      "coreboard": {},
+      "coreboard": {
+        "main": {
+          "id": 3166,
+          "nick": "Sinitiainen"
+        }
+      },
       "wml": []
     },
     "channels": {
@@ -439908,16 +439955,6 @@
       ]
     }
   },
-  "pc73927": {
-    "_name": "chloe",
-    "other_lists": {
-      "pointercrate": [
-        73927
-      ],
-      "coreboard": {},
-      "wml": []
-    }
-  },
   "pc73929": {
     "_name": "KillbotM",
     "other_lists": {
@@ -440060,7 +440097,12 @@
       "pointercrate": [
         73931
       ],
-      "coreboard": {},
+      "coreboard": {
+        "main": {
+          "id": 3168,
+          "nick": "KuromiVT"
+        }
+      },
       "wml": []
     },
     "channels": {
@@ -441871,6 +441913,78 @@
     "other_lists": {
       "pointercrate": [
         74020
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "53533": {
+    "_name": "knazy623",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Knazy056"
+      ]
+    }
+  },
+  "66258": {
+    "_name": "zsora",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@tkbsora"
+      ]
+    }
+  },
+  "66266": {
+    "_name": "krozenn",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@Krozenn_gd"
+      ]
+    }
+  },
+  "66269": {
+    "_name": "lxown",
+    "other_lists": {
+      "pointercrate": [],
+      "coreboard": {},
+      "wml": []
+    },
+    "channels": {
+      "youtube": [
+        "https://www.youtube.com/@lxown-try65"
+      ]
+    }
+  },
+  "pc74023": {
+    "_name": "Ilexy gd",
+    "other_lists": {
+      "pointercrate": [
+        74023
+      ],
+      "coreboard": {},
+      "wml": []
+    }
+  },
+  "pc74024": {
+    "_name": "niyuu",
+    "other_lists": {
+      "pointercrate": [
+        74024
       ],
       "coreboard": {},
       "wml": []
