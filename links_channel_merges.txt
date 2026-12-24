@@ -1826,3 +1826,12 @@
     общие каналы: https://www.youtube.com/@vexumm
     поглощено: pc73927 (chloe), аккаунты: {'pointercrate': [73927]}
 
+===== 2026-12-24 23:13:40 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 29533 (n0rmalGD)
+    общие каналы: https://www.youtube.com/@n0rmalGDYT
+    поглощено: pc72452 (n0rmalGD), аккаунты: {'pointercrate': [72452]}
+
+СКЛЕЕНО В 59790 (windowentity)
+    общие каналы: https://www.youtube.com/@ouioui1330
+    поглощено: pc73605 (windowentity), аккаунты: {'pointercrate': [73605]}
+
