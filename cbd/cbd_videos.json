@@ -1926,7 +1926,7 @@
     ],
     "217": [
       "fusion425",
-      ["Fiberglass", 100, ""],
+      ["Fiberglass", 100, "https://www.youtube.com/watch?v=LAjjgeITIRI"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=n2wqUZtCiqo"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=zPU3SA5xZPs"],
       ["Firework", 100, "https://www.youtube.com/watch?v=V8AjOvAF5Zc"],
@@ -2384,7 +2384,7 @@
     ],
     "268": [
       "Meyrist",
-      ["Fiberglass", 100, ""],
+      ["Fiberglass", 100, "https://www.youtube.com/watch?v=0_N1_Est7fU"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=iUK5w4V0BhA"],
       ["Snowbound", 100, "https://www.youtube.com/watch?v=F51GOV2Wzz8"],
       ["NervHell", 100, "https://www.youtube.com/watch?v=9jNkk_ivm7A"],
@@ -6185,11 +6185,11 @@
     "695": [
       "Eiriley",
       ["Wild Roses", 100, "https://www.youtube.com/watch?v=MnOSbQQV_wA"],
+      ["The Plunge", 100, ""],
       ["The Yangire", 100, "https://drive.google.com/file/d/1dI_zMb_EQn_s8L13SV86_yBSgpePLi4w/view?usp=drive_link"],
       ["Tartarus", 100, "https://www.youtube.com/watch?v=-cb1Qc7nZn0"],
       ["Waterfall", 100, "https://www.youtube.com/watch?v=LpOYHQOZba0"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=LpOYHQOZba0"],
-      ["Kenos", 100, "https://www.youtube.com/watch?v=zeH1DpuzBng"]
+      ["The Golden", 100, "https://www.youtube.com/watch?v=LpOYHQOZba0"]
     ],
     "696": [
       "ChromeGD",
