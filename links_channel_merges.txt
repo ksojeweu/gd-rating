@@ -1812,3 +1812,12 @@
     общие каналы: https://www.youtube.com/@Zzz_Doyle
     поглощено: pc73370 (Doyle.), аккаунты: {'pointercrate': [73370], 'coreboard': ['main:2985']}
 
+===== 2026-12-24 06:27:10 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 18749 (potalo)
+    общие каналы: https://www.youtube.com/@potaalo
+    поглощено: pc73953 (potalo), аккаунты: {'pointercrate': [73953]}
+
+СКЛЕЕНО В pc64226 (Z_Franklin)
+    общие каналы: https://www.youtube.com/@zfranklingmd
+    поглощено: pc73902 (zfranklin1), аккаунты: {'pointercrate': [73902]}
+
