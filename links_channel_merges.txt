@@ -1840,3 +1840,8 @@
     общие каналы: https://www.youtube.com/@EvsUnderscore
     поглощено: pc63511 ([RHYS] wiluck), аккаунты: {'pointercrate': [63511]}
 
+===== 2026-12-25 14:15:06 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 69286 (Knicide)
+    общие каналы: https://www.youtube.com/@Knicide
+    поглощено: pc41724 ([FNTN] Knicide), аккаунты: {'pointercrate': [41724]}
+
