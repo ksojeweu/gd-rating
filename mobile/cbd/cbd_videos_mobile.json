@@ -446,10 +446,10 @@
       "XenoKZ",
       ["Renevant", 100, "https://www.youtube.com/watch?v=4whjxlGeQQM"],
       ["Shardscapes", 100, "https://www.youtube.com/watch?v=ysaT986UCNc"],
+      ["ATOMIC CANNON", 100, ""],
       ["Catalyze", 100, "https://www.youtube.com/watch?v=e5fybi5ruD4"],
       ["Sonic Wave Rebirth", 100, "https://www.youtube.com/watch?v=IMWGvXFpg00"],
-      ["Sound wave destroyer", 100, "https://www.youtube.com/watch?v=04XlinN0rQI"],
-      ["Digital Descent", 100, "https://www.youtube.com/watch?v=ySXr4FiohWk"]
+      ["Sound wave destroyer", 100, "https://www.youtube.com/watch?v=04XlinN0rQI"]
     ],
     "52": [
       "GatoGeometrico9",
@@ -1739,6 +1739,10 @@
       ["Shmarley Ville", 100, "https://www.youtube.com/watch?v=vk5QMvVhBvk"],
       ["Autumn", 100, "https://www.youtube.com/watch?v=6HwIQw5mzzg"],
       ["Anoxysm", 100, "https://www.youtube.com/watch?v=xLWcC-QSq0A"]
+    ],
+    "260": [
+      "Sally",
+      ["Arctic Lights", 100, ""]
     ]
   }
 }
