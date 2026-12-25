@@ -1835,3 +1835,8 @@
     общие каналы: https://www.youtube.com/@ouioui1330
     поглощено: pc73605 (windowentity), аккаунты: {'pointercrate': [73605]}
 
+===== 2026-12-25 06:27:16 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 20139 (Evs5)
+    общие каналы: https://www.youtube.com/@EvsUnderscore
+    поглощено: pc63511 ([RHYS] wiluck), аккаунты: {'pointercrate': [63511]}
+
