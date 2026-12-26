@@ -1850,3 +1850,24 @@
     общие каналы: https://www.youtube.com/@KillerOnTopGD
     поглощено: pc73964 (KillerOnTop), аккаунты: {'pointercrate': [73964]}
 
+===== 2026-12-26 22:12:40 UTC: склеено групп 5, поглощено записей 5 =====
+СКЛЕЕНО В 11212 (zvikito)
+    общие каналы: https://www.youtube.com/@zvikito74
+    поглощено: wml2687 (zvikito), аккаунты: {'wml': [2687]}
+
+СКЛЕЕНО В 19452 (Shyv)
+    общие каналы: https://www.youtube.com/@DooplissGD
+    поглощено: pc5295 (Shyv), аккаунты: {'pointercrate': [5295]}
+
+СКЛЕЕНО В 34984 (merccry)
+    общие каналы: https://www.youtube.com/@wmercuryz
+    поглощено: pc73961 (Mercc), аккаунты: {'pointercrate': [73961]}
+
+СКЛЕЕНО В 38323 (Rflandre)
+    общие каналы: https://www.youtube.com/@TheInsaneScarlet
+    поглощено: pc73919 (flan), аккаунты: {'pointercrate': [73919]}
+
+СКЛЕЕНО В 69411 (Paranoiac)
+    общие каналы: https://www.youtube.com/@paranoiac4082
+    поглощено: pc53511 ([YAGA] Karllao), аккаунты: {'pointercrate': [53511]}
+
