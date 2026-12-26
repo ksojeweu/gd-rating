@@ -171,15 +171,6 @@
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=LruWTWwetok"],
       ["Firework", 100, "https://www.youtube.com/watch?v=bfZq2Jpa1YE"]
     ],
-    "20": [
-      "ItzDexii",
-      ["Silent clubstep", 100, "https://www.youtube.com/watch?v=q64tORoky2I"],
-      ["Penumbral", 100, "https://www.youtube.com/watch?v=gBZARhtWbTk"],
-      ["Subsuming Vortex", 100, "https://www.youtube.com/watch?v=Yp0DgQ9zt44"],
-      ["Tidal Wave", 73, "https://www.youtube.com/watch?v=Qiy0-b_91WY"],
-      ["Avernus", 100, "https://www.youtube.com/watch?v=CHt9Km7AMIQ"],
-      ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=5hQDbaRMwdA"]
-    ],
     "21": [
       "Cookie",
       ["Tidal Wave", 100, "https://www.youtube.com/watch?v=imZmsnT3Nks"],
@@ -829,7 +820,7 @@
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=MGBoRQHB0_o"]
     ],
     "95": [
-      "Rain",
+      "zRain",
       ["andromeda", 100, "https://www.youtube.com/watch?v=gC5KdAWyF6A"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=vfIW7sy0kOU"],
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=VxkUtDb5R6A"],
@@ -1008,7 +999,7 @@
       ["The Hallucination", 100, "https://www.youtube.com/watch?v=rOJM-3_gGR8"]
     ],
     "115": [
-      "zRain",
+      "Rain",
       ["andromeda", 100, "https://www.youtube.com/watch?v=y4sffpcDOII"],
       ["Spectre", 100, "https://www.youtube.com/watch?v=aerFh8jsr5I"],
       ["CHIL", 100, "https://www.youtube.com/watch?v=5K455kaCfiQ"],
@@ -1713,8 +1704,8 @@
       ["KILLSTEALER", 100, "https://www.youtube.com/watch?v=qHz9qkT6ABw"],
       ["CHIL", 100, "https://www.youtube.com/watch?v=NtQjWD4OEqI"],
       ["Prismline", 100, "https://www.youtube.com/watch?v=pIHOHz3i0Rw"],
-      ["Eyes in the Water", 100, ""],
-      ["poocubed", 100, ""],
+      ["Eyes in the Water", 100, "https://www.youtube.com/watch?v=jI1CmLkUaNg"],
+      ["poocubed", 100, "https://www.youtube.com/watch?v=WEVhV7WA2fM"],
       ["Calibrate", 100, "https://www.youtube.com/watch?v=YHMBWFQR6CY"]
     ],
     "195": [
@@ -3758,8 +3749,8 @@
       ["Firework", 100, "https://www.youtube.com/watch?v=DrBoyJUm6Bc"],
       ["Acheron", 83, "https://www.youtube.com/watch?v=I00QOxUu8DU"],
       ["walter white", 100, "https://www.youtube.com/watch?v=u3SYMYZHqeM"],
+      ["Slaughterhouse", 83, ""],
       ["Climax", 100, "https://www.youtube.com/watch?v=pT0tjrWBq00"],
-      ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=YfmSlzAkTJo"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=RlDuHV6w05k"]
     ],
     "423": [
@@ -7755,7 +7746,7 @@
       "forewad",
       ["Every End", 100, "https://www.youtube.com/watch?v=8SQ-UgqYM3g"],
       ["Operation Evolution", 100, "https://www.youtube.com/watch?v=zlk_51YoV6Y"],
-      ["Deimos", 77, ""],
+      ["Deimos", 79, ""],
       ["Firework", 86, "https://www.youtube.com/watch?v=9LU7FIx_Hvw"]
     ],
     "874": [
@@ -9780,7 +9771,7 @@
     "1109": [
       "Grief",
       ["Every End", 100, "https://www.youtube.com/watch?v=6AkPC2FyPvU"],
-      ["Sinister Silence", 91, ""]
+      ["Sinister Silence", 100, ""]
     ],
     "1110": [
       "GouQou",
@@ -13404,6 +13395,7 @@
     ],
     "1578": [
       "Loogs",
+      ["ace", 100, "https://www.youtube.com/watch?v=q4VIuYzBiEg"],
       ["BRITNEY NO SCLEARS", 100, "https://www.youtube.com/watch?v=_utShWePouY"],
       ["Gaggatrondra", 100, "https://www.youtube.com/watch?v=CH7CvFnnh84"],
       ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=MfGg5IZXhjQ"]
@@ -20195,7 +20187,8 @@
     ],
     "2569": [
       "Slymii",
-      ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=2nlTs5MOf1w"]
+      ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=2nlTs5MOf1w"],
+      ["Trickshot", 100, "https://www.youtube.com/watch?v=mSmuFRCVYJU"]
     ],
     "2570": [
       "HYeseung",
@@ -21007,6 +21000,7 @@
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=ZMOpvbs9ov0"],
       ["IMPERIAL", 100, "https://www.youtube.com/watch?v=FVUZ97THoaI"],
       ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=lVVAU6e93tE"],
+      ["poocubed", 55, "https://www.youtube.com/watch?v=WNC0CAEwsXI"],
       ["Cobwebs", 100, "https://www.youtube.com/watch?v=MslhlGMf8Ck"]
     ],
     "2820": [
@@ -22467,6 +22461,12 @@
       "songa",
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=207nD8NpGEE"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=cpilSipI4RU"]
+    ],
+    "3178": [
+      "Couropsnov",
+      ["Waterfall", 100, "https://www.youtube.com/watch?v=3Sk3yojmHgE"],
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=l2diq6dr7X0"],
+      ["Calculator Core", 100, "https://www.youtube.com/watch?v=ssRsf4_ds-M"]
     ]
   }
 }
