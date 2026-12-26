@@ -326,8 +326,8 @@
     ],
     "37": [
       "v1nt",
+      ["shimmer", 100, ""],
       ["ATOMIC CANNON Mk II", 100, "https://www.youtube.com/watch?v=3rWfZjP1xkU"],
-      ["shimmer", 94, "https://www.youtube.com/watch?v=hwA2zjxiUpw"],
       ["Knights of Thunder", 100, "https://www.youtube.com/watch?v=o_HCifo-r1I"],
       ["Fog", 100, "https://www.youtube.com/watch?v=q-VYE17ZLM4"],
       ["ATOMIC CANNON", 100, "https://www.youtube.com/watch?v=Yu7VKIeifdY"],
@@ -929,11 +929,11 @@
     "110": [
       "CrazyFlyKite",
       ["Escape Room", 100, "https://www.youtube.com/watch?v=5pgSI9TnCNQ"],
+      ["Plasma Pulse Finale", 100, "https://www.youtube.com/watch?v=Al-Jg3_IT4I"],
       ["Cybernetic Crescent", 100, "https://www.youtube.com/watch?v=xlq8nVlzuOM"],
       ["Altered Ascent", 100, "https://www.youtube.com/watch?v=iAl6XQISSyU"],
       ["Digital Descent", 100, "https://www.youtube.com/watch?v=JzMzhP9y0RA"],
-      ["Artificial Ascent", 100, "https://www.youtube.com/watch?v=bVrxUbE0Qmk"],
-      ["Quantum Processing", 100, "https://www.youtube.com/watch?v=tewjHeAplJ0"]
+      ["Artificial Ascent", 100, "https://www.youtube.com/watch?v=bVrxUbE0Qmk"]
     ],
     "111": [
       "Mixonic",
@@ -1743,6 +1743,11 @@
     "260": [
       "Sally",
       ["Arctic Lights", 100, "https://www.youtube.com/watch?v=pEeotyhAkg0"]
+    ],
+    "261": [
+      "AaronGLR",
+      ["Nhelv", 100, "https://www.youtube.com/watch?v=4g5Nfmg_ao4"],
+      ["Endless Dream", 100, "https://www.youtube.com/watch?v=XWyO4QKwSwk"]
     ]
   }
 }
