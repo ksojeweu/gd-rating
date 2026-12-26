@@ -9452,7 +9452,7 @@
       "naiut",
       ["KOCMOC", 100, "https://www.youtube.com/watch?v=ar7JHaIz3A0"],
       ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=jwUa0vtsXyU"],
-      ["Slaughterhouse", 79, ""],
+      ["Slaughterhouse", 93, ""],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=X05ESwxsAtY"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=lpRzyrHmdKk"],
       ["Cobwebs", 100, "https://www.youtube.com/watch?v=RkVXXe6CXUU"]
@@ -10173,9 +10173,9 @@
       ["The Golden", 100, "https://www.youtube.com/watch?v=GgsOEf7A3lM"],
       ["Starlit Stroll", 100, "https://www.youtube.com/watch?v=0Lq1DksP9p8"],
       ["Esfera", 100, "https://www.youtube.com/watch?v=8pdRA-L42ao"],
+      ["The Yangire", 97, "https://drive.google.com/file/d/1V-LrK3npK3K903KcfwgQ7Gr4_y6BwxKR/view?usp=drive_link"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=FhjWkKrgr38"],
-      ["Cognition", 100, "https://www.youtube.com/watch?v=RGRZcF0tskI"],
-      ["Lucid Nightmares", 100, "https://www.youtube.com/watch?v=upZr25-U3MQ"]
+      ["Cognition", 100, "https://www.youtube.com/watch?v=RGRZcF0tskI"]
     ],
     "1156": [
       "Frozix",
@@ -11036,7 +11036,8 @@
       ["The Wonder of You", 100, "https://www.youtube.com/watch?v=LJpDpJNj1YY"],
       ["BPATA MPAKA", 100, "https://www.youtube.com/watch?v=OIerPpJn2SU"],
       ["Renevant", 100, "https://www.youtube.com/watch?v=bQPBPAsvGx0"],
-      ["shimmer", 100, "https://www.youtube.com/watch?v=7Vig-EtT3cg"]
+      ["shimmer", 100, "https://www.youtube.com/watch?v=7Vig-EtT3cg"],
+      ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=4SGMKiSw0kg"]
     ],
     "1281": [
       "quackdak",
@@ -12892,11 +12893,11 @@
     "1516": [
       "Jtarin",
       ["Tartarus", 100, "https://www.youtube.com/watch?v=j1bftGKPwNk"],
+      ["Delta", 100, "https://www.youtube.com/watch?v=k9RDHU1aiOU"],
       ["The Golden", 100, "https://www.youtube.com/watch?v=canT7mvGptE"],
       ["Kenos", 100, "https://www.youtube.com/watch?v=gX7pZqWkfp4"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=2H9Vi4zdaJI"],
-      ["Keres", 100, "https://www.youtube.com/watch?v=uFKmnWS2yKI"],
-      ["Frost Spirit", 100, "https://www.youtube.com/watch?v=F6nEadWbdvE"]
+      ["Keres", 100, "https://www.youtube.com/watch?v=uFKmnWS2yKI"]
     ],
     "1517": [
       "C4rin",
@@ -22470,6 +22471,11 @@
       ["Kyouki", 72, "https://www.youtube.com/watch?v=HEeAnOUoFlc"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=IcIjkATrjH0"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=kuQFzfr_BJY"]
+    ],
+    "3177": [
+      "songa",
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=207nD8NpGEE"],
+      ["The Golden", 100, "https://www.youtube.com/watch?v=cpilSipI4RU"]
     ]
   }
 }
