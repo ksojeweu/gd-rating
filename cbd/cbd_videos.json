@@ -216,15 +216,6 @@
       ["Acheron", 100, "https://www.youtube.com/watch?v=ibOBMkvnQg0"],
       ["Kyouki", 100, "https://www.youtube.com/watch?v=UGoShiHJDck"]
     ],
-    "25": [
-      "xalval",
-      ["Thinking Space II", 100, ""],
-      ["Silent clubstep", 100, "https://www.youtube.com/watch?v=33sv6cHiZow"],
-      ["Penumbral", 100, "https://www.youtube.com/watch?v=JospJf-AGsk"],
-      ["Avernus", 100, "https://www.youtube.com/watch?v=4DiPYFepMdM"],
-      ["Tidal Wave", 67, "https://www.youtube.com/watch?v=Ak1eY-Zy2qM"],
-      ["Abyss of Darkness", 100, "https://www.youtube.com/watch?v=XIzI561zVl0"]
-    ],
     "26": [
       "Cryostaz",
       ["Green Bullet", 100, "https://www.youtube.com/watch?v=MouahMqStTk"],
@@ -1022,8 +1013,8 @@
       ["Spectre", 100, "https://www.youtube.com/watch?v=aerFh8jsr5I"],
       ["CHIL", 100, "https://www.youtube.com/watch?v=5K455kaCfiQ"],
       ["Voltage", 100, "https://www.youtube.com/watch?v=IAZZGmbxzpg"],
-      ["Firework", 100, "https://www.youtube.com/watch?v=1K_Ge8Ms6h8"],
-      ["KOSETSU", 100, "https://www.youtube.com/watch?v=cMBCNOwDLks"]
+      ["Every End", 61, ""],
+      ["Firework", 100, "https://www.youtube.com/watch?v=1K_Ge8Ms6h8"]
     ],
     "116": [
       "carv",
@@ -3854,11 +3845,11 @@
     ],
     "432": [
       "Icey",
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=PAHMrP8oyfI"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=2G60g830dxs"],
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=_oisxiyEhdE"],
       ["Sevvend Clubstep", 100, "https://www.youtube.com/watch?v=Yavjv_G1ICc"],
       ["COMBUSTION", 100, "https://www.youtube.com/watch?v=r1PmgdJbobg"],
-      ["Slaughterhouse", 92, "https://www.youtube.com/watch?v=mjIGbMeETmQ"],
       ["Climax", 100, "https://www.youtube.com/watch?v=DISzqQ-0CzQ"]
     ],
     "433": [
@@ -11794,10 +11785,10 @@
       "Enfur",
       ["Mayhem", 100, "https://www.youtube.com/watch?v=zuxO27u11wE"],
       ["Viprin UFO", 100, "https://www.youtube.com/watch?v=MbaQYEtQUfk"],
+      ["Levigo", 100, "https://www.youtube.com/watch?v=4fpkV7Qs3Xs"],
       ["in this", 100, "https://www.youtube.com/watch?v=Rr_p_g-7-io"],
       ["Swing Swing", 100, "https://www.youtube.com/watch?v=XTAESGVf1h8"],
-      ["Guideless Goobering", 100, "https://www.youtube.com/watch?v=7Bi1l0Zy2Ew"],
-      ["Widestep", 100, "https://www.youtube.com/watch?v=jWvjabkvrNs"]
+      ["Guideless Goobering", 100, "https://www.youtube.com/watch?v=7Bi1l0Zy2Ew"]
     ],
     "1384": [
       "kyoto",
@@ -16475,7 +16466,7 @@
     ],
     "1980": [
       "JV409",
-      ["Slaughterhouse", 80, "https://www.youtube.com/watch?v=_cKz_6LZYx0"],
+      ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=JFX5-LCv3Do"],
       ["Shukketsu", 100, "https://www.youtube.com/watch?v=93nTbAjAEk0"],
       ["Critical Heat", 100, "https://www.youtube.com/watch?v=YyINiiTL2qw"],
       ["paranoia", 100, "https://www.youtube.com/watch?v=wcXKZVleSoA"],
@@ -21759,7 +21750,7 @@
     ],
     "2984": [
       "orbPT",
-      ["Slaughterhouse", 86, "https://www.youtube.com/watch?v=8mIQPdrlhqs"]
+      ["Slaughterhouse", 94, "https://www.youtube.com/watch?v=EAbK9Zdpn28"]
     ],
     "2985": [
       "Doyle.",
