@@ -1871,3 +1871,12 @@
     общие каналы: https://www.youtube.com/@paranoiac4082
     поглощено: pc53511 ([YAGA] Karllao), аккаунты: {'pointercrate': [53511]}
 
+===== 2026-12-27 06:08:20 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 43858 (ZachPST)
+    общие каналы: https://www.youtube.com/@Zakugmd
+    поглощено: pc73969 (zakugmd), аккаунты: {'pointercrate': [73969]}
+
+СКЛЕЕНО В 65493 (TrainWave)
+    общие каналы: https://www.youtube.com/@TrainWaveGD
+    поглощено: pc73968 (TrainWave), аккаунты: {'pointercrate': [73968]}
+
