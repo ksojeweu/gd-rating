@@ -1880,3 +1880,12 @@
     общие каналы: https://www.youtube.com/@TrainWaveGD
     поглощено: pc73968 (TrainWave), аккаунты: {'pointercrate': [73968]}
 
+===== 2026-12-27 13:44:42 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 56539 (GdRoboAayush)
+    общие каналы: https://www.youtube.com/@robo9794
+    поглощено: pc59560 (Robo), аккаунты: {'pointercrate': [59560]}
+
+СКЛЕЕНО В 59888 (Nondari)
+    общие каналы: https://www.youtube.com/@nondarigd
+    поглощено: pc63961 ([SALAA] Nondari), аккаунты: {'pointercrate': [63961], 'coreboard': ['main:2401']}
+
