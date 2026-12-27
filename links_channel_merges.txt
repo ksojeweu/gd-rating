@@ -1889,3 +1889,8 @@
     общие каналы: https://www.youtube.com/@nondarigd
     поглощено: pc63961 ([SALAA] Nondari), аккаунты: {'pointercrate': [63961], 'coreboard': ['main:2401']}
 
+===== 2026-12-27 22:37:22 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 55671 (Szero)
+    общие каналы: https://www.youtube.com/@Szero-7Q5
+    поглощено: pc71335 (Szero), аккаунты: {'pointercrate': [71335]}
+
