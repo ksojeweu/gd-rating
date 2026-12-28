@@ -113,9 +113,9 @@
       ["Demons", 100, "https://www.youtube.com/watch?v=p9bThYR_9zI"],
       ["Lotus Flower", 100, "https://www.youtube.com/watch?v=tOQGtBd30x0"],
       ["Jesse Pinkman", 100, "https://www.youtube.com/watch?v=mWMv4C7Pnuc"],
+      ["A Wolf At the Door", 100, "https://www.youtube.com/watch?v=gEkkgCsWXOo"],
       ["Sazerix", 100, "https://www.youtube.com/watch?v=6kbI99uCpss"],
-      ["FRIDAY", 100, "https://www.youtube.com/watch?v=bsakBhJcmNk"],
-      ["Dump", 100, "https://www.youtube.com/watch?v=QnxC5KYpBLc"]
+      ["FRIDAY", 100, "https://www.youtube.com/watch?v=bsakBhJcmNk"]
     ],
     "14": [
       "Blinkkous",
@@ -570,9 +570,9 @@
       ["Viprin UFO", 100, "https://www.youtube.com/watch?v=5RUmWWOfiR0"],
       ["Dry Out Copyable 2", 100, "https://www.youtube.com/watch?v=GH3Sv1keVjA"],
       ["Disordered Stars", 100, ""],
+      ["Lithium", 69, ""],
       ["Storming Summit", 100, "https://www.youtube.com/watch?v=Kd0B6Ukqc-Y"],
-      ["Sonic Wave Rebirth", 100, ""],
-      ["Midnight Tokyo", 100, "https://www.youtube.com/watch?v=yVEm62ssahw"]
+      ["Sonic Wave Rebirth", 100, ""]
     ],
     "66": [
       "Ikkyseen",
@@ -876,10 +876,10 @@
       "Victor71",
       ["The Yandere", 100, "https://www.youtube.com/watch?v=CD0aA58kqZc"],
       ["Congregation", 100, "https://www.youtube.com/watch?v=w6Uol5UPDZ8"],
+      ["Molten Gear", 100, "https://www.youtube.com/watch?v=ty4Dn-o4_vQ"],
       ["Sonic Wave Rebirth", 100, "https://www.youtube.com/watch?v=5W59udOzYtU"],
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=HjGjMkUfIUY"],
-      ["Freedom08", 100, "https://www.youtube.com/watch?v=6AwyFMLupjo"],
-      ["GREFG", 100, "https://www.youtube.com/watch?v=5NAPrgeBTrQ"]
+      ["Freedom08", 100, "https://www.youtube.com/watch?v=6AwyFMLupjo"]
     ],
     "104": [
       "vivaldo",
@@ -1692,7 +1692,8 @@
     ],
     "250": [
       "Esc4pe",
-      ["On Sight", 100, "https://www.youtube.com/watch?v=YlwiQM_2DD0"]
+      ["On Sight", 100, "https://www.youtube.com/watch?v=YlwiQM_2DD0"],
+      ["SugarCrash", 100, "https://www.youtube.com/watch?v=3OYpC1NkWZQ"]
     ],
     "251": [
       "ethernall60hz",
@@ -1751,11 +1752,11 @@
     ],
     "264": [
       "gaminglp_91",
-      ["Shardscapes", 100, ""]
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=ojOApA4gH00"]
     ],
     "265": [
       "AngelPlay",
-      ["Plasma Pulse Finale", 100, ""]
+      ["Plasma Pulse Finale", 100, "https://www.youtube.com/watch?v=L6MPwwfV9AU"]
     ]
   }
 }
