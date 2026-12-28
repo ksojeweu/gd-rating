@@ -1894,3 +1894,8 @@
     общие каналы: https://www.youtube.com/@Szero-7Q5
     поглощено: pc71335 (Szero), аккаунты: {'pointercrate': [71335]}
 
+===== 2026-12-28 07:02:30 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 34311 (1globed)
+    общие каналы: https://www.youtube.com/@nGlobed
+    поглощено: pc73943 (EromeWarrior678), аккаунты: {'pointercrate': [73943]}
+
