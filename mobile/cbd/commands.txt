@@ -5,3 +5,7 @@
 Видео: WML
 /fulladd Feilin, Molten Core, https://www.youtube.com/watch?v=7rxnjpoYJtg
 /try Feilin, Molten Core
+
+Видео: WML
+/fulladd AngelPlay, Hyper Paradox, https://www.youtube.com/watch?v=9RlaPsBK5Zc
+/try AngelPlay, Hyper Paradox

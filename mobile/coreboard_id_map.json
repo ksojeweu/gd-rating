@@ -791,10 +791,6 @@
   "nick": "Payne",
   "gdr_id": "504"
  },
- "202": {
-  "nick": "Mike139115",
-  "gdr_id": "1065"
- },
  "203": {
   "nick": "Carletos",
   "gdr_id": "1014"
@@ -978,5 +974,17 @@
  "265": {
   "nick": "AngelPlay",
   "gdr_id": "2464"
+ },
+ "266": {
+  "nick": "CrazyBlues",
+  "gdr_id": "6042"
+ },
+ "267": {
+  "nick": "BratanGD",
+  "gdr_id": "1961"
+ },
+ "268": {
+  "nick": "pogewoge_",
+  "gdr_id": "5460"
  }
 }
