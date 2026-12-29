@@ -1899,3 +1899,8 @@
     общие каналы: https://www.youtube.com/@nGlobed
     поглощено: pc73943 (EromeWarrior678), аккаунты: {'pointercrate': [73943]}
 
+===== 2026-12-29 07:29:36 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 59848 (NsmileN)
+    общие каналы: https://www.youtube.com/@NsmileN
+    поглощено: wml5312 (NANgd), аккаунты: {'wml': [5312]}
+
