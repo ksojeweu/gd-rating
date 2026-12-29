@@ -1,0 +1,7 @@
+Видео: WML
+/fulladd Feilin, Auditory Breaker, https://www.youtube.com/watch?v=Dnf-2jSbmys
+/try Feilin, Auditory Breaker
+
+Видео: WML
+/fulladd Feilin, Molten Core, https://www.youtube.com/watch?v=7rxnjpoYJtg
+/try Feilin, Molten Core
