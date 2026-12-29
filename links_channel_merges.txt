@@ -1904,3 +1904,8 @@
     общие каналы: https://www.youtube.com/@NsmileN
     поглощено: wml5312 (NANgd), аккаунты: {'wml': [5312]}
 
+===== 2026-12-29 20:17:03 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 33771 (KARTOSHKA)
+    общие каналы: https://www.youtube.com/@HIKIMELLON
+    поглощено: wml5495 (HIKIMELLON), аккаунты: {'wml': [5495]}
+
