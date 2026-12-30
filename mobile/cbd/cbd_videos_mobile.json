@@ -410,12 +410,12 @@
     ],
     "47": [
       "uzer",
+      ["Through The Gates", 79, ""],
       ["Thinking Space", 100, "https://www.youtube.com/watch?v=3n3-5gwVBak"],
       ["Spectrum Cyclone", 100, "https://www.youtube.com/watch?v=bRBdzqQMu7E"],
       ["TORN", 100, "https://www.youtube.com/watch?v=w5kJO5fEJKI"],
       ["Friday Vortex", 100, "https://www.youtube.com/watch?v=YbSciPX2sGo"],
-      ["Digital Descent", 100, "https://www.youtube.com/watch?v=yHhMTIOMzvk"],
-      ["Hyper Paracosm", 85, "https://www.youtube.com/watch?v=dqcJNeUfxRY"]
+      ["Digital Descent", 100, "https://www.youtube.com/watch?v=yHhMTIOMzvk"]
     ],
     "48": [
       "El Ameno",
@@ -1771,12 +1771,8 @@
     ],
     "270": [
       "HIKIMELLON",
-      ["Arctic Lights", 100, ""],
-      ["Sonic Wave", 100, ""]
-    ],
-    "271": [
-      "LuminePoke",
-      ["Cognition", 100, ""]
+      ["Arctic Lights", 100, "https://www.youtube.com/watch?v=Gagxg3I6Kds"],
+      ["Sonic Wave", 100, "https://www.youtube.com/watch?v=-hKABlb4q0g"]
     ]
   }
 }
