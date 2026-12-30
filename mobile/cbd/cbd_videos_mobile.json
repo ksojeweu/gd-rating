@@ -1051,8 +1051,10 @@
     "126": [
       "Feilin",
       ["Arctic Lights", 100, "https://www.youtube.com/watch?v=mitHz7WLY6M"],
+      ["Molten Core", 100, "https://www.youtube.com/watch?v=7rxnjpoYJtg"],
       ["Sonic Wave Rebirth", 100, "https://www.youtube.com/watch?v=nfVdYp9FVCo"],
-      ["Sonic Wave", 100, "https://www.youtube.com/watch?v=YDG7hM0lpn4"]
+      ["Sonic Wave", 100, "https://www.youtube.com/watch?v=YDG7hM0lpn4"],
+      ["Auditory Breaker", 100, "https://www.youtube.com/watch?v=Dnf-2jSbmys"]
     ],
     "127": [
       "Saiko",
@@ -1747,7 +1749,8 @@
     ],
     "265": [
       "AngelPlay",
-      ["Plasma Pulse Finale", 100, "https://www.youtube.com/watch?v=L6MPwwfV9AU"]
+      ["Plasma Pulse Finale", 100, "https://www.youtube.com/watch?v=L6MPwwfV9AU"],
+      ["Hyper Paradox", 100, "https://www.youtube.com/watch?v=9RlaPsBK5Zc"]
     ],
     "266": [
       "CrazyBlues",
@@ -1765,6 +1768,15 @@
       "pogewoge_",
       ["Kuzureta", 100, "https://www.youtube.com/watch?v=RV2w-COS6q0"],
       ["poocu4ever", 100, "https://www.youtube.com/watch?v=fjaSngY6Kjw"]
+    ],
+    "270": [
+      "HIKIMELLON",
+      ["Arctic Lights", 100, ""],
+      ["Sonic Wave", 100, ""]
+    ],
+    "271": [
+      "LuminePoke",
+      ["Cognition", 100, ""]
     ]
   }
 }
