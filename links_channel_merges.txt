@@ -1914,3 +1914,16 @@
     общие каналы: https://www.youtube.com/@kokomosik
     поглощено: wml1242 (Kokomosik), аккаунты: {'wml': [1242]}
 
+===== 2026-12-31 20:11:23 UTC: склеено групп 3, поглощено записей 3 =====
+СКЛЕЕНО В 46592 (SpiralJr)
+    общие каналы: https://www.youtube.com/@zspiraljr
+    поглощено: pc72901 (stormz), аккаунты: {'pointercrate': [72901]}
+
+СКЛЕЕНО В 67027 (Aztek)
+    общие каналы: https://www.youtube.com/@Kaztek120
+    поглощено: pc69371 (Aztek), аккаунты: {'pointercrate': [69371], 'wml': [299], 'coreboard': ['mobile:24']}
+
+СКЛЕЕНО В 69614 (geph4s)
+    общие каналы: https://www.youtube.com/@zSussy123
+    поглощено: pc56698 (Karger123), аккаунты: {'pointercrate': [56698]}
+
