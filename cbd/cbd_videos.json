@@ -3297,12 +3297,12 @@
     ],
     "372": [
       "DarkTD",
+      ["Spectre", 100, ""],
       ["Firework", 100, "https://www.youtube.com/watch?v=3kbTnKTn-Q0"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=2-P4AYK_90I"],
       ["Calibrate", 100, "https://www.youtube.com/watch?v=TOAqAPVnS4k"],
       ["Saul Goodman", 100, "https://www.youtube.com/watch?v=7E9bMduDrUQ"],
-      ["walter white", 100, "https://www.youtube.com/watch?v=ZeggPjKWH8A"],
-      ["Damascus", 100, "https://www.youtube.com/watch?v=jdd0sz6vOF8"]
+      ["walter white", 100, "https://www.youtube.com/watch?v=ZeggPjKWH8A"]
     ],
     "373": [
       "exsii",
@@ -7114,10 +7114,10 @@
       "Sailers",
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=B0sS81bucIw"],
       ["poocubed", 100, "https://www.youtube.com/watch?v=xhHKULKCtmw"],
+      ["Saul Goodman", 100, ""],
       ["Midnight", 100, "https://www.youtube.com/watch?v=klLSAlKcEFc"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=VZaAA3Jpf9I"],
-      ["Trueffet", 100, "https://www.youtube.com/watch?v=LW16Vgx2ksc"],
-      ["Crackhead Circles", 100, "https://www.youtube.com/watch?v=fQWNZfsPz_c"]
+      ["Trueffet", 100, "https://www.youtube.com/watch?v=LW16Vgx2ksc"]
     ],
     "802": [
       "Wolvez",
@@ -12657,11 +12657,11 @@
     "1490": [
       "Bisemy",
       ["Coalescence", 100, "https://www.youtube.com/watch?v=X62ukr2JlmA"],
+      ["Natural Disaster", 100, "https://www.youtube.com/watch?v=X64ADy2B2N8"],
       ["Starlight Summit", 100, "https://www.youtube.com/watch?v=lmYKJYZ5Ep4"],
       ["Aerial Gleam", 100, "https://www.youtube.com/watch?v=MlhIbuEqmFY"],
       ["Judgement Knights", 100, "https://www.youtube.com/watch?v=GfNKg8jPyDU"],
-      ["Zodiac", 100, "https://www.youtube.com/watch?v=LrU662ETBy8"],
-      ["Goober Rage Stage", 100, "https://www.youtube.com/watch?v=NzqyTSfq_M0"]
+      ["Zodiac", 100, "https://www.youtube.com/watch?v=LrU662ETBy8"]
     ],
     "1491": [
       "chungusmo",
@@ -20998,8 +20998,8 @@
     ],
     "2847": [
       "Laneks",
-      ["Sakupen Circles", 100, ""],
-      ["Cobwebs", 100, ""]
+      ["Sakupen Circles", 100, "https://www.youtube.com/watch?v=2xLelpWwGZE"],
+      ["Cobwebs", 100, "https://www.youtube.com/watch?v=ezxGCP0ZJ_M"]
     ],
     "2848": [
       "Bryyaaa",
@@ -21969,7 +21969,7 @@
     "3112": [
       "Naso41ck",
       ["poocubed", 100, "https://www.youtube.com/watch?v=kJs2WmrRk5c"],
-      ["Slaughterhouse", 63, ""],
+      ["Slaughterhouse", 93, ""],
       ["KOCMOC", 68, ""],
       ["Cold Sweat", 100, "https://www.youtube.com/watch?v=YK_lYm7mnnc"]
     ],
@@ -22481,6 +22481,7 @@
     ],
     "3217": [
       "GDSpar",
+      ["Waterfall", 100, "https://www.youtube.com/watch?v=4eg14LhY40o"],
       ["Jigsaw", 100, "https://www.youtube.com/watch?v=gM11yfL5nWI"],
       ["Zodiac", 100, "https://www.youtube.com/watch?v=xSMgnpeKLVk"],
       ["Edge of Destiny", 74, "https://www.youtube.com/watch?v=TP4aOUtVXh4"],
@@ -22504,14 +22505,22 @@
     ],
     "3221": [
       "Aaaapex",
-      ["Slaughterhouse", 75, ""],
-      ["Tartarus", 100, ""]
+      ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=q6Ce3sA4O2c"],
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=10Gy2wIHVfA"]
     ],
     "3222": [
       "FireWalker",
+      ["The Golden", 100, "https://www.youtube.com/watch?v=cLx174SynHM"],
+      ["Goober Rage Stage", 100, "https://www.youtube.com/watch?v=VnvUjaL79Dk"],
+      ["Renevant", 100, "https://www.youtube.com/watch?v=Z8AmbkgCxLQ"]
+    ],
+    "3223": [
+      "LaF9769",
+      ["Slaughterhouse", 93, ""],
       ["The Golden", 100, ""],
-      ["Goober Rage Stage", 100, ""],
-      ["Renevant", 100, ""]
+      ["shimmer", 100, ""],
+      ["Cognition", 100, ""],
+      ["Shardscapes", 100, ""]
     ]
   }
 }
