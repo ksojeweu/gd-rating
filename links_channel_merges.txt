@@ -1927,3 +1927,8 @@
     общие каналы: https://www.youtube.com/@zSussy123
     поглощено: pc56698 (Karger123), аккаунты: {'pointercrate': [56698]}
 
+===== 2027-01-01 20:10:48 UTC: склеено групп 1, поглощено записей 1 =====
+СКЛЕЕНО В 67070 (iangd)
+    общие каналы: https://www.youtube.com/@Echodash13
+    поглощено: pc73406 (iangd), аккаунты: {'pointercrate': [73406], 'coreboard': ['main:2993']}
+
