@@ -33,6 +33,7 @@ import time
 from pathlib import Path
 
 import cbd_dupes
+import latest_first
 from idmap import load_id_map
 from jsonfmt import write_players
 
@@ -231,6 +232,7 @@ def make_players_with_waiting(out, cbd_ids, known):
         result[key] = {**info, "nick": nick}
 
     fill_missing_links(result)
+    latest_first.reorder(result)
 
     # Игроки, у которых видео или канал совпали с кем-то на CoreBoard, это уже имеющиеся там люди: не добавляем
     start_id = next_id - len(result)
