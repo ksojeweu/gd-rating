@@ -13,6 +13,7 @@ import json
 import time
 from pathlib import Path
 
+import latest_first
 import levels as levelsearch
 from videos import (DELAY, find_video_retry, get_global_level, get_json, get_links, normalize_id, normalize_link,
                     parse_percent, player_id_from_key)
@@ -246,6 +247,7 @@ def add_videos_to_players(links):
                 not_found.append(f"{key} | {nick} | {level_name} (level_id={level_id}) | {raw_percent}% | {source_name}")
                 print(f"  {level_name} {raw_percent}%: не найдено ({source_name})")
 
+    latest_first.reorder(users)
     save_players_json(users, PLAYERS_FILE)
     PLAYERS_NOT_FOUND_FILE.write_text("\n".join(not_found) + ("\n" if not_found else ""), encoding="utf-8")
     print(f"\nНовые игроки: без ссылки осталось {len(not_found)}, список в {PLAYERS_NOT_FOUND_FILE.name}")
