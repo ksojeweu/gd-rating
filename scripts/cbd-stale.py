@@ -58,7 +58,7 @@ BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTM
 ap = argparse.ArgumentParser()
 ap.add_argument("--commit", action="store_true", help="закоммитить и запушить cbd/unaccepted_records.json")
 ap.add_argument("--days", type=int, default=30, help="сколько дней должно пройти с самой поздней из двух дат (30)")
-args = ap.parse_args()
+args = ap.parse_args(None if __name__ == "__main__" else [])   # при импорте (latest_first) чужие аргументы не читаем
 
 lock = threading.Lock()
 cache = {}
@@ -579,4 +579,5 @@ def publish(message):
     sys.exit("Не удалось запушить за 3 попытки. Коммит остался локально.")
 
 
-main()
+if __name__ == "__main__":
+    main()
