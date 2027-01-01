@@ -1,13 +1,6 @@
 {
   "users": {
-    "23": [
-      ["Judgement Knights", 83, ""]
-    ],
-    "49": [
-      ["Trueffet", 74, ""]
-    ],
     "54": [
-      ["Oblivion", 65, ""],
       ["Sonic Wave", 95, ""]
     ],
     "93": [
@@ -15,156 +8,29 @@
       ["Lithium", 69, ""],
       ["Sonic Wave Rebirth", 100, ""]
     ],
-    "104": [
-      ["Zodiac", 56, ""]
-    ],
-    "106": [
-      ["The Golden", 78, ""]
-    ],
-    "109": [
-      ["Judgement Knights", 79, ""]
-    ],
-    "118": [
-      ["Sonic Wave Infinity", 58, ""]
-    ],
-    "142": [
-      ["Lotus Flower", 70, ""]
-    ],
-    "144": [
-      ["LIMBO", 66, ""],
-      ["Lithium", 90, ""]
-    ],
-    "146": [
-      ["ConClusion", 89, ""]
-    ],
-    "169": [
-      ["Lithium", 61, ""]
-    ],
-    "173": [
-      ["Renevant", 84, ""]
-    ],
-    "200": [
-      ["Shardscapes", 67, ""]
-    ],
     "202": [
-      ["Cognition", 71, ""],
-      ["shimmer", 56, ""]
-    ],
-    "203": [
-      ["shimmer", 56, ""]
+      ["Cognition", 71, ""]
     ],
     "224": [
       ["Ziroikapi", 100, ""]
     ],
-    "233": [
-      ["Shukketsu", 95, ""]
-    ],
-    "234": [
-      ["Yatagarasu", 91, ""]
-    ],
-    "237": [
-      ["Crimson Planet", 57, ""]
-    ],
-    "239": [
-      ["Widestep", 72, ""]
-    ],
     "241": [
-      ["qoUEO", 42, ""],
       ["untitled unmastered", 76, ""]
     ],
     "247": [
       ["Oblivion", 88, ""]
     ],
-    "248": [
-      ["Gamma", 81, ""]
-    ],
     "250": [
       ["Cold Sweat", 77, ""]
     ],
-    "252": [
-      ["Cold Sweat", 61, ""]
-    ],
-    "253": [
-      ["Lucid Nightmares", 55, ""]
-    ],
-    "256": [
-      ["The Wonder of You", 58, ""]
-    ],
-    "257": [
-      ["ConClusion", 90, ""]
-    ],
-    "268": [
-      ["Zodiac", 77, ""]
-    ],
-    "288": [
-      ["Time Lapse", 71, ""]
-    ],
     "290": [
-      ["RUST", 80, ""],
       ["shimmer", 72, ""]
-    ],
-    "292": [
-      ["RUST", 98, ""]
     ],
     "299": [
       ["Knights of Thunder", 74, ""]
     ],
-    "330": [
-      ["Sigma", 92, ""]
-    ],
-    "334": [
-      ["Terminal Rampancy", 63, ""]
-    ],
-    "345": [
-      ["Cold Sweat", 61, ""]
-    ],
-    "347": [
-      ["Oblivion", 74, ""]
-    ],
-    "358": [
-      ["Fog", 84, ""]
-    ],
-    "399": [
-      ["Aerial Gleam", 56, ""]
-    ],
-    "452": [
-      ["Frozen Cave", 61, ""],
-      ["Omega Interface", 90, ""]
-    ],
-    "506": [
-      ["Shukketsu", 89, ""],
-      ["Wasureta", 95, ""]
-    ],
-    "533": [
-      ["Fever Dream", 61, ""]
-    ],
-    "536": [
-      ["NEUTRA", 89, ""],
-      ["Viprin UFO", 87, ""]
-    ],
-    "540": [
-      ["Endless Dream", 100, ""]
-    ],
-    "663": [
-      ["Plasma Pulse Finale", 87, ""]
-    ],
-    "721": [
-      ["Zodiac", 64, ""]
-    ],
-    "731": [
-      ["Renevant", 57, ""]
-    ],
     "736": [
       ["Arctic Lights", 70, ""]
-    ],
-    "753": [
-      ["shimmer", 83, ""]
-    ],
-    "759": [
-      ["Trotil", 81, ""]
-    ],
-    "761": [
-      ["Bloodlust", 80, ""]
     ],
     "921": [
       ["Bloodlust", 63, ""]
@@ -172,101 +38,14 @@
     "980": [
       ["X0", 100, ""]
     ],
-    "987": [
-      ["Lucid Nightmares", 73, ""]
-    ],
-    "988": [
-      ["Bloodlust", 60, ""],
-      ["Renevant", 92, ""]
-    ],
-    "996": [
-      ["Cobwebs", 91, ""]
-    ],
-    "1004": [
-      ["Zodiac", 58, ""]
-    ],
-    "1112": [
-      ["Renevant", 65, ""]
-    ],
-    "1188": [
-      ["Sky Shredder", 60, ""]
-    ],
-    "1192": [
-      ["Yatagarasu", 78, ""]
-    ],
-    "1618": [
-      ["Cognition", 63, ""]
-    ],
-    "1906": [
-      ["Viprin UFO", 90, ""]
-    ],
-    "1926": [
-      ["Cognition", 64, ""]
-    ],
     "1953": [
       ["ATOMIC CANNON", 86, ""]
-    ],
-    "1961": [
-      ["Viprin UFO", 71, ""]
-    ],
-    "2066": [
-      ["Zodiac", 78, ""]
-    ],
-    "2168": [
-      ["ConClusion", 72, ""]
-    ],
-    "2342": [
-      ["Judgement Knights", 57, ""]
-    ],
-    "2356": [
-      ["LIMBO", 63, ""]
     ],
     "2411": [
       ["FIREPOWER", 100, ""]
     ],
-    "2425": [
-      ["The Golden", 57, ""]
-    ],
-    "2510": [
-      ["Arctic Lights", 77, ""],
-      ["RUST", 63, ""]
-    ],
-    "2611": [
-      ["Goober Rage Stage", 65, ""]
-    ],
-    "2753": [
-      ["Cold Sweat", 82, ""],
-      ["Polygonal Paradox", 100, ""]
-    ],
-    "3064": [
-      ["Cobwebs", 70, ""],
-      ["The Golden", 89, ""]
-    ],
-    "3075": [
-      ["Zodiac", 92, ""]
-    ],
-    "3126": [
-      ["Cobwebs", 78, ""],
-      ["Knights of Thunder", 61, ""]
-    ],
     "3174": [
-      ["Aerial Gleam", 67, ""],
-      ["Zodiac", 78, ""]
-    ],
-    "3529": [
-      ["Zodiac", 78, ""]
-    ],
-    "4526": [
-      ["Cobwebs", 66, ""]
-    ],
-    "4690": [
-      ["Renevant", 64, ""]
-    ],
-    "5101": [
-      ["shimmer", 69, ""]
-    ],
-    "5239": [
-      ["Wasureta", 95, ""]
+      ["Aerial Gleam", 67, ""]
     ],
     "5498": [
       ["Bloodlust", 69, ""]
