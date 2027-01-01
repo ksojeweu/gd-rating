@@ -852,7 +852,7 @@ if args.mode == "in-gdr-not-in-cbd":
                 elif not (t < T) or c < t or c <= 0:
                     return (float("inf"), place)
                 else:
-                    f = place * 2 * (T / c) ** (math.log(4 / 2) / math.log(T / t))
+                    f = place * 2 * (T / c) ** (math.log((3 + 8 / math.sqrt(place)) / 2) / math.log(T / t))
                 return (f, place)
             except (KeyError, TypeError, ValueError):
                 return (float("inf"), float("inf"))
