@@ -110,8 +110,8 @@ def parse_cb(page):
         list_pct = _clean(cells[2])
         ending_pct = _clean(cells[3])
         try:
-            T = float(list_pct)
-            t = float(ending_pct)
+            T = float(ending_pct)          # верхний процент: стоит 2 × место
+            t = float(list_pct)            # минимальный процент листа: стоит 4 × место
         except ValueError:
             continue
         main.append((place, name, T, t))
@@ -133,8 +133,8 @@ def parse_cb(page):
             ending_pct = _clean(cells[4])
             if like in names:
                 try:
-                    T = float(list_pct)
-                    t = float(ending_pct)
+                    T = float(ending_pct)          # верхний процент: стоит 2 × место
+                    t = float(list_pct)            # минимальный процент листа: стоит 4 × место
                 except ValueError:
                     continue
                 aliases.append((alias, like, T, t))
