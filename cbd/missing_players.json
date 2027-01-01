@@ -1,17 +1,4 @@
 {
   "users": {
-    "3219": [
-      "milannn",
-      "AR",
-      ["poocubed", 100, "https://www.youtube.com/watch?v=1zWaHhDtVyA"],
-      ["The Golden", 100, "https://www.youtube.com/watch?v=pHliajloqAE"],
-      ["Cold Sweat", 100, "https://www.youtube.com/watch?v=xwETQuS0u3o"]
-    ],
-    "3220": [
-      "Spefex",
-      null,
-      ["Natural Disaster", 100, "https://www.youtube.com/watch?v=PRnm_IdvDWo"],
-      ["Oblivion", 100, "https://www.youtube.com/watch?v=eCUoy2CTRY4"]
-    ]
   }
 }
