@@ -2,8 +2,8 @@
 """
 Рейтинг МОБИЛЬНОЙ доски по записям с WML (аналог gd-rating.py, но без глобала и Pointercrate).
 
-Формула та же, что в gd-rating.py: по каждому уровню стоимость f, из лучших N записей берётся геометрическое среднее
-(меньше = лучше). 100% даёт f = place уровня; иначе f = place * a * (T/c)^(ln(b/a)/ln(T/t)), a=2, b=4.
+Формула та же, что в gd-rating.py: по каждому уровню стоимость f, из лучших N записей берётся степенное среднее степени -1/3
+(меньше = лучше). 100% даёт f = place уровня; иначе f = place * a * (T/c)^(ln(b/a)/ln(T/t)), a=2, b=3+8/√place.
 place, T и t берутся из mobile/levels_mobile.json (его делает mobile-levels.py).
 
 СВОЯ СИСТЕМА ID:
@@ -43,7 +43,8 @@ import levels as levelsearch  # noqa: E402
 import lists_core as L  # noqa: E402
 import wml as site  # noqa: E402
 
-A, B = 2, 4
+A = 2                  # b = 3 + 8 / √h (h = место уровня)
+POWER = -1 / 3         # общая формула: степенное среднее этой степени
 LINKS_URL = "https://raw.githubusercontent.com/ksojeweu/gd-rating/refs/heads/main/links.json"
 FLAG_RE = re.compile(r"^(?:[\U0001F1E6-\U0001F1FF]{2}|[\U0001F3F3\U0001F3F4]\uFE0F?)\s*")
 
@@ -70,11 +71,12 @@ def score(h, c, T, t):
         return h
     if T is None or t is None or not (t < T) or c < t or c <= 0:
         return None
-    return h * A * (T / c) ** (math.log(B / A) / math.log(T / t))
+    b = 3 + 8 / math.sqrt(h)
+    return h * A * (T / c) ** (math.log(b / A) / math.log(T / t))
 
 
-def geo_mean(values):
-    return math.exp(sum(math.log(x) for x in values) / len(values))
+def power_mean(values):
+    return (sum(x ** POWER for x in values) / len(values)) ** (1 / POWER)
 
 
 def flag(code):
@@ -345,7 +347,7 @@ def rate(bests):
         while len(top) < N:
             top.append({"level": "-", "key": None, "place": None, "percent": None, "f": args.cap, "video": ""})
         out.append({"id": uid, "name": src.display_nick(pl["n"]) or pl["n"], "country": pl.get("c"),
-                    "score": geo_mean([r["f"] for r in top]), "records": top})
+                    "score": power_mean([r["f"] for r in top]), "records": top})
     out.sort(key=lambda r: (r["score"], int(r["id"]) if r["id"].isdigit() else 0))
     for i, r in enumerate(out, 1):
         r["rank"] = i
