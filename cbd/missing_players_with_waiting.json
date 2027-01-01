@@ -1,17 +1,4 @@
 {
   "users": {
-    "3221": [
-      "Aaaapex",
-      "FI",
-      ["Slaughterhouse", 75, "https://www.youtube.com/watch?v=q6Ce3sA4O2c"],
-      ["Tartarus", 100, "https://youtu.be/10Gy2wIHVfA?si=ogCC7NdyakgvLiYu"]
-    ],
-    "3222": [
-      "FireWalker",
-      "UA",
-      ["The Golden", 100, "https://www.youtube.com/watch?v=cLx174SynHM"],
-      ["Goober Rage Stage", 100, "https://www.youtube.com/watch?v=VnvUjaL79Dk"],
-      ["Renevant", 100, "https://www.youtube.com/watch?v=Z8AmbkgCxLQ"]
-    ]
   }
 }
