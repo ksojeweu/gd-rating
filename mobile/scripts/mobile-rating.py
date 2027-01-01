@@ -93,7 +93,8 @@ def read_json(path, default):
 
 def load_links(source):
     """links.json: {"<глобал-ID>": {"other_lists": {"wml": [WML-ID], "coreboard": {"mobile": {"id": ID CoreBoard, "nick": ...}}}}}.
-    Возвращает {ID мобильного CoreBoard: WML-ID}. Не скачался и нет файла: пустой словарь (карта тогда держится на прежних парах)."""
+    Возвращает два словаря: {ID мобильного CoreBoard: WML-ID} и {другой WML-ID того же человека: его первый WML-ID}.
+    Не скачался и нет файла: пустые словари (карта тогда держится на прежних парах)."""
     text = None
     if source and Path(source).exists():
         text = Path(source).read_text("utf-8")
@@ -116,12 +117,15 @@ def load_links(source):
         raw = None
     if not isinstance(raw, dict):
         print("  ВНИМАНИЕ: links.json недоступен, WML-ID берутся из прежней карты и по нику")
-        return {}
-    out, clash = {}, []
+        return {}, {}
+    out, clash, alias = {}, [], {}
     for gid, entry in raw.items():
         ol = (entry.get("other_lists") if isinstance(entry, dict) else None) or {}
         mob = ((ol.get("coreboard") or {}).get("mobile") or {}).get("id")
         wml = [str(w).strip() for w in (ol.get("wml") or []) if str(w).strip()]
+        for other in wml[1:]:               # несколько аккаунтов WML у одного человека: все считаются первым
+            if other != wml[0]:
+                alias.setdefault(other, wml[0])
         if mob is None or not str(mob).strip().isdigit() or not wml:
             continue
         mob = str(mob).strip()
@@ -132,7 +136,7 @@ def load_links(source):
     print(f"links.json: игроков с мобильным CoreBoard и WML: {len(out)}")
     for c in clash[:5]:
         print("  ВНИМАНИЕ: один ID CoreBoard у разных WML-аккаунтов, взят первый: " + c)
-    return out
+    return out, alias
 
 
 # ---------- уровни ----------
@@ -172,6 +176,23 @@ print("\nWML:")
 data = src.fetch(store, workers=args.list_conc)
 if not data:
     sys.exit("WML недоступен или скачался не весь: рейтинг не строю, чтобы не опубликовать неполные данные.")
+
+# ---------- несколько аккаунтов WML у одного человека ----------
+# Все записи и игроки переводятся на первый WML-ID из links.json, иначе второй аккаунт попадал в рейтинг
+# отдельным игроком и уходил в missing_players.json под ником с цифрой (ник2).
+links, wml_alias = load_links(args.links)
+
+
+def main_id(wid):
+    return wml_alias.get(str(wid), str(wid))
+
+
+merged = {}
+for aid, pl in sorted(data["players"].items(), key=lambda kv: str(kv[0]) in wml_alias):   # сначала основные аккаунты
+    merged.setdefault(main_id(aid), dict(pl))
+n_alias = sum(1 for aid in data["players"] if str(aid) in wml_alias)
+data = {"players": merged, "records": [{**r, "a": main_id(r["a"])} for r in data["records"]]}
+print(f"Дополнительных аккаунтов WML объединено с основными: {n_alias}")
 
 # ---------- записи игроков ----------
 best_by, videos, unresolved = {}, {}, {}
@@ -238,7 +259,6 @@ if args.check_cbd and Path(args.check_cbd).exists():
 if not cbd_nicks:
     print("coreboard_id_map.json: cbd.txt не передан или пустой (--check-cbd), файл не изменён")
 else:
-    links = load_links(args.links)           # ID мобильного CoreBoard -> WML-ID (главный источник)
     num_by_nick, nums, old_by_num = {}, set(), {}
     for key, row in cur_map.items():
         if not (isinstance(row, dict) and str(key).strip().isdigit()):
@@ -248,7 +268,7 @@ else:
         if row.get("nick"):
             num_by_nick.setdefault(levelsearch.normalize(FLAG_RE.sub("", str(row["nick"]))), k)
         if row.get("gdr_id"):
-            old_by_num[k] = str(row["gdr_id"]).strip()
+            old_by_num[k] = main_id(str(row["gdr_id"]).strip())
     # запасной вариант: ник на WML -> WML-ID (только там, где нет ни links.json, ни прежней пары)
     wml_by_nick = {}
     for aid, pl in sorted(data["players"].items(), key=lambda kv: (kv[1].get("r") is None, kv[1].get("r") or 0)):
@@ -341,7 +361,7 @@ extras_users = (read_json(args.extras, {}) or {}).get("users", {}) if args.extra
 best_full = {u: dict(b) for u, b in best_by.items()}
 ex_applied, ex_skipped, ex_players = 0, [], set()
 for uid, rows in extras_users.items():
-    uid = str(uid)
+    uid = main_id(uid)
     if uid not in data["players"]:
         ex_skipped.append(f"{uid}: игрока нет на WML")
         continue
