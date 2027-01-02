@@ -1305,7 +1305,7 @@
     ],
     "164": [
       "BleskGD",
-      ["Cognition", 66, ""],
+      ["Cognition", 70, "https://www.youtube.com/watch?v=pcH5NY-HDk0"],
       ["FALLING", 100, "https://www.youtube.com/watch?v=LmWErWhstIA"],
       ["Quantum Processing", 100, "https://www.youtube.com/watch?v=vMFJcHcH9ys"],
       ["Black Blizzard", 100, "https://www.youtube.com/watch?v=jYDtkpwvznw"],
@@ -1390,10 +1390,10 @@
       "ItsRIELL",
       ["Molten Gear", 100, "https://www.youtube.com/watch?v=1SVW6vAW2Oo"],
       ["Sonic Wave", 100, "https://www.youtube.com/watch?v=Cp99HgdpOWI"],
+      ["Sound wave destroyer", 100, "https://www.youtube.com/watch?v=CldmxHEP5ZQ"],
       ["Lucid Nightmares", 57, "https://www.youtube.com/watch?v=8CsflrAuKXo"],
       ["Digital Descent", 100, "https://www.youtube.com/watch?v=vFDbC65IfoQ"],
-      ["Balengu Vortex", 100, "https://www.youtube.com/watch?v=HQ8Ab95tjzQ"],
-      ["Anoxysm", 100, "https://www.youtube.com/watch?v=PFTpsDnxu3A"]
+      ["Balengu Vortex", 100, "https://www.youtube.com/watch?v=HQ8Ab95tjzQ"]
     ],
     "180": [
       "cring",
@@ -1835,6 +1835,10 @@
     "286": [
       "zsequel",
       ["ATOMIC CANNON", 100, "https://www.youtube.com/watch?v=lO9lztPqcqI"]
+    ],
+    "287": [
+      "NonNamed",
+      ["Frozen Cave", 100, ""]
     ]
   }
 }
