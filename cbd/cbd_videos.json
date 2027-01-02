@@ -23,8 +23,8 @@
       ["Thinking Space II", 100, "https://www.youtube.com/watch?v=HuUSRqbd6Ck"],
       ["Flamewall", 100, "https://www.youtube.com/watch?v=wC5GWWZTEpE"],
       ["Tidal Wave", 100, "https://www.youtube.com/watch?v=t0o4wsg36l0"],
+      ["Artemis 13", 65, ""],
       ["GRIEF", 66, "https://www.youtube.com/watch?v=xbvc4hLMDZQ"],
-      ["Artemis 13", 61, ""],
       ["Ashley Wave Trials", 100, "https://www.youtube.com/watch?v=iTfpe003724"]
     ],
     "4": [
@@ -3461,10 +3461,10 @@
       "Dylinator",
       ["Slaughterhouse", 100, "https://www.youtube.com/watch?v=FQ2BqixjapA"],
       ["Firework", 100, "https://www.youtube.com/watch?v=NWOMdpBr5Dc"],
+      ["poocubed", 100, "https://www.youtube.com/watch?v=759MofGj7RE"],
       ["Edge of Destiny", 100, "https://www.youtube.com/watch?v=b3NHe2rlYOQ"],
       ["Solar Flare", 100, "https://www.youtube.com/watch?v=b0Sl-E2ZTrY"],
-      ["Trickshot", 100, "https://www.youtube.com/watch?v=9AiSAgUS8zw"],
-      ["Sonic Wave Infinity", 100, "https://www.youtube.com/watch?v=33FiAyjtQwM"]
+      ["Trickshot", 100, "https://www.youtube.com/watch?v=9AiSAgUS8zw"]
     ],
     "391": [
       "Hardcore507",
@@ -10813,12 +10813,12 @@
     ],
     "1251": [
       "Pitbull",
+      ["Tartarus", 100, "https://www.youtube.com/watch?v=Hi_qBT-w0Ck"],
       ["UNKNOWN", 100, "https://www.youtube.com/watch?v=wVJ0afSPS7Q"],
       ["ROCKBOTTOM", 100, "https://www.youtube.com/watch?v=ZukBcmUsY-I"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=pl8yCPZGbeU"],
       ["SUPERHATEMEWORLD", 100, "https://www.youtube.com/watch?v=g6Mg95oYlZg"],
-      ["poocubed", 50, "https://www.youtube.com/watch?v=YTbXBo2TTew"],
-      ["Tartarus", 95, "https://youtu.be/Od1s6eiOrL8"]
+      ["poocubed", 50, "https://www.youtube.com/watch?v=YTbXBo2TTew"]
     ],
     "1252": [
       "DelessGM",
@@ -19961,7 +19961,8 @@
       ["IRIS", 100, "https://www.youtube.com/watch?v=EjVQOjnzpno"],
       ["Trotil", 100, "https://www.youtube.com/watch?v=3pY5ZYbKmPM"],
       ["shimmer", 100, "https://www.youtube.com/watch?v=JLmHgIIGUIw"],
-      ["Cognition", 100, "https://www.youtube.com/watch?v=wnS3_wZMQSU"]
+      ["Cognition", 100, "https://www.youtube.com/watch?v=wnS3_wZMQSU"],
+      ["Axiom Asterism", 100, "https://www.youtube.com/watch?v=pXpnOKTDym4"]
     ],
     "2544": [
       "Wurstwasser",
@@ -22501,6 +22502,7 @@
     "3220": [
       "Spefex",
       ["Natural Disaster", 100, "https://www.youtube.com/watch?v=PRnm_IdvDWo"],
+      ["Verdant Landscape", 100, "https://www.youtube.com/watch?v=FYJm_cPAc6s"],
       ["Oblivion", 100, "https://www.youtube.com/watch?v=eCUoy2CTRY4"]
     ],
     "3221": [
@@ -22516,11 +22518,15 @@
     ],
     "3223": [
       "LaF9769",
-      ["Slaughterhouse", 93, ""],
-      ["The Golden", 100, ""],
-      ["shimmer", 100, ""],
-      ["Cognition", 100, ""],
-      ["Shardscapes", 100, ""]
+      ["Slaughterhouse", 93, "https://www.youtube.com/watch?v=fDhMHkxp-bw"],
+      ["The Golden", 100, "https://www.youtube.com/watch?v=orJP1eJAxMs"],
+      ["shimmer", 100, "https://www.youtube.com/watch?v=JKPQ0a1Cz8M"],
+      ["Cognition", 100, "https://www.youtube.com/watch?v=2n0Os9K7s1o"],
+      ["Shardscapes", 100, "https://www.youtube.com/watch?v=qbWmOBk8X-Q"]
+    ],
+    "3224": [
+      "tober",
+      ["NervHell", 100, "https://www.youtube.com/watch?v=YH6Yls1FJpA"]
     ]
   }
 }
