@@ -1932,3 +1932,12 @@
     общие каналы: https://www.youtube.com/@Echodash13
     поглощено: pc73406 (iangd), аккаунты: {'pointercrate': [73406], 'coreboard': ['main:2993']}
 
+===== 2027-01-02 06:49:48 UTC: склеено групп 2, поглощено записей 2 =====
+СКЛЕЕНО В 25171 (TNKGMD)
+    общие каналы: https://www.youtube.com/@tnkgmd
+    поглощено: pc74051 (TNKGMD), аккаунты: {'pointercrate': [74051]}
+
+СКЛЕЕНО В pc73951 (sunnyagus)
+    общие каналы: https://www.youtube.com/@ASunny
+    поглощено: wml4812 (sunnyagus), аккаунты: {'wml': [4812]}
+
